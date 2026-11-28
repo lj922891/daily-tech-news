@@ -6,7 +6,7 @@
 
 # 📰 每日科技日报 — 2026-11-28
 
-> 自动收集于 2026-11-28 07:15 | 共 40 条
+> 自动收集于 2026-11-28 19:12 | 共 40 条
 
 ## 🇨🇳 中文科技
 
@@ -33,53 +33,62 @@
 
 ## 🌍 国际科技
 
-- `Hacker News` [Unkernel: Real Linux kernel, compiled to WebAssembly](https://unkernel.dev)
-> Article URL: https://unkernel.dev
-Comments URL: https://news.ycombinator.com/item?id=50674218
-Points: 159
-# Comments: 15
-- `Hacker News` [Atari Homebrew Awards Cancelled](https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/)
-> Article URL: https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/
-Comments URL: https://news.ycombinator.com/item?id=50673688
-Points: 172
-# Comments: 162
-- `Hacker News` [Google's DeepCrossAttention achieves comparable model quality up to 3x faster](https://research.google/blog/supercharging-transformer-residual-connections/)
-> Article URL: https://research.google/blog/supercharging-transformer-residual-connections/
-Comments URL: https://news.ycombinator.com/item?id=50672565
-Points: 304
-# Comments: 126
-- `Hacker News` [Tabernetes: A Kubernetes cluster whose nodes are browser tabs](https://tabernet.es/)
-> Article URL: https://tabernet.es/
-Comments URL: https://news.ycombinator.com/item?id=50672521
-Points: 89
-# Comments: 31
-- `Hacker News` [Source Control from Hell](https://frantic.im/git/)
-> Article URL: https://frantic.im/git/
-Comments URL: https://news.ycombinator.com/item?id=50672142
-Points: 84
-# Comments: 62
-- `Hacker News` [9/UX: a Macintosh-inspired desktop for 9front](https://progrium.github.io/9ux/)
-> Article URL: https://progrium.github.io/9ux/
-Comments URL: https://news.ycombinator.com/item?id=50672008
-Points: 112
-# Comments: 26
-- `Hacker News` [SessionGraph: Visualize all your coding agent sessions in one interactive graph](https://sessiongraph.ai/)
-> Article URL: https://sessiongraph.ai/
-Comments URL: https://news.ycombinator.com/item?id=50671651
-Points: 45
-# Comments: 23
-- `Hacker News` [Prospero: Bloat-free, native AI coding harness with ImGui](https://github.com/skeeto/prospero)
-> Article URL: https://github.com/skeeto/prospero
-Comments URL: https://news.ycombinator.com/item?id=50671275
-Points: 55
+- `Hacker News` [5.0 Earthquake West of LA](https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive)
+> Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive
+Comments URL: https://news.ycombinator.com/item?id=50680175
+Points: 4
+# Comments: 0
+- `Hacker News` [Donald Knuth suspends error bounties due to an influx of AI-generated reports](https://cs.stanford.edu/~knuth/moratorium.html)
+> Article URL: https://cs.stanford.edu/~knuth/moratorium.html
+Comments URL: https://news.ycombinator.com/item?id=50680168
+Points: 150
 # Comments: 20
-- `Hacker News` [States sue SpaceX to stop Grok from generating child sex images, revenge porn](https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform)
-> Article URL: https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-p...
-- `Hacker News` [The AT&T Unix PC (3B1) VM](https://virtuallyfun.com/2026/11/22/the-ultimate-att-unix-pc-3b1-vm-w-tcp-ip-and-apps/)
-> Article URL: https://virtuallyfun.com/2026/11/22/the-ultimate-att-unix-pc-3b1-vm-w-tcp-ip-and-apps/
-Comments URL: https://news.ycombinator.com/item?id=50670841
-Points: 78
-# Comments: 13
+- `Hacker News` [Patrick Collison you are WRONG about street furniture!!!](https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture)
+> Article URL: https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture
+Comments URL: https://news.ycombinator.com/item?id=50680129
+Points: 37
+# Comment...
+- `Hacker News` [The race is not inevitable](https://ryo.lu/journal/the-race-is-not-inevitable)
+> Article URL: https://ryo.lu/journal/the-race-is-not-inevitable
+Comments URL: https://news.ycombinator.com/item?id=50680085
+Points: 59
+# Comments: 16
+- `Hacker News` [Computer Disease](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/)
+> Article URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/
+Comments URL: https://news.ycombinator.com/item?id=50679708
+Points: 66
+# Comments: 28
+- `Hacker News` [1984 Hosting services are currently being brought back online](https://1984.hosting/)
+> Article URL: https://1984.hosting/
+Comments URL: https://news.ycombinator.com/item?id=50679698
+Points: 9
+# Comments: 2
+- `Hacker News` [GTA 6 Graphics Rendering: What We Know So Far](https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far)
+> Article URL: https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far
+Comments URL: https://news.ycombinator.com/item?id=50679288
+Points: 54
+# Comments: 49
+- `Hacker News` [The Last Thing They Said](https://socialhome.network/content/31594834)
+> Article URL: https://socialhome.network/content/31594834
+Comments URL: https://news.ycombinator.com/item?id=50679130
+Points: 26
+# Comments: 2
+- `Hacker News` [Silently degrading the model's capabilities IS sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063)
+> Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063
+Comments URL: https://news.ycombinator.com/item?id=50678901
+Points: 249
+# Comments: 88
+- `Hacker News` [Physics Breakthrough Simulator](https://pages.ethanmdavidson.com/ai-physics-breakthrough)
+> Article URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough
+Comments URL: https://news.ycombinator.com/item?id=50678273
+Points: 106
+# Comments: 32
+- `TechCrunch` [OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/)
+> After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.
+- `TechCrunch` [This new sports app is designed specifically for women’s sports](https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/)
+> A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.
+- `TechCrunch` [Sakana AI’s CEO says its homegrown models are about more than Japan’s national security](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/)
+> Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.
 - `TechCrunch` [Nvidia hits pause on chip shipments to Southeast Asia](https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/)
 > Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.
 - `TechCrunch` [Is Alice Huang a spy or not?](https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/)
@@ -94,32 +103,26 @@ Points: 78
 > The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.
 - `TechCrunch` [FCC approves SpaceX plan to put AI data centers in space](https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/)
 > The FCC dismissed some of the key concerns raised by opponents, including potential threats to scientific research, because the agency determined they fell outside its regulatory authority.
-- `TechCrunch` [OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work](https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/)
-> OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.
-- `TechCrunch` [Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it](https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/)
-> Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.
-- `TechCrunch` [The canceled Tesla Cybertruck is the fastest-selling used truck in America](https://techcrunch.com/2026/11/25/the-canceled-tesla-cybertruck-is-the-fastest-selling-used-truck-in-america/)
-> The Tesla Cybertruck was the fastest-selling used truck last month, averaging just 39.1 days on the market compared to 65.5 days for trucks overall.
-- `The Verge` [The M5 MacBook Air just got its biggest discount since Apple raised the price](https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale)
-> If you’ve been holding off on buying a new MacBook Air since Apple raised prices by $200 in June, you’re in luck. The 13-inch M5 MacBook Air is on sale at Amazon and Best Buy with 16GB of RAM and 5...
-- `The Verge` [The absolute best Black Friday deals you can still get](https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas)
-> Black Friday is nearly over, but many of this year’s best deals are still available. You can still find some of the lowest prices we’ve seen in-store and online for video games, wireless earbuds, T...
-- `The Verge` [We found 60-odd Black Friday deals we love for $100 or less](https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026)
-> Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings to tak...
-- `The Verge` [This purple electric Chinese minivan can go up to 559 miles on a charge](https://www.theverge.com/transportation/1044706/this-purple-electric-chinese-minivan-can-go-up-to-559-miles-on-a-charge)
-> Electric minivans could be the ultimate in utility, with room for passengers, gear, and huge batteries. While VW's ID Buzz only gave us 200 miles of real-world driving on a charge in 2023, China's ...
-- `The Verge` [The best Black Friday deals you can still get on AirPods, Macs, and other Apple gear](https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026)
-> Black Friday is entering the evening, which means one of the best times of the year to save some cash on a new pair of AirPods or the latest Apple Watch is coming to a close. After all, the holiday...
-- `The Verge` [The best robot vacuums we’ve tested are up to 60 percent off for Black Friday](https://www.theverge.com/gadgets/1044487/best-black-friday-robot-vacuum-mop-deals-2026)
-> Black Friday is here, and if you want a little help keeping your floors clean this holiday season, now is a great time to pick up a robot vacuum. Some of the best models we’ve tested over the last ...
-- `The Verge` [Sony’s 1000XM4C headphones are a Black Friday bargain at $198](https://www.theverge.com/gadgets/1043976/sony-wh1000xm4c-noise-canceling-headphones-black-friday-2026-deal-sale)
-> Instead of purely looking forward with its headphone designs, Sony went back to its popular WH-1000XM4 design and made some improvements to make it even better. The 2026 version, called the WH-1000...
-- `The Verge` [Yooka-Laylee’s free upgrade is skipping Xbox](https://www.theverge.com/games/1044715/yooka-laylees-free-upgrade-is-skipping-xbox)
-> Playtronic Games is getting ready to launch Yooka-Laylee and the Impossible Lair: Definitive Edition as a free update on PlayStation 5, Switch 2, and PC on December 15th. Unfortunately for Xbox own...
-- `The Verge` [Many of our favorite Blu-ray movies are over 50 percent off for Black Friday](https://www.theverge.com/gadgets/1040471/4k-bluray-movie-film-black-friday-deal-sale)
-> No shade to those who love their subscription services, but viewing physical movies is a time-honored tradition that shouldn’t go away. Watching them doesn’t feel all that different, but deciding w...
-- `The Verge` [The new iPad Mini is getting its first major discount for Black Friday](https://www.theverge.com/gadgets/1042705/ipad-mini-black-friday-deal-sale-2026)
-> We were big fans of Apple’s new iPad Mini when we reviewed it in early November, but its steep starting price of $699 was hard to swallow. Thankfully, the small tablet is already getting a sizable ...
+- `The Verge` [Almost every great Black Friday deal is still happening this weekend](https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas)
+> Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock tur...
+- `The Verge` [Samsung is testing a feature that changes the angle of photos you’ve already taken](https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera)
+> Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's P...
+- `The Verge` [You can save $20 on Nimble’s splittable 10,000mAh power bank right now](https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale)
+> Thanks to a lingering Black Friday promo, Nimble’s 10,000mAh SharePower portable charger is available from Nimble and Amazon (for Prime members) for $59.96 ($20 off), which is the lowest price we’v...
+- `The Verge` [You can get a Pixel 11 Pro for what flagship phones used to cost](https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale)
+> Before the RAM crisis, you could get a new, high-end phone for well under $1,000. Those days are gone, and flagship phones now start at a grand or more. Not to mention that you can easily spend dou...
+- `The Verge` [Here’s what other Verge readers bought during Black Friday](https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday)
+> We’ve covered a lot of deals so far that we think are fantastic during Black Friday, but readers gravitated to some more than others. Price plays a major factor, unsurprisingly, but for the holiday...
+- `The Verge` [Police reportedly turn water cannons on protesters outside Meta offices in India](https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices)
+> Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta's offices, according to Reuters. The protests are just the latest from the p...
+- `The Verge` [Kodak’s adorable Charmera keychain camera is on sale for just $30](https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026)
+> We wouldn’t normally recommend a bad camera, but we’ll make an exception for the Kodak Charmera. As my colleague Andrew Liszewski pointed out in his review, the tiny retro keychain camera takes pre...
+- `The Verge` [Here are the best Black Friday deals you can still grab for $30 or less](https://www.theverge.com/gadgets/1039645/black-friday-best-cheap-tech-deals-under-30-2026)
+> What can you get for $30 these days? When it comes to tech, you might be surprised. Even as gadgets get more expensive, $30 can still go a long way, especially on Black Friday. For just $8, for ins...
+- `The Verge` [The Alexa Photo Frame is the Echo Show without the bits you hate](https://www.theverge.com/tech/1043764/amazon-alexa-photo-frame-review)
+> I have to face facts: I'm a digital hoarder. My son graduated high school this year, and to mark the occasion, I made him a scrapbook of his 12 years of school. He loved it, but one reaction surpri...
+- `The Verge` [Here’s how to make that new Black Friday TV look its best](https://www.theverge.com/tech/1042700/change-these-tv-settings)
+> It's the season of great deals on TVs. But once you get a new one home and set it up in your living room, it might not meet expectations when you turn it on. Maybe it's overly bright, or things jus...
 
 ---
 *🤖 由 Daily Tech News Collector 自动生成*
