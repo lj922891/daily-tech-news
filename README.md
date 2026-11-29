@@ -6,10 +6,12 @@
 
 # 📰 每日科技日报 — 2026-11-29
 
-> 自动收集于 2026-11-29 06:48 | 共 40 条
+> 自动收集于 2026-11-29 19:36 | 共 40 条
 
 ## 🇨🇳 中文科技
 
+- `少数派` [ArcZip：更关心「下一步」的解压工具](https://sspai.com/post/119133)
+> Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文
 - `少数派` [「黑五」值得买：不容错过的数码硬件优惠](https://sspai.com/post/119651)
 > 除了软件服务，这个黑五还有这些硬件值得一看。查看全文
 - `少数派` [本月玩什么｜GTA VI、塞尔达传说 时之笛、魔兽世界：无限](https://sspai.com/post/119686)
@@ -28,58 +30,68 @@
 > 希望这张地图，能陪更多人走一遍故纸堆里的万里江山。查看全文
 - `少数派` [派早报：蔚来举办 2026 创新科技日、Tidal 将拒绝 AI 音乐等](https://sspai.com/post/119560)
 > 阿里千问 Go 开放免费代打电话服务、Sand.ai 发布视频生成模型 MAGI-2 等。查看全文
-- `少数派` [翻开 2027， 值得入手的新年日历推荐](https://sspai.com/post/119264)
-> 按照中国的农历纪年法，2027年是羊年，《说文解字》说「羊，祥也」。《诗经・小雅・无羊》云「尔羊来思，其角濈濈」，写羊群缓缓归野，安然相聚，恰合丁未岁的平和气象。一只吉羊，一册日历，便是收纳这一年日常 ...查看全文
 
 ## 🌍 国际科技
 
-- `Hacker News` [Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]](http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf)
-> Article URL: http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf
-Comments URL: https://news.ycombinator.com/item?id=50685334
+- `Hacker News` [A curated selection of Arc-inspired browsers](https://arclikes.com)
+> Article URL: https://arclikes.com
+Comments URL: https://news.ycombinator.com/item?id=50690694
+Points: 4
+# Comments: 0
+- `Hacker News` [Show HN: Flat fee inference limited by speed, not tokens](https://wideband.dev/app?promo=HACKERNEWS)
+> I feel like inference is in its dial-up era. Everyone charges pay per use, while internet moved out of this. I believe LLMs will also move away from this to an 'intelligence from a tap'-solution.Bu...
+- `Hacker News` [Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/)
+> Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/
+Comments URL: https://news.ycombinator.com/item?id=50690685
+Points: 63
+# Comments: 7
+- `Hacker News` [Four federal cases trace $974M in Nvidia chips and servers to China](https://ailately.com/articles/chip-smuggling-route-to-china)
+> Article URL: https://ailately.com/articles/chip-smuggling-route-to-china
+Comments URL: https://news.ycombinator.com/item?id=50690625
 Points: 12
 # Comments: 0
-- `Hacker News` [An Update from Lapham's Quarterly](https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next)
-> Article URL: https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next
-Comments URL: https://news.ycombinator.com/item?id=50685172
-Points: 13
+- `Hacker News` [Have You Tried Using Your Agent?](https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/)
+> Article URL: https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/
+Comments URL: https://news.ycombinator.com/item?id=50690417
+Points: 5
+# Comments: 1
+- `Hacker News` [Underrated reasons to be thankful VI](https://dynomight.net/thanks-6/)
+> Article URL: https://dynomight.net/thanks-6/
+Comments URL: https://news.ycombinator.com/item?id=50690404
+Points: 3
 # Comments: 0
-- `Hacker News` [Show HN: RK3588 QEMU emulator running unmodified Armbian images](https://github.com/petabyt/clanker-rkqemu)
-> Article URL: https://github.com/petabyt/clanker-rkqemu
-Comments URL: https://news.ycombinator.com/item?id=50685105
-Points: 15
-# Comments: 2
-- `Hacker News` [Show HN: Interactive model benchmarks from routing real development work](https://oreshkin-model-atlas.cybertest.workers.dev/)
-> I bought Devin last month mainly to use the free model.I built a usage-router skill that sends work to the cheapest suitable model so I could take full advantage of free tiers. SWE-2.1 is free, so ...
-- `Hacker News` [Hacker Laws](https://github.com/dwmkerr/hacker-laws)
-> Article URL: https://github.com/dwmkerr/hacker-laws
-Comments URL: https://news.ycombinator.com/item?id=50684792
-Points: 12
-# Comments: 2
-- `Hacker News` [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/)
-> Article URL: https://www.attentionshoppers.net/
-Comments URL: https://news.ycombinator.com/item?id=50684400
-Points: 168
+- `Hacker News` [Nearly 2B credentials exposed in a publicly accessible database](https://www.expressvpn.com/research/2billion-credentials-exposed)
+> Article URL: https://www.expressvpn.com/research/2billion-credentials-exposed
+Comments URL: https://news.ycombinator.com/item?id=50690043
+Points: 69
+# Comments: 29
+- `Hacker News` [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425)
+> Article URL: https://arxiv.org/abs/2611.27425
+Comments URL: https://news.ycombinator.com/item?id=50689903
+Points: 120
 # Comments: 44
-- `Hacker News` [Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan](https://adamgreenough.net/blog/wordpress-php-versions/)
-> Article URL: https://adamgreenough.net/blog/wordpress-php-versions/
-Comments URL: https://news.ycombinator.com/item?id=50683972
-Points: 46
-# Comments: 13
-- `Hacker News` [Cryptography Incident Review Group](https://cirg.org/)
-> Article URL: https://cirg.org/
-Comments URL: https://news.ycombinator.com/item?id=50683945
-Points: 47
-# Comments: 13
-- `Hacker News` [Lua as a Query Language](https://remy.wang/blog/lua-ql.html)
-> Article URL: https://remy.wang/blog/lua-ql.html
-Comments URL: https://news.ycombinator.com/item?id=50683565
-Points: 54
-# Comments: 16
-- `Hacker News` [Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19](https://github.com/Zabaca/peat)
-> Article URL: https://github.com/Zabaca/peat
-Comments URL: https://news.ycombinator.com/item?id=50682897
-Points: 66
-# Comments: 12
+- `Hacker News` [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/)
+> Article URL: https://bencane.com/posts/2026-11-25-failover-often/
+Comments URL: https://news.ycombinator.com/item?id=50689816
+Points: 113
+# Comments: 27
+- `Hacker News` [Spectral imaging through time – Elad Orbach](https://eladorbach.com/writing/rolling-shutter-multispectral/)
+> Article URL: https://eladorbach.com/writing/rolling-shutter-multispectral/
+Comments URL: https://news.ycombinator.com/item?id=50689523
+Points: 11
+# Comments: 0
+- `TechCrunch` [Trump-backed crypto token takes another dive](https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/)
+> The WLFI token has fallen more than 90% from its all-time high.
+- `TechCrunch` [QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe](https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/)
+> At over $300, the QuietOn are a pricey purchase.
+- `TechCrunch` [The Cadillac Vistiq is a luxuriously good deal, but maybe not for long](https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/)
+> The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last.
+- `TechCrunch` [TechCrunch Mobility: Uber and Nuro enter Waymo’s turf](https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/)
+> Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.
+- `TechCrunch` [Rocket, an Indian rival to Lovable and Replit, is shutting down](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/)
+> Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.
+- `TechCrunch` [The best gadgets to gift the readers in your life this holiday season](https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/)
+> When it comes to gift shopping for the reader in your life, you can never go wrong with a book from their wish list. But if you want to think outside the pages, there are plenty of other gifts wort...
 - `TechCrunch` [Iran reportedly used Starlink in military operations against U.S.](https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/)
 > Sounds like SpaceX CEO Elon Musk was not happy when he found out.
 - `TechCrunch` [Anthropic denies that Claude is ‘trained to sabotage work’](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/)
@@ -88,38 +100,26 @@ Points: 66
 > After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.
 - `TechCrunch` [This new sports app is designed specifically for women’s sports](https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/)
 > A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.
-- `TechCrunch` [Sakana AI’s CEO says its homegrown models are about more than Japan’s national security](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/)
-> Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.
-- `TechCrunch` [Nvidia hits pause on chip shipments to Southeast Asia](https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/)
-> Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.
-- `TechCrunch` [Is Alice Huang a spy or not?](https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/)
-> The central, still-unproven claim in the Nvidia scandal is that Alice Huang, the former Megaspeed exec with whom Nvidia CEO Jensen Huang had an extramarital affair, is a Chinese spy.
-- `TechCrunch` [X finally gets parental controls after 20 years](https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/)
-> Elon Musk's social network X has finally added parental controls for teenagers, giving parents and guardians a way to manage what their kids see on the platform.
-- `TechCrunch` [A month with the iPhone Duo has changed how I use my phone](https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/)
-> From reading more books to breaking mindless scrolling habits, Apple's foldable has changed my daily routines in ways I didn't anticipate.
-- `TechCrunch` [Grand Theft Auto VI proves why efficiency isn’t a virtue](https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/)
-> On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.
-- `The Verge` [Almost every great Black Friday deal is still available](https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas)
-> Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock tur...
-- `The Verge` [Govee’s smart outdoor lights are 30 percent off just in time for the holidays](https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale)
-> If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest p...
-- `The Verge` [A tech girlie’s Black Friday guide to fabulous nails](https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday)
-> You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The ...
-- `The Verge` [People are pissed about Shrek 5’s new look](https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look)
-> A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more modern animation...
-- `The Verge` [Birdbuddy’s latest smart feeders are still at their low Black Friday prices](https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale)
-> If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black Friday — including the recen...
-- `The Verge` [Samsung is testing a feature that changes the angle of photos you’ve already taken](https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera)
-> Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's P...
-- `The Verge` [You can save $20 on Nimble’s splittable 10,000mAh power bank right now](https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale)
-> Thanks to a lingering Black Friday promo, Nimble’s 10,000mAh SharePower portable charger is available from Nimble and Amazon (for Prime members) for $59.96 ($20 off), which is the lowest price we’v...
-- `The Verge` [You can get a Pixel 11 Pro for what flagship phones used to cost](https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale)
-> Before the RAM crisis, you could get a new, high-end phone for well under $1,000. Those days are gone, and flagship phones now start at a grand or more. Not to mention that you can easily spend dou...
-- `The Verge` [Here’s what other Verge readers bought during Black Friday](https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday)
-> We’ve covered a lot of deals so far that we think are fantastic during Black Friday, but readers gravitated to some more than others. Price is a major factor, unsurprisingly, but for the holidays, ...
-- `The Verge` [Police reportedly turn water cannons on protesters outside Meta offices in India](https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices)
-> Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta's offices, according to Reuters. The protests are just the latest from the p...
+- `The Verge` [These early Cyber Monday gaming laptop deals offer the most GPU for the least money](https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer)
+> Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And addi...
+- `The Verge` [These Cyber Monday deals help take some of the sting out of buying a laptop](https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026)
+> Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last gen — sometimes with lo...
+- `The Verge` [Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday](https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026)
+> Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last f...
+- `The Verge` [How GoPro built a better action camera at the exact right time](https://www.theverge.com/podcast/1045768/gopro-action-camera-version-history)
+> The early days of GoPro are a prototypical Silicon Valley tale. One guy - Nick Woodman - gets obsessed with a new technology, and with a combination of smart ideas and sheer force of will builds a ...
+- `The Verge` [Disney Plus, Hulu, and HBO Max are all over 50 percent off for Cyber Monday](https://www.theverge.com/gadgets/1041762/best-black-friday-streaming-deals-2026)
+> Black Friday and Cyber Monday aren’t just a good time to save on a big-screen 4K TV; they’re a chance to spend less on what you watch on it. The four-day shopping holiday often brings steep streami...
+- `The Verge` [The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday](https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale)
+> Whenever runners ask me what non-earbud headphones they should buy, I always recommend the Shokz OpenRun Pro 2. And good news. They’re down to $124.95 ($55 off) at Amazon, Best Buy, and Walmart for...
+- `The Verge` [Iran reportedly used Starlink in war with US](https://www.theverge.com/science/1045688/iran-starlink-war)
+> According to The Washington Post, Iran used Starlink satellites to aid in strikes on American military bases across the Middle East during the early days of the war with the US. The incident report...
+- `The Verge` [The best Cyber Monday deals you can already shop](https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas)
+> Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked...
+- `The Verge` [The best Cyber Monday deals on our favorite smart home gear](https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday)
+> If you were in too much of a post-turkey haze to snap up some of the best smart home deals this weekend, I have good news: most of them are still going through Cyber Monday. Smart home is one of th...
+- `The Verge` [The tech blogger’s portable espresso grinder of choice is on sale](https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026)
+> After more than a decade of covering tech events fueled by crappy hotel coffee, last year I finally said “Enough of this.” I seriously considered shipping a whole espresso machine to my hotel in Ve...
 
 ---
 *🤖 由 Daily Tech News Collector 自动生成*
