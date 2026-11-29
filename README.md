@@ -4,9 +4,9 @@
 
 <!-- NEWS_START -->
 
-# 📰 每日科技日报 — 2026-11-28
+# 📰 每日科技日报 — 2026-11-29
 
-> 自动收集于 2026-11-28 19:12 | 共 40 条
+> 自动收集于 2026-11-29 06:48 | 共 40 条
 
 ## 🇨🇳 中文科技
 
@@ -33,56 +33,57 @@
 
 ## 🌍 国际科技
 
-- `Hacker News` [5.0 Earthquake West of LA](https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive)
-> Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive
-Comments URL: https://news.ycombinator.com/item?id=50680175
-Points: 4
+- `Hacker News` [Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]](http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf)
+> Article URL: http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf
+Comments URL: https://news.ycombinator.com/item?id=50685334
+Points: 12
 # Comments: 0
-- `Hacker News` [Donald Knuth suspends error bounties due to an influx of AI-generated reports](https://cs.stanford.edu/~knuth/moratorium.html)
-> Article URL: https://cs.stanford.edu/~knuth/moratorium.html
-Comments URL: https://news.ycombinator.com/item?id=50680168
-Points: 150
-# Comments: 20
-- `Hacker News` [Patrick Collison you are WRONG about street furniture!!!](https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture)
-> Article URL: https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture
-Comments URL: https://news.ycombinator.com/item?id=50680129
-Points: 37
-# Comment...
-- `Hacker News` [The race is not inevitable](https://ryo.lu/journal/the-race-is-not-inevitable)
-> Article URL: https://ryo.lu/journal/the-race-is-not-inevitable
-Comments URL: https://news.ycombinator.com/item?id=50680085
-Points: 59
-# Comments: 16
-- `Hacker News` [Computer Disease](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/)
-> Article URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/
-Comments URL: https://news.ycombinator.com/item?id=50679708
-Points: 66
-# Comments: 28
-- `Hacker News` [1984 Hosting services are currently being brought back online](https://1984.hosting/)
-> Article URL: https://1984.hosting/
-Comments URL: https://news.ycombinator.com/item?id=50679698
-Points: 9
+- `Hacker News` [An Update from Lapham's Quarterly](https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next)
+> Article URL: https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next
+Comments URL: https://news.ycombinator.com/item?id=50685172
+Points: 13
+# Comments: 0
+- `Hacker News` [Show HN: RK3588 QEMU emulator running unmodified Armbian images](https://github.com/petabyt/clanker-rkqemu)
+> Article URL: https://github.com/petabyt/clanker-rkqemu
+Comments URL: https://news.ycombinator.com/item?id=50685105
+Points: 15
 # Comments: 2
-- `Hacker News` [GTA 6 Graphics Rendering: What We Know So Far](https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far)
-> Article URL: https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far
-Comments URL: https://news.ycombinator.com/item?id=50679288
+- `Hacker News` [Show HN: Interactive model benchmarks from routing real development work](https://oreshkin-model-atlas.cybertest.workers.dev/)
+> I bought Devin last month mainly to use the free model.I built a usage-router skill that sends work to the cheapest suitable model so I could take full advantage of free tiers. SWE-2.1 is free, so ...
+- `Hacker News` [Hacker Laws](https://github.com/dwmkerr/hacker-laws)
+> Article URL: https://github.com/dwmkerr/hacker-laws
+Comments URL: https://news.ycombinator.com/item?id=50684792
+Points: 12
+# Comments: 2
+- `Hacker News` [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/)
+> Article URL: https://www.attentionshoppers.net/
+Comments URL: https://news.ycombinator.com/item?id=50684400
+Points: 168
+# Comments: 44
+- `Hacker News` [Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan](https://adamgreenough.net/blog/wordpress-php-versions/)
+> Article URL: https://adamgreenough.net/blog/wordpress-php-versions/
+Comments URL: https://news.ycombinator.com/item?id=50683972
+Points: 46
+# Comments: 13
+- `Hacker News` [Cryptography Incident Review Group](https://cirg.org/)
+> Article URL: https://cirg.org/
+Comments URL: https://news.ycombinator.com/item?id=50683945
+Points: 47
+# Comments: 13
+- `Hacker News` [Lua as a Query Language](https://remy.wang/blog/lua-ql.html)
+> Article URL: https://remy.wang/blog/lua-ql.html
+Comments URL: https://news.ycombinator.com/item?id=50683565
 Points: 54
-# Comments: 49
-- `Hacker News` [The Last Thing They Said](https://socialhome.network/content/31594834)
-> Article URL: https://socialhome.network/content/31594834
-Comments URL: https://news.ycombinator.com/item?id=50679130
-Points: 26
-# Comments: 2
-- `Hacker News` [Silently degrading the model's capabilities IS sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063)
-> Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063
-Comments URL: https://news.ycombinator.com/item?id=50678901
-Points: 249
-# Comments: 88
-- `Hacker News` [Physics Breakthrough Simulator](https://pages.ethanmdavidson.com/ai-physics-breakthrough)
-> Article URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough
-Comments URL: https://news.ycombinator.com/item?id=50678273
-Points: 106
-# Comments: 32
+# Comments: 16
+- `Hacker News` [Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19](https://github.com/Zabaca/peat)
+> Article URL: https://github.com/Zabaca/peat
+Comments URL: https://news.ycombinator.com/item?id=50682897
+Points: 66
+# Comments: 12
+- `TechCrunch` [Iran reportedly used Starlink in military operations against U.S.](https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/)
+> Sounds like SpaceX CEO Elon Musk was not happy when he found out.
+- `TechCrunch` [Anthropic denies that Claude is ‘trained to sabotage work’](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/)
+> Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.
 - `TechCrunch` [OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/)
 > After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.
 - `TechCrunch` [This new sports app is designed specifically for women’s sports](https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/)
@@ -99,12 +100,16 @@ Points: 106
 > From reading more books to breaking mindless scrolling habits, Apple's foldable has changed my daily routines in ways I didn't anticipate.
 - `TechCrunch` [Grand Theft Auto VI proves why efficiency isn’t a virtue](https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/)
 > On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.
-- `TechCrunch` [S&P considers Nvidia credit downgrade over governance and ‘key man’ risks](https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/)
-> The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.
-- `TechCrunch` [FCC approves SpaceX plan to put AI data centers in space](https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/)
-> The FCC dismissed some of the key concerns raised by opponents, including potential threats to scientific research, because the agency determined they fell outside its regulatory authority.
-- `The Verge` [Almost every great Black Friday deal is still happening this weekend](https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas)
+- `The Verge` [Almost every great Black Friday deal is still available](https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas)
 > Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock tur...
+- `The Verge` [Govee’s smart outdoor lights are 30 percent off just in time for the holidays](https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale)
+> If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest p...
+- `The Verge` [A tech girlie’s Black Friday guide to fabulous nails](https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday)
+> You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The ...
+- `The Verge` [People are pissed about Shrek 5’s new look](https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look)
+> A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more modern animation...
+- `The Verge` [Birdbuddy’s latest smart feeders are still at their low Black Friday prices](https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale)
+> If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black Friday — including the recen...
 - `The Verge` [Samsung is testing a feature that changes the angle of photos you’ve already taken](https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera)
 > Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's P...
 - `The Verge` [You can save $20 on Nimble’s splittable 10,000mAh power bank right now](https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale)
@@ -112,17 +117,9 @@ Points: 106
 - `The Verge` [You can get a Pixel 11 Pro for what flagship phones used to cost](https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale)
 > Before the RAM crisis, you could get a new, high-end phone for well under $1,000. Those days are gone, and flagship phones now start at a grand or more. Not to mention that you can easily spend dou...
 - `The Verge` [Here’s what other Verge readers bought during Black Friday](https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday)
-> We’ve covered a lot of deals so far that we think are fantastic during Black Friday, but readers gravitated to some more than others. Price plays a major factor, unsurprisingly, but for the holiday...
+> We’ve covered a lot of deals so far that we think are fantastic during Black Friday, but readers gravitated to some more than others. Price is a major factor, unsurprisingly, but for the holidays, ...
 - `The Verge` [Police reportedly turn water cannons on protesters outside Meta offices in India](https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices)
 > Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta's offices, according to Reuters. The protests are just the latest from the p...
-- `The Verge` [Kodak’s adorable Charmera keychain camera is on sale for just $30](https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026)
-> We wouldn’t normally recommend a bad camera, but we’ll make an exception for the Kodak Charmera. As my colleague Andrew Liszewski pointed out in his review, the tiny retro keychain camera takes pre...
-- `The Verge` [Here are the best Black Friday deals you can still grab for $30 or less](https://www.theverge.com/gadgets/1039645/black-friday-best-cheap-tech-deals-under-30-2026)
-> What can you get for $30 these days? When it comes to tech, you might be surprised. Even as gadgets get more expensive, $30 can still go a long way, especially on Black Friday. For just $8, for ins...
-- `The Verge` [The Alexa Photo Frame is the Echo Show without the bits you hate](https://www.theverge.com/tech/1043764/amazon-alexa-photo-frame-review)
-> I have to face facts: I'm a digital hoarder. My son graduated high school this year, and to mark the occasion, I made him a scrapbook of his 12 years of school. He loved it, but one reaction surpri...
-- `The Verge` [Here’s how to make that new Black Friday TV look its best](https://www.theverge.com/tech/1042700/change-these-tv-settings)
-> It's the season of great deals on TVs. But once you get a new one home and set it up in your living room, it might not meet expectations when you turn it on. Maybe it's overly bright, or things jus...
 
 ---
 *🤖 由 Daily Tech News Collector 自动生成*
