@@ -6,10 +6,12 @@
 
 # 📰 每日科技日报 — 2026-12-02
 
-> 自动收集于 2026-12-02 09:35 | 共 40 条
+> 自动收集于 2026-12-02 21:01 | 共 40 条
 
 ## 🇨🇳 中文科技
 
+- `少数派` [一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框](https://sspai.com/post/119918)
+> 告新版运行对话框和新版搜索即将推送，但如果你不打算等……查看全文
 - `少数派` [入门到精通：从今天开始成为感冒专家](https://sspai.com/post/84574)
 > 感冒，这个看似微不足道的小病，似乎却成了人类和疾病斗争的缩影。查看全文
 - `少数派` [久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验](https://sspai.com/post/119867)
@@ -28,102 +30,99 @@
 > 又是一年秋冬季，又到了吃南瓜和栗子的好时候。南瓜的营养价值很高，因为食材富含β-胡萝卜素、果胶和膳食纤维，所以对眼睛、血糖和胃肠道都有好处。栗子虽然属于坚果但是更像主食，因为富含碳水化合物，吃起来饱腹 ...查看全文本文为会员文章，出自《单篇文章》，订阅后可阅读全文。
 - `少数派` [从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？](https://sspai.com/post/119669)
 > Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文
-- `少数派` [思维导图：要自己「画」，不要「读」别人的](https://sspai.com/post/119533)
-> Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文
 
 ## 🌍 国际科技
 
-- `Hacker News` [CellGemma – Model built to help accelerate discovery of new cancer therapies](https://deepmind.google/models/gemma/cellgemma/)
-> Article URL: https://deepmind.google/models/gemma/cellgemma/
-Comments URL: https://news.ycombinator.com/item?id=50726701
-Points: 56
-# Comments: 8
-- `Hacker News` [Minimal dark mode styles for Hacker News](https://antonz.org/hn-dark-mode/)
-> Article URL: https://antonz.org/hn-dark-mode/
-Comments URL: https://news.ycombinator.com/item?id=50726147
-Points: 27
-# Comments: 11
-- `Hacker News` [TinyGo 0.45.0](https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0)
-> Article URL: https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0
-Comments URL: https://news.ycombinator.com/item?id=50724771
-Points: 149
-# Comments: 14
-- `Hacker News` [OpenMono: The open-source mono font](https://openmono.com/)
-> Article URL: https://openmono.com/
-Comments URL: https://news.ycombinator.com/item?id=50724381
-Points: 168
-# Comments: 52
-- `Hacker News` [Repository Is Maintained by the New Official Heretic Community](https://github.com/Vinay-Umrethe/heretic)
-> Article URL: https://github.com/Vinay-Umrethe/heretic
-Comments URL: https://news.ycombinator.com/item?id=50724245
-Points: 155
-# Comments: 14
-- `Hacker News` [Code-driven AI illustrations are more useful than images from image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)
-> Article URL: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/
-Comments URL: https://news.ycombinator.com/item?id=50724017
-Points: 207
-# Comments: 112
-- `Hacker News` [Can we stop with the vulnerability fear, uncertainty and doubt, please](https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/)
-> Article URL: https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/
-Comments URL: https://news.ycombinator.com/item?id=50723511
-Points: 256
-# Comments: 187
-- `Hacker News` [Finding your ISP router's credentials](https://xetera.dev/article/finding-your-isp-routers-credentials)
-> Article URL: https://xetera.dev/article/finding-your-isp-routers-credentials
-Comments URL: https://news.ycombinator.com/item?id=50723105
-Points: 113
-# Comments: 42
-- `Hacker News` [Warren Buffett has died](https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html)
-> https://berkshirehathaway.com/dec0126.pdfhttps://www.nbcnews.com/business/business-news/warren-buffet...
-
-Comments URL: https://news.ycombinator.com/item?id=50722317
-Points: 1798
-# Comments: 672
-- `Hacker News` [Microcontrôland: A fictional country simulated by 7 ESP32 microcontrollers](https://www.microcontroland.org/en/projet.html)
-> Article URL: https://www.microcontroland.org/en/projet.html
-Comments URL: https://news.ycombinator.com/item?id=50721509
-Points: 59
-# Comments: 18
-- `TechCrunch` [Europe’s Planet A looks beyond climate tech with new $215M fund](https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/)
-> Planet A is no longer a climate-specific fund. With a new, bigger fund, it now plans to invest in early stage European startups working on tech that are good for society as well as the planet.
-- `TechCrunch` [The unfolding Jensen Huang scandal: a timeline](https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/)
-> Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.
-- `TechCrunch` [You can now use Claude by talking to your Apple Watch](https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/)
-> A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.
-- `TechCrunch` [Tariffs and taxes push battery prices up, but maybe not for long](https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/)
-> Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend that has reshaped energy markets worldwide.
-- `TechCrunch` [Bolt moves in as Bird pulls scooters from dozens of cities](https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/)
-> Bolt, the Estonian transportation company, appears to be stepping in and taking over some of Bird's permits in several U.S. cities.
-- `TechCrunch` [SpaceX is planning to launch $19 billion of chips into space every year](https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/)
-> SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.
-- `TechCrunch` [Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous b...](https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/)
-> Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.
-- `TechCrunch` [There’s a lot of open-source robotics data all of a sudden](https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/)
-> One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.
-- `TechCrunch` [SpaceX wants to power Starmind data center by skirting major source air pollution regulations](https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/)
-> SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.
-- `TechCrunch` [Meta’s Muse Charm is officially on sale](https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/)
-> The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.
-- `The Verge` [Congress passed a giant infrastructure bill](https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers)
-> A sweeping bill that overhauls how the US builds energy infrastructure just cleared the House, and President Donald Trump is expected to sign it into law. The Bipartisan American Affordability and ...
-- `The Verge` [Jensen Huang’s congressional gauntlet is just getting started](https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill)
-> Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. As he entered the Rayburn House Office Building, he was quickly swarmed by reporters lining the hall an...
-- `The Verge` [Itch.io announces indie game festival after Steam cancellation](https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest)
-> Indie game platform Itch.io is going to host a festival for unreleased games in late February, an announcement that comes just one day after Valve cancelled its February 2027 Steam Next Fest event....
-- `The Verge` [Google will allow you to opt out of AI training without losing your search history](https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history)
-> Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a...
-- `The Verge` [Best Buy is selling physical movies in stores again](https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores)
-> After dropping physical movies from its stores in 2024, Best Buy is selling them from its retail locations once again, as reported by Media Play News. In November, Ars Technica reported that Best B...
-- `The Verge` [Anthropic seemed poised to end privacy — then its research dropped](https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped)
-> For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an...
-- `The Verge` [Google reportedly plans to ‘fundamentally shift’ Search with AI](https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report)
-> Google plans to turn Search into a "personal knowledge agent" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outli...
-- `The Verge` [Meta is launching a new app to help you find local events](https://www.theverge.com/tech/1048365/meta-irl-local-events-app)
-> Meta is working on a new app called IRL that's designed to help you find local events you might be interested in and ones that are popular with your friends, as spotted by Matt Navarra. It will be ...
-- `The Verge` [Amazon and Best Buy are running ‘buy two get one free’ video game sales](https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale)
-> Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony PlayStation 5 and X...
-- `The Verge` [Wrapped 2026: the annual app recaps are back again](https://www.theverge.com/tech/1048242/wrapped-2026-spotify-youtube-data-recaps)
-> It’s that time of year again: a flood of apps and services are releasing year-end roundups, highlighting how much data they’ve been tracking about your activity on their platforms throughout ...
+- `Hacker News` [Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap)
+> Article URL: https://www.dwarkesh.com/p/no-internal-external-gap
+Comments URL: https://news.ycombinator.com/item?id=50735572
+Points: 12
+# Comments: 0
+- `Hacker News` [A counterexample to the invariant subspace problem [pdf]](https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf)
+> Article URL: https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf
+Comments URL: https://news.ycombinator.com/item?id=50734752
+Points: 9
+# Comments: 0
+- `Hacker News` [OpenSSH Post-Quantum Cryptography](https://www.openssh.org/pq.html)
+> Article URL: https://www.openssh.org/pq.html
+Comments URL: https://news.ycombinator.com/item?id=50734745
+Points: 8
+# Comments: 0
+- `Hacker News` [What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/)
+> Article URL: https://words.filippo.io/nsa-advisory/
+Comments URL: https://news.ycombinator.com/item?id=50734452
+Points: 135
+# Comments: 33
+- `Hacker News` [Truss: A programming language optimized for agent-written software](https://github.com/finiteloop/truss)
+> Article URL: https://github.com/finiteloop/truss
+Comments URL: https://news.ycombinator.com/item?id=50733838
+Points: 57
+# Comments: 27
+- `Hacker News` [NPM crossed 1T monthly downloads in September](https://jonchurch.com/npm-global-trend/)
+> Article URL: https://jonchurch.com/npm-global-trend/
+Comments URL: https://news.ycombinator.com/item?id=50733695
+Points: 30
+# Comments: 16
+- `Hacker News` [Zig gets improved float parser/formatter](https://codeberg.org/ziglang/zig/pulls/37793)
+> Article URL: https://codeberg.org/ziglang/zig/pulls/37793
+Comments URL: https://news.ycombinator.com/item?id=50733624
+Points: 89
+# Comments: 10
+- `Hacker News` [Amber Eye: a Slay the Spire engine approaching top-level play](https://8e9f.github.io/amber_eye/)
+> Article URL: https://8e9f.github.io/amber_eye/
+Comments URL: https://news.ycombinator.com/item?id=50733552
+Points: 97
+# Comments: 53
+- `Hacker News` [A Counterexample to the Invariant Subspace Problem on ℓ²](https://www.alphaxiv.org/abs/2612.invariant-subspace-problem-counterexample)
+> Article URL: https://www.alphaxiv.org/abs/2612.invariant-subspace-problem-counterexample
+Comments URL: https://news.ycombinator.com/item?id=50733470
+Points: 25
+# Comments: 0
+- `Hacker News` [AI Adoption Is an Org Design Problem](https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem)
+> Article URL: https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem
+Comments URL: https://news.ycombinator.com/item?id=50733215
+Points: 49
+# Comments: 27
+- `TechCrunch` [Someone made a website to help you find your Spotify Wrapped Audio Twin](https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/)
+> Thousands of Spotify listeners are already using an unofficial matchmaking tool to track down their musical soulmates.
+- `TechCrunch` [Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrop...](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/)
+> The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.
+- `TechCrunch` [Flock to lay off 28% of its staff](https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/)
+> The public safety company, which already underwent a staff reduction in October, is cutting another large portion of its workforce.
+- `TechCrunch` [Perplexity caught an autonomous AI hacker trying to steal tokens](https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/)
+> The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.
+- `TechCrunch` [Mastodon redesigns its app, putting custom feeds in the spotlight](https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/)
+> With its latest update and redesign, the decentralized social network is making it easier for users to curate what they see and take control of their social media experience.
+- `TechCrunch` [Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients](https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/)
+> An extortion gang claimed to have over 2 million patient records relating to patients who rely on the provider's platform.
+- `TechCrunch` [Twitch CEO Dan Clancy is stepping down after nearly four years at the helm](https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/)
+> Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear.
+- `TechCrunch` [AI software factories still need human help, says Sonar CEO Tariq Shaukat](https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/)
+> "At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context."
+- `TechCrunch` [Android’s new voice broadcasting feature could make noisy places more accessible](https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/)
+> Google's expanded support for Auracast could help Android users tune into airport or train station announcements, easily listen to muted TVs, and more.
+- `TechCrunch` [Nvidia CEO Jensen Huang’s hearing in a word: Yikes](https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/)
+> In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.
+- `The Verge` [Google says its new Gemini 4 voice model is faster — and can speak before you do](https://www.theverge.com/tech/1048977/google-gemini-4-live-launch)
+> Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is roll...
+- `The Verge` [Xbox is cracking down on achievement stacking](https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review)
+> Xbox is announcing several changes today that are largely geared toward developers, with one update intended to tamp down on giving players a way to get duplicate achievements from different versio...
+- `The Verge` [This big and bold Bose Bluetooth speaker is $120 off right now](https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale)
+> The impressive and waterproof Bose SoundLink Max Bluetooth speaker is on sale for $279 at various retailers, including Amazon, Best Buy, and directly from Bose. That’s over $100 cheaper than the re...
+- `The Verge` [Jensen Huang’s 11-hour crash course on how to lose friends and alienate Congress](https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress)
+> Jensen Huang has previously managed to dazzle a once-skeptical Donald Trump, based on the president's own telling. But 11 hours in a room on Capitol Hill produced unsatisfying results for four of h...
+- `The Verge` [Want to do your own peptide research? There’s a data problem](https://www.theverge.com/column/1048823/optimizer-gray-market-peptide-data-gap)
+> This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. Opt in f...
+- `The Verge` [Twitch’s CEO is stepping down](https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down)
+> Twitch CEO Dan Clancy is stepping down after four years in the role, he announced today in a blog post. The post doesn't name a successor, but Clancy says he'll remain CEO until a new one takes ove...
+- `The Verge` [Mastodon launches a big update with pop-out composer and a visual refresh](https://www.theverge.com/tech/1048839/mastodon-redesign-5-update)
+> Mastodon is getting a big redesign as part of its 10th anniversary, including a new pop-out composer that appears as an overlay on your feed - much like X, Bluesky, and Threads. The composer, which...
+- `The Verge` [Instagram bans ‘unlabeled realistic AI content’ from recommendations](https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked)
+> Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI ...
+- `The Verge` [The latest deals on iPads have erased their price increases](https://www.theverge.com/gadgets/1048676/ipad-pro-air-mini-deal-sale-apple)
+> Cyber Monday is a thing of the past, but some very good deals have stuck around. The latest 13-inch iPad Pro, the 11-inch iPad Air, and even the new 8-inch iPad Mini are selling at either their low...
+- `The Verge` [Algoriddim djay Pro’s TrackSense takes the guesswork out of DJing](https://www.theverge.com/tech/1048649/algoriddim-djay-pro-6-tracksense-ai)
+> Algoriddim's djay Pro 6 adds a host of new AI-powered features that can do everything, even basically DJ for you. TrackSense analyzes all your songs, whether they're stored locally or streamed from...
 
 ---
 *🤖 由 Daily Tech News Collector 自动生成*
