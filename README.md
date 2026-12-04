@@ -4,12 +4,14 @@
 
 <!-- NEWS_START -->
 
-# 📰 每日科技日报 — 2026-12-03
+# 📰 每日科技日报 — 2026-12-04
 
-> 自动收集于 2026-12-03 13:57 | 共 40 条
+> 自动收集于 2026-12-04 00:41 | 共 40 条
 
 ## 🇨🇳 中文科技
 
+- `少数派` [又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊](https://sspai.com/post/119984)
+> 又到年末，一年一度的2026年AppStoreAwards年度应用大奖如期而至。今年，中国大陆地区的AppStore编辑从19款入围作品中选出了五款，四个app奖项分属iPhone、iPad、Mac和 ...查看全文
 - `少数派` [新玩意 257｜少数派的编辑们最近买了啥？](https://sspai.com/post/119988)
 > 编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ...查看全文
 - `少数派` [Oura Ring 5 体验：一枚替代不了手表的戒指](https://sspai.com/post/119957)
@@ -28,101 +30,98 @@
 > 除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文
 - `少数派` [往返日本数次，这是我的东京购物地图](https://sspai.com/post/119848)
 > Hello Tokyo，下次我再带着空行李与你相见。查看全文
-- `少数派` [怀旧手记｜联想天玑 1000：一台试图「与世界同步」的国产 PDA](https://sspai.com/post/119006)
-> 你可能没见过的联想掌上电脑。查看全文
 
 ## 🌍 国际科技
 
-- `Hacker News` [All Software Sucks](https://harmful.cat-v.org/software/)
-> Article URL: https://harmful.cat-v.org/software/
-Comments URL: https://news.ycombinator.com/item?id=50745164
-Points: 9
-# Comments: 2
-- `Hacker News` [Why is "Will Jesus Christ return" a Polymarket bet?](https://www.hughparry.com/blog/why-is-jesus-returns-a-polymarket-bet/)
-> Article URL: https://www.hughparry.com/blog/why-is-jesus-returns-a-polymarket-bet/
-Comments URL: https://news.ycombinator.com/item?id=50745141
-Points: 30
-# Comments: 10
-- `Hacker News` [Stop It. Just Stop It](https://www.science.org/content/blog-post/stop-it-just-stop-it)
-> Article URL: https://www.science.org/content/blog-post/stop-it-just-stop-it
-Comments URL: https://news.ycombinator.com/item?id=50744748
-Points: 241
-# Comments: 85
-- `Hacker News` [Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust](https://github.com/hyscaler/HyScribe)
-> Article URL: https://github.com/hyscaler/HyScribe
-Comments URL: https://news.ycombinator.com/item?id=50744619
-Points: 21
-# Comments: 16
-- `Hacker News` [Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/)
-> Article URL: https://blog.cloudflare.com/project-quantum-leap/
-Comments URL: https://news.ycombinator.com/item?id=50744609
-Points: 181
-# Comments: 109
-- `Hacker News` [Free weekly UK online supermarket shelf-price index (CC BY 4.0 CSV)](https://data.yappman.com/shelf-price-index/)
-> Article URL: https://data.yappman.com/shelf-price-index/
-Comments URL: https://news.ycombinator.com/item?id=50743564
-Points: 60
-# Comments: 40
-- `Hacker News` [Anatomy of an AI Kill Chain](https://ai-killchain.airwars.org)
-> Article URL: https://ai-killchain.airwars.org
-Comments URL: https://news.ycombinator.com/item?id=50742477
-Points: 322
-# Comments: 230
-- `Hacker News` [Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios](https://github.com/welcome-to-the-sunny-side/misa77/tree/main)
-> Article URL: https://github.com/welcome-to-the-sunny-side/misa77/tree/main
-Comments URL: https://news.ycombinator.com/item?id=50742379
-Points: 118
+- `Hacker News` [Personal Finance in Claude](https://claude.com/resources/articles/introducing-personal-finance-in-claude)
+> Article URL: https://claude.com/resources/articles/introducing-personal-finance-in-claude
+Comments URL: https://news.ycombinator.com/item?id=50754549
+Points: 6
+# Comments: 5
+- `Hacker News` [Nvidia CEO faces ridicule and rebuke from both parties over affair scandal](https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/)
+> Article URL: https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/
+Comments URL: https://news.ycombinator.com/item?id=50754174
+Po...
+- `Hacker News` [Video-rate wavefront capture and replay: toward holographic telepresence](https://www.oejournal.org/oea/article/doi/10.29026/oea.2026.260001)
+> Article URL: https://www.oejournal.org/oea/article/doi/10.29026/oea.2026.260001
+Comments URL: https://news.ycombinator.com/item?id=50753330
+Points: 10
+# Comments: 4
+- `Hacker News` [How I Stopped Dreading 9000-Line PRs and Remain the Engineer](https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer)
+> Article URL: https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer
+Comments URL: https://news.ycombinator.com/item?id=50752914
+Points: 15
+# Comments: 13
+- `Hacker News` [macOS 27.3: New "Accessibility" Permission Warning Is Beyond Ridiculous](https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/)
+> Article URL: https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/
+Comments URL: https://news.ycombinator.com/item?id=50752861
+Points: 172
+# Comments: 103
+- `Hacker News` [Honeypots that hack the hacking agent back](https://github.com/NebuSec/ArtexPot)
+> Article URL: https://github.com/NebuSec/ArtexPot
+Comments URL: https://news.ycombinator.com/item?id=50752625
+Points: 22
+# Comments: 5
+- `Hacker News` [Redmond WA Police secretly implemented AI mass surveillance](https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/)
+> Article URL: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/
+Comments URL: https://news.ycombinator.com/item?id=50752383
+Points: 211
+# Comments: 187
+- `Hacker News` [Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090)
+> Article URL: https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090
+Comments URL: https://news.ycombinator.com/item?id=50751970
+Points: 148
+# Comments: 31
+- `Hacker News` [How to hard-fork to save most funds in a quantum emergency (2024)](https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901)
+> Article URL: https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901
+Comments URL: https://news.ycombinator.com/item?id=50751763
+Points: 116
 # Comments: 37
-- `Hacker News` [Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again](https://jiga.io/about-us/)
-> Article URL: https://jiga.io/about-us/
-Comments URL: https://news.ycombinator.com/item?id=50741799
-Points: 0
-# Comments: 0
-- `Hacker News` [Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography/)
-> Article URL: https://openai.com/index/joint-statement-post-quantum-cryptography/
-Comments URL: https://news.ycombinator.com/item?id=50740554
-Points: 406
-# Comments: 380
-- `TechCrunch` [Inertia Enterprises needs 100M laser diodes for a single fusion power plant. Here’s how it will b...](https://techcrunch.com/2026/12/03/inertia-enterprises-needs-100m-laser-diodes-for-a-single-fusion-power-plant-heres-how-it-will-build-one/)
-> Inertia Enterprises wants to build a power plant with 1,000 lasers, but first it needs to build one. Here's how that will happen.
-- `TechCrunch` [This geothermal startup is betting lasers can slash drilling costs 95%](https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/)
-> Superhot rock geothermal could end debates about data center power, and TerraWave says its lasers could cut drilling costs by 20x.
-- `TechCrunch` [Tiger Global in talks to back India’s BharatPe at a steep valuation cut](https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/)
-> BharatPe is seeking around $100 million in fresh funding at different valuations for existing and new investors.
-- `TechCrunch` [OpenAI reverses Cursor cutoff after new deal with SpaceX](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/)
-> Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.
-- `TechCrunch` [AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend](https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/)
-> AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.
-- `TechCrunch` [Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores](https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/)
-> The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup. Still, the Duo is a huge seller, and continues ...
-- `TechCrunch` [Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed](https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/)
-> The famed founder didn't divulge  details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents.
-- `TechCrunch` [Waymo is opening its robotaxi services to teens in 6 more cities](https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/)
-> Teens can now hail Waymo robotaxis in eight cities total.
-- `TechCrunch` [Someone made a website to help you find your Spotify Wrapped Audio Twin](https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/)
-> Thousands of Spotify listeners are already using an unofficial matchmaking tool to track down their musical soulmates.
-- `TechCrunch` [Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrop...](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/)
-> The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.
-- `The Verge` [2026 showed that Windows cannot be Xbox](https://www.theverge.com/games/1048947/windows-is-not-future-of-xbox-editorial-2026-helix-ally)
-> One year ago, Microsoft said it would make Windows "the best place to play." The company had just recently released its first "Xbox" handhelds, marketing the new Ally portables as the way to "#play...
-- `The Verge` [Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption](https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement)
-> An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protection...
-- `The Verge` [Nvidia’s head lawyer just made Jensen Huang look even worse](https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview)
-> Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday. But the answers they got onl...
-- `The Verge` [GameStop is auctioning off the ‘Game Informer Vault’](https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction)
-> GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it's auctioning off the "Game Informer Vault," a collection that t...
-- `The Verge` [The iPhone Duo might have more hinge issues](https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs)
-> Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an "issue" impacting the inner display and recommending that aff...
-- `The Verge` [Google Meet’s new ‘Capturing’ badge shows a call is being recorded](https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed)
-> Google is adding a big new "Capturing" badge to Meet calls to indicate when features like recording or transcription are in use. As detailed in a blog post: To make it clearer when a meeting is bei...
-- `The Verge` [Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects](https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale)
-> Some of the most thoughtful holiday gifts are the ones that let you make stuff yourself. The Cricut Joy 2 is a small cutting machine that makes it easy to create personalized tote bags, stickers, w...
-- `The Verge` [Google says its new Gemini 4 voice model is faster — and can speak before you do](https://www.theverge.com/tech/1048977/google-gemini-4-live-launch)
-> Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is roll...
-- `The Verge` [Xbox is cracking down on achievement stacking](https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review)
-> Xbox is announcing several changes today that are largely geared toward developers, with one update intended to tamp down on giving players a way to get duplicate achievements from different versio...
-- `The Verge` [This big and bold Bose Bluetooth speaker is $120 off right now](https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale)
-> The impressive and waterproof Bose SoundLink Max Bluetooth speaker is on sale for $279 at various retailers, including Amazon, Best Buy, and directly from Bose. That’s over $100 cheaper than the re...
+- `Hacker News` [NixOS 26.11](https://nixos.org/blog/announcements/2026/nixos-2611/)
+> Article URL: https://nixos.org/blog/announcements/2026/nixos-2611/
+Comments URL: https://news.ycombinator.com/item?id=50751083
+Points: 335
+# Comments: 144
+- `TechCrunch` [T. Rowe Price raises $880M for late-stage startups](https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/)
+> T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.
+- `TechCrunch` [Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/)
+> Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.
+- `TechCrunch` [Jensen Huang lied to Congress and should be prosecuted, Warren says](https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/)
+> The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.
+- `TechCrunch` [Inference startup Baseten raises $3B at $30B valuation](https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/)
+> This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.
+- `TechCrunch` [Trump backs congressional investigation into Nvidia CEO Jensen Huang](https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/)
+> President Trump signaled that he supported a "strong, tough, and concise" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.
+- `TechCrunch` [Vibe-coding startups look to advertising for growth, but spam risks loom](https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/)
+> Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.
+- `TechCrunch` [US banks are sharing Social Security numbers with advertising giants Reddit and X](https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/)
+> One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising c...
+- `TechCrunch` [Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’](https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/)
+> Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robin Denholm said.
+- `TechCrunch` [Cognition reaches $78B valuation just 3 months after hitting $48B](https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/)
+> Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.
+- `TechCrunch` [The most important indicator in AI hasn’t turned red yet](https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/)
+> Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.
+- `The Verge` [Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks](https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence)
+> At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an "abundant" future - while dutifully ignor...
+- `The Verge` [Silicon Valley, is this your king?](https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress)
+> You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously comp...
+- `The Verge` [Rumors of the encryption AI apocalypse keep coming](https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors)
+> The warnings have become dire. "Do not ignore this. Do not underestimate it," Cloudflare CEO Matthew Prince wrote on X. "hearing … it's probably over for [Bitcoin]," read a popular X post. More adv...
+- `The Verge` [9 big moments from Jensen Huang’s hearing](https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments)
+> Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questi...
+- `The Verge` [Congress to Jensen: Seriously?](https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing)
+> In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of th...
+- `The Verge` [Twitch’s new CEO says gaming prepared him to become an executive](https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming)
+> Twitch announced today that its new CEO will be Stephen Gillett, who is currently the CEO of the health tech company Verily. The news comes one day after Dan Clancy, Twitch's current CEO, said he w...
+- `The Verge` [Google’s easy-to-use mesh router is on sale for nearly a third of its usual price](https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026)
+> When it comes to home Wi-Fi, I’m firmly in the camp of “if it ain’t broke, don’t fix it,” but the Google Nest WiFi Pro might convince me to finally upgrade my aging setup. At just $69.99 per unit f...
+- `The Verge` [OpenAI slapped with a human rights complaint over its climate pollution](https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate)
+> OpenAI is failing to prevent "human rights harms" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council al...
+- `The Verge` [Sony is offering preorders for refurbished PS5s — this is where we’re at](https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders)
+> If you’ve been scrambling to buy a PlayStation 5 to gift for the holidays, or just to give yourself to play Grand Theft Auto VI, you know how difficult it’s been to find one. Third-party sellers ar...
+- `The Verge` [Amazon and Best Buy are running ‘buy two get one free’ video game sales](https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale)
+> Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony PlayStation 5 and X...
 
 ---
 *🤖 由 Daily Tech News Collector 自动生成*
