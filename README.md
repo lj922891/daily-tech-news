@@ -6,10 +6,14 @@
 
 # 📰 每日科技日报 — 2026-12-05
 
-> 自动收集于 2026-12-05 07:03 | 共 40 条
+> 自动收集于 2026-12-05 19:36 | 共 40 条
 
 ## 🇨🇳 中文科技
 
+- `少数派` [具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证](https://sspai.com/prime/story/inside-release-notes-261205)
+> [......]查看全文本文为会员文章，出自《单篇文章》，订阅后可阅读全文。
+- `少数派` [浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款](https://sspai.com/post/120053)
+> 我们又为你搜集了 7 款值得一试的浏览器扩展，其中既有派友自荐和社区分享的小工具，也有最近冒头的新面孔。查看全文
 - `少数派` [本周看什么 | 最近值得一看的 9 部作品](https://sspai.com/post/120038)
 > ☕️TL;DR近期佳作推荐：[电影]辩护倒数、[法剧]保罗、[动画]愚者之夜、[电影]每时每刻、[纪录片]泰森、[纪录片]马修·派瑞：老友最后的传记、🔦[纪录片]守护解放西·传承季、[真人秀]只是异性 ...查看全文
 - `少数派` [怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本](https://sspai.com/post/119145)
@@ -26,65 +30,67 @@
 > 设备换了一代又一代，真正决定生活走向的，始终还是屏幕之外的我自己。查看全文
 - `少数派` [派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等](https://sspai.com/post/119930)
 > OpenAI 推出 GPT-6.2 Cyber 网络安全模型、Wine 原生支持 Apple Silicon 等。查看全文
-- `少数派` [一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框](https://sspai.com/post/119918)
-> 告新版运行对话框和新版搜索即将推送，但如果你不打算等……查看全文
-- `少数派` [入门到精通：从今天开始成为感冒专家](https://sspai.com/post/84574)
-> 感冒，这个看似微不足道的小病，似乎却成了人类和疾病斗争的缩影。查看全文
 
 ## 🌍 国际科技
 
-- `Hacker News` [Pipedream Cybersecurity Incident](https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE)
-> Article URL: https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE
-Comments URL: https://news.ycombinator.com/item?id=50770684
-Points: 7
-# Comments: 1
-- `Hacker News` [BetterSPICE is a free, open-source SPICE circuit simulator](https://bspicesim.com/)
-> Article URL: https://bspicesim.com/
-Comments URL: https://news.ycombinator.com/item?id=50770393
-Points: 37
-# Comments: 8
-- `Hacker News` [What broke when I enabled PQC for Git and SSH](https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f)
-> Article URL: https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f
-Comments URL: https://news.ycombinator.com/item?id=50770294
-Points: 47
-# Comments: 10
-- `Hacker News` [Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert](https://www.triplebit.org/blog/pqc-2026-caddy/)
-> Article URL: https://www.triplebit.org/blog/pqc-2026-caddy/
-Comments URL: https://news.ycombinator.com/item?id=50769564
+- `Hacker News` [DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166](https://dreamstation.systems/personal/dkimdebian.html)
+> Article URL: https://dreamstation.systems/personal/dkimdebian.html
+Comments URL: https://news.ycombinator.com/item?id=50776787
 Points: 13
 # Comments: 0
-- `Hacker News` [OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf)
-> https://github.com/openai/math/tree/main/preprints/Exotic-fo...
+- `Hacker News` [Show HN: Ibex a C++ engine for Polars and standalone DSL](https://ibexlang.org/polars.html)
+> IbexEngine is an alternative execution engine for Polars, using an approach similar to cuDF's. Write a lazy Polars pipeline, collect() them with the IbexEngine() and get a Polars DataFrame:    from...
+- `Hacker News` [Yes, P-256 is probably cooked](https://www.int08h.com/post/how-cooked-are-your-keys/)
+> Article URL: https://www.int08h.com/post/how-cooked-are-your-keys/
+Comments URL: https://news.ycombinator.com/item?id=50775795
+Points: 5
+# Comments: 1
+- `Hacker News` [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
+> https://openai.com/index/joint-statement-recent-advances-cry...
 
-Comments URL: https://news.ycombinator.com/item?id=50769342
-Points: 159
-# Comments: 84
-- `Hacker News` [Tinybrowser: A browser running directly in the browser](https://tinybrowser.ericc.ch/)
-> Article URL: https://tinybrowser.ericc.ch/
-Comments URL: https://news.ycombinator.com/item?id=50769304
-Points: 87
-# Comments: 39
-- `Hacker News` [Make Me a Million-Bench: a benchmark where AIs build companies in the real world](https://andonlabs.com/evals/mmm-bench)
-> Article URL: https://andonlabs.com/evals/mmm-bench
-Comments URL: https://news.ycombinator.com/item?id=50769052
-Points: 61
-# Comments: 45
-- `Hacker News` [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/)
-> Article URL: https://echo.ls/dots-cwc/
-Comments URL: https://news.ycombinator.com/item?id=50768834
-Points: 447
-# Comments: 183
-- `Hacker News` [How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys)
-> Article URL: https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys
-Comments URL: https://news.ycombinator.com/item?id=50767789
-Points: 214
-# Comments: 88
-- `Hacker News` [OpenAI's matrix multiplication paper solved a harder problem in computer science](https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/)
-> https://archive.ph/vNsW4
-
-Comments URL: https://news.ycombinator.com/item?id=50767519
-Points: 149
-# Comments: 22
+Comments URL: https://news.ycombinator.com/item?id=50775641
+Points: 368
+# Comments: 338
+- `Hacker News` [Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote](https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote)
+> Article URL: https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote
+Comments URL: https://news.ycombinator.com/item?id=50775540
+Points: 81
+# Comme...
+- `Hacker News` [Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/)
+> Article URL: https://mistral.ai/products/vibe/
+Comments URL: https://news.ycombinator.com/item?id=50774578
+Points: 163
+# Comments: 58
+- `Hacker News` [Exercise may increase muscle size primarily by reducing protein breakdown](https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1)
+> Article URL: https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1
+Comments URL: https://news.ycombinator.com/item?id=50773964
+Points: 120
+# Comments: 32
+- `Hacker News` [AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment](https://journals.sagepub.com/doi/10.1177/10949968261487442)
+> Article URL: https://journals.sagepub.com/doi/10.1177/10949968261487442
+Comments URL: https://news.ycombinator.com/item?id=50773867
+Points: 65
+# Comments: 16
+- `Hacker News` [Reinforcement Learning from Verifiable Rewards (eBook)](https://rlvrbook.com/)
+> Article URL: https://rlvrbook.com/
+Comments URL: https://news.ycombinator.com/item?id=50773827
+Points: 65
+# Comments: 3
+- `Hacker News` [Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic](https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/)
+> Article URL: https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/
+Comments URL: https://news.ycombinator.com/item?id=50773634
+Points: 52
+# Comments: 26
+- `TechCrunch` [YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/)
+> YouTube stopped short of removing or fully demonetizing AI-generated music.
+- `TechCrunch` [XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package](https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/)
+> The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.
+- `TechCrunch` [Jensen Huang does not recall](https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/)
+> Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.
+- `TechCrunch` [Pebble’s $75 ring puts AI agents at your fingertips](https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/)
+> Pebble's Index 01 can take good notes and reminders, even if you don't use AI.
+- `TechCrunch` [8 more iPhone Duo apps that put its foldable screen to good use](https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/)
+> With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.
 - `TechCrunch` [In new SEC filing, Nvidia faults its own bosses as Huang probe continues](https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/)
 > Explaining why its quarterly report is late, the company pointed to a problem with the "tone at the top."
 - `TechCrunch` [OpenAI’s annualized revenue reportedly hovers at $50B](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/)
@@ -95,16 +101,16 @@ Points: 149
 > You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.
 - `TechCrunch` [OpenAI is restricting its independent evaluators, Apollo Research exec says](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/)
 > OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.
-- `TechCrunch` [India gives global startup investors a clearer tax playbook after Tiger Global setback](https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/)
-> Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.
-- `TechCrunch` [Jensen Huang’s testimony has made Nvidia’s mess a lot bigger](https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/)
-> Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.
-- `TechCrunch` [No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)](https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/)
-> The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.
-- `TechCrunch` [Data centers and startups face big changes with new permitting bill](https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/)
-> The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.
-- `TechCrunch` [The biggest obstacle to runaway AI is paying for compute](https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/)
-> A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.
+- `The Verge` [Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google](https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview)
+> Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded...
+- `The Verge` [Hallmark’s PlayStation ornament is a great console replica for just $20](https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale)
+> As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of ’95. That’s probably why Hallmark’s new-ish Keeps...
+- `The Verge` [How to train your robot, with Odyssey CEO Oliver Cameron](https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation)
+> We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models tha...
+- `The Verge` [Solitaire is having a moment](https://www.theverge.com/entertainment/1050453/solitaire-games-2026)
+> At the same time that I've been immersed in the most realistic virtual world ever created, I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubi...
+- `The Verge` [A great new app for saving almost anything](https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer)
+> Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at ...
 - `The Verge` [Chamberlain is giving itself a permanent license to your data and may use it to train AI](https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license)
 > Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach...
 - `The Verge` [TSMC breaks ground on fifth Arizona chipmaking plant](https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm)
@@ -115,16 +121,6 @@ Points: 149
 > Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the ...
 - `The Verge` [The Verge’s 2026 holiday gift guide](https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026)
 > Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have ...
-- `The Verge` [Trump is flip-flopping on Jensen Huang — or is he?](https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth)
-> President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he c...
-- `The Verge` [Apple’s latest entry-level AirPods are on sale for just $99 today](https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale)
-> Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holi...
-- `The Verge` [Sonos adds iPhone home screen widgets to its iOS app](https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets)
-> After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and fav...
-- `The Verge` [The director of The Incredibles made a slick sci-fi caper for Netflix](https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix)
-> Few directors have had the impact on animation that Brad Bird has. His first three projects as director were The Iron Giant, The Incredibles, and Ratatouille, all of which left a lasting mark on th...
-- `The Verge` [Jensen Huang’s testimony does not compute](https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute)
-> Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers;...
 
 ---
 *🤖 由 Daily Tech News Collector 自动生成*
