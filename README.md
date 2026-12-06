@@ -4,9 +4,9 @@
 
 <!-- NEWS_START -->
 
-# 📰 每日科技日报 — 2026-12-05
+# 📰 每日科技日报 — 2026-12-06
 
-> 自动收集于 2026-12-05 19:36 | 共 40 条
+> 自动收集于 2026-12-06 06:53 | 共 40 条
 
 ## 🇨🇳 中文科技
 
@@ -33,54 +33,56 @@
 
 ## 🌍 国际科技
 
-- `Hacker News` [DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166](https://dreamstation.systems/personal/dkimdebian.html)
-> Article URL: https://dreamstation.systems/personal/dkimdebian.html
-Comments URL: https://news.ycombinator.com/item?id=50776787
-Points: 13
-# Comments: 0
-- `Hacker News` [Show HN: Ibex a C++ engine for Polars and standalone DSL](https://ibexlang.org/polars.html)
-> IbexEngine is an alternative execution engine for Polars, using an approach similar to cuDF's. Write a lazy Polars pipeline, collect() them with the IbexEngine() and get a Polars DataFrame:    from...
-- `Hacker News` [Yes, P-256 is probably cooked](https://www.int08h.com/post/how-cooked-are-your-keys/)
-> Article URL: https://www.int08h.com/post/how-cooked-are-your-keys/
-Comments URL: https://news.ycombinator.com/item?id=50775795
-Points: 5
+- `Hacker News` [OpenSSH adds support for composite ML-DSA 87 / ECDSA p384](https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94)
+> Article URL: https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94
+Comments URL: https://news.ycombinator.com/item?id=50781297
+Points: 28
+# Comments: 4
+- `Hacker News` [A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto](https://polyproto.org/blog/2026/12/04/pqc-situation/)
+> Article URL: https://polyproto.org/blog/2026/12/04/pqc-situation/
+Comments URL: https://news.ycombinator.com/item?id=50781274
+Points: 6
 # Comments: 1
-- `Hacker News` [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
-> https://openai.com/index/joint-statement-recent-advances-cry...
-
-Comments URL: https://news.ycombinator.com/item?id=50775641
-Points: 368
-# Comments: 338
-- `Hacker News` [Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote](https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote)
-> Article URL: https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote
-Comments URL: https://news.ycombinator.com/item?id=50775540
-Points: 81
-# Comme...
-- `Hacker News` [Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/)
-> Article URL: https://mistral.ai/products/vibe/
-Comments URL: https://news.ycombinator.com/item?id=50774578
-Points: 163
-# Comments: 58
-- `Hacker News` [Exercise may increase muscle size primarily by reducing protein breakdown](https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1)
-> Article URL: https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1
-Comments URL: https://news.ycombinator.com/item?id=50773964
-Points: 120
-# Comments: 32
-- `Hacker News` [AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment](https://journals.sagepub.com/doi/10.1177/10949968261487442)
-> Article URL: https://journals.sagepub.com/doi/10.1177/10949968261487442
-Comments URL: https://news.ycombinator.com/item?id=50773867
-Points: 65
-# Comments: 16
-- `Hacker News` [Reinforcement Learning from Verifiable Rewards (eBook)](https://rlvrbook.com/)
-> Article URL: https://rlvrbook.com/
-Comments URL: https://news.ycombinator.com/item?id=50773827
-Points: 65
-# Comments: 3
-- `Hacker News` [Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic](https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/)
-> Article URL: https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/
-Comments URL: https://news.ycombinator.com/item?id=50773634
-Points: 52
+- `Hacker News` [Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)](https://github.com/csa7mdm/a2a-gateway)
+> Article URL: https://github.com/csa7mdm/a2a-gateway
+Comments URL: https://news.ycombinator.com/item?id=50781207
+Points: 4
+# Comments: 0
+- `Hacker News` [Pioneer Head Unit Animations](https://github.com/youxufkhan/carozerra)
+> Article URL: https://github.com/youxufkhan/carozerra
+Comments URL: https://news.ycombinator.com/item?id=50781172
+Points: 8
+# Comments: 2
+- `Hacker News` [New York court bars Kalshi from offering sports bets to users under 21](https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/)
+> Article URL: https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/
+Comments URL: https://news.ycombinator.com/item?id=50781026
+P...
+- `Hacker News` [MAI Transcribe 2.5: The new frontier of speech recognition](https://microsoft.ai/news/mai-transcribe-2-5/)
+> Article URL: https://microsoft.ai/news/mai-transcribe-2-5/
+Comments URL: https://news.ycombinator.com/item?id=50780836
+Points: 133
 # Comments: 26
+- `Hacker News` [Time to Replace the Managers with AI?](https://openexecutive.ai)
+> Article URL: https://openexecutive.ai
+Comments URL: https://news.ycombinator.com/item?id=50780803
+Points: 8
+# Comments: 7
+- `Hacker News` [Practical Quantum Safe Bitcoin](https://github.com/EspressoSystems/PQSB)
+> Article URL: https://github.com/EspressoSystems/PQSB
+Comments URL: https://news.ycombinator.com/item?id=50780464
+Points: 26
+# Comments: 16
+- `Hacker News` [Plato's Key-a rotation and a global scale let an LLM use other's representations](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key)
+> Article URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key
+Comments URL: https://news.ycombinator.com/item?id=50780294
+Points: 49
+# Comments: 2
+- `Hacker News` [Gaia unveils two-billion-star map of our galaxy and beyond](https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond)
+> Article URL: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond
+Comments URL: https://news.ycombinator.com/item?id=50780204
+P...
+- `TechCrunch` [OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)
+> OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.
 - `TechCrunch` [YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/)
 > YouTube stopped short of removing or fully demonetizing AI-generated music.
 - `TechCrunch` [XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package](https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/)
@@ -99,8 +101,14 @@ Points: 52
 > Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.
 - `TechCrunch` [TSMC adds $100B to Arizona factory because everyone is thirsty for chips](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/)
 > You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.
-- `TechCrunch` [OpenAI is restricting its independent evaluators, Apollo Research exec says](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/)
-> OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.
+- `The Verge` [Brooklyn art space faces backlash after hosting Palantir holiday party](https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party)
+> Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including reside...
+- `The Verge` [Yo, one of the most pointless apps ever, is back](https://www.theverge.com/tech/1050940/yo-social-app-back)
+> A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a "yo" to a friend - literally just the word "yo" - and then ...
+- `The Verge` [Fortnite launches its ‘next era’ with a new way to play](https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person)
+> Epic Games is rebooting Fortnite once again, and the game's "next era," called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match w...
+- `The Verge` [OpenAI and Anthropic found ‘weaknesses’ in internet cryptography](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography)
+> OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of ...
 - `The Verge` [Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google](https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview)
 > Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded...
 - `The Verge` [Hallmark’s PlayStation ornament is a great console replica for just $20](https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale)
@@ -113,14 +121,6 @@ Points: 52
 > Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at ...
 - `The Verge` [Chamberlain is giving itself a permanent license to your data and may use it to train AI](https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license)
 > Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach...
-- `The Verge` [TSMC breaks ground on fifth Arizona chipmaking plant](https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm)
-> Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech ...
-- `The Verge` [Drugs aren’t good for everyone](https://www.theverge.com/tldr/1050779/dare-for-adults)
-> You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few f...
-- `The Verge` [Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook](https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook)
-> Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the ...
-- `The Verge` [The Verge’s 2026 holiday gift guide](https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026)
-> Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have ...
 
 ---
 *🤖 由 Daily Tech News Collector 自动生成*
