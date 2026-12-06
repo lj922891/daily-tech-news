@@ -6,10 +6,12 @@
 
 # 📰 每日科技日报 — 2026-12-06
 
-> 自动收集于 2026-12-06 06:53 | 共 40 条
+> 自动收集于 2026-12-06 19:34 | 共 40 条
 
 ## 🇨🇳 中文科技
 
+- `少数派` [OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求](https://sspai.com/post/119330)
+> Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文
 - `少数派` [具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证](https://sspai.com/prime/story/inside-release-notes-261205)
 > [......]查看全文本文为会员文章，出自《单篇文章》，订阅后可阅读全文。
 - `少数派` [浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款](https://sspai.com/post/120053)
@@ -28,59 +30,61 @@
 > 编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ...查看全文
 - `少数派` [Oura Ring 5 体验：一枚替代不了手表的戒指](https://sspai.com/post/119957)
 > 设备换了一代又一代，真正决定生活走向的，始终还是屏幕之外的我自己。查看全文
-- `少数派` [派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等](https://sspai.com/post/119930)
-> OpenAI 推出 GPT-6.2 Cyber 网络安全模型、Wine 原生支持 Apple Silicon 等。查看全文
 
 ## 🌍 国际科技
 
-- `Hacker News` [OpenSSH adds support for composite ML-DSA 87 / ECDSA p384](https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94)
-> Article URL: https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94
-Comments URL: https://news.ycombinator.com/item?id=50781297
-Points: 28
-# Comments: 4
-- `Hacker News` [A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto](https://polyproto.org/blog/2026/12/04/pqc-situation/)
-> Article URL: https://polyproto.org/blog/2026/12/04/pqc-situation/
-Comments URL: https://news.ycombinator.com/item?id=50781274
-Points: 6
-# Comments: 1
-- `Hacker News` [Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)](https://github.com/csa7mdm/a2a-gateway)
-> Article URL: https://github.com/csa7mdm/a2a-gateway
-Comments URL: https://news.ycombinator.com/item?id=50781207
-Points: 4
+- `Hacker News` [Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan](https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/)
+> Article URL: https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/
+Comments URL: https://news.ycombinator.com/item?id=50786310
+Points: 7
+# Comments: 5
+- `Hacker News` [How fast can you break an elliptic curve?](https://ecdlp.live/)
+> Article URL: https://ecdlp.live/
+Comments URL: https://news.ycombinator.com/item?id=50785772
+Points: 80
+# Comments: 20
+- `Hacker News` [Mid-conversation system instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/)
+> Article URL: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/
+Comments URL: https://news.ycombinator.com/item?id=50785466
+Points: 37
+# Comments: 9
+- `Hacker News` [US home prices: record highs in dollars, but not after inflation](https://datascienceplus.com/inflation-adjusted-home-prices-in-r-record-highs-in-dollars-but-how-once-you-take-out-inflation/)
+> Article URL: https://datascienceplus.com/inflation-adjusted-home-prices-in-r-record-highs-in-dollars-but-how-once-you-take-out-inflation/
+Comments URL: https://news.ycombinator.com/item?id=50785433...
+- `Hacker News` [Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES](https://artie.com/careers)
+> Article URL: https://artie.com/careers
+Comments URL: https://news.ycombinator.com/item?id=50785408
+Points: 0
 # Comments: 0
-- `Hacker News` [Pioneer Head Unit Animations](https://github.com/youxufkhan/carozerra)
-> Article URL: https://github.com/youxufkhan/carozerra
-Comments URL: https://news.ycombinator.com/item?id=50781172
-Points: 8
-# Comments: 2
-- `Hacker News` [New York court bars Kalshi from offering sports bets to users under 21](https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/)
-> Article URL: https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/
-Comments URL: https://news.ycombinator.com/item?id=50781026
-P...
-- `Hacker News` [MAI Transcribe 2.5: The new frontier of speech recognition](https://microsoft.ai/news/mai-transcribe-2-5/)
-> Article URL: https://microsoft.ai/news/mai-transcribe-2-5/
-Comments URL: https://news.ycombinator.com/item?id=50780836
-Points: 133
-# Comments: 26
-- `Hacker News` [Time to Replace the Managers with AI?](https://openexecutive.ai)
-> Article URL: https://openexecutive.ai
-Comments URL: https://news.ycombinator.com/item?id=50780803
-Points: 8
-# Comments: 7
-- `Hacker News` [Practical Quantum Safe Bitcoin](https://github.com/EspressoSystems/PQSB)
-> Article URL: https://github.com/EspressoSystems/PQSB
-Comments URL: https://news.ycombinator.com/item?id=50780464
-Points: 26
-# Comments: 16
-- `Hacker News` [Plato's Key-a rotation and a global scale let an LLM use other's representations](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key)
-> Article URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key
-Comments URL: https://news.ycombinator.com/item?id=50780294
-Points: 49
-# Comments: 2
-- `Hacker News` [Gaia unveils two-billion-star map of our galaxy and beyond](https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond)
-> Article URL: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond
-Comments URL: https://news.ycombinator.com/item?id=50780204
-P...
+- `Hacker News` [Using Kindle Paperwhite first gen (5th gen) in 2026](https://issei.space/blog/kindle-paperwhite-5th-gen-2026/)
+> Article URL: https://issei.space/blog/kindle-paperwhite-5th-gen-2026/
+Comments URL: https://news.ycombinator.com/item?id=50785178
+Points: 39
+# Comments: 29
+- `Hacker News` [Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB](https://cactuscompute.com/blog/mirage)
+> Article URL: https://cactuscompute.com/blog/mirage
+Comments URL: https://news.ycombinator.com/item?id=50785139
+Points: 29
+# Comments: 6
+- `Hacker News` [Project Gutenberg stuck offline after vandal turns book pages into link farm](https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326)
+> Article URL: https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326
+Comments URL: https://news.ycombinator.com/ite...
+- `Hacker News` [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/)
+> Article URL: https://www.dogatekin.com/blog/zurich-cryptogram/
+Comments URL: https://news.ycombinator.com/item?id=50785014
+Points: 202
+# Comments: 30
+- `Hacker News` [Making Open-Source Models Reliable Research Assistants for Mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en)
+> Article URL: https://hy.tencent.ai/research/hymath?langVersion=en
+Comments URL: https://news.ycombinator.com/item?id=50784883
+Points: 540
+# Comments: 190
+- `TechCrunch` [TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis](https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/)
+> Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.
+- `TechCrunch` [Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’](https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/)
+> Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”
+- `TechCrunch` [Done obsessing over Spotify Wrapped? Meet the copycats](https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/)
+> Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.
 - `TechCrunch` [OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)
 > OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.
 - `TechCrunch` [YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/)
@@ -95,12 +99,16 @@ P...
 > With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.
 - `TechCrunch` [In new SEC filing, Nvidia faults its own bosses as Huang probe continues](https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/)
 > Explaining why its quarterly report is late, the company pointed to a problem with the "tone at the top."
-- `TechCrunch` [OpenAI’s annualized revenue reportedly hovers at $50B](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/)
-> Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.
-- `TechCrunch` [Yo is back to remind us of a time when the internet was fun](https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/)
-> Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.
-- `TechCrunch` [TSMC adds $100B to Arizona factory because everyone is thirsty for chips](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/)
-> You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.
+- `The Verge` [Apple could build an App Store for AI agents](https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store)
+> We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get...
+- `The Verge` [The uncredited father of the CD has died](https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died)
+> James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could...
+- `The Verge` [YouTube is demonetizing AI music](https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music)
+> YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music f...
+- `The Verge` [Framework’s Laptop 12 is still flawed but it’s more fun with Linux](https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review)
+> From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Wind...
+- `The Verge` [There are too many yearly app recaps](https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many)
+> This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM E...
 - `The Verge` [Brooklyn art space faces backlash after hosting Palantir holiday party](https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party)
 > Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including reside...
 - `The Verge` [Yo, one of the most pointless apps ever, is back](https://www.theverge.com/tech/1050940/yo-social-app-back)
@@ -111,16 +119,6 @@ P...
 > OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of ...
 - `The Verge` [Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google](https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview)
 > Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded...
-- `The Verge` [Hallmark’s PlayStation ornament is a great console replica for just $20](https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale)
-> As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of ’95. That’s probably why Hallmark’s new-ish Keeps...
-- `The Verge` [How to train your robot, with Odyssey CEO Oliver Cameron](https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation)
-> We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models tha...
-- `The Verge` [Solitaire is having a moment](https://www.theverge.com/entertainment/1050453/solitaire-games-2026)
-> At the same time that I've been immersed in the most realistic virtual world ever created, I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubi...
-- `The Verge` [A great new app for saving almost anything](https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer)
-> Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at ...
-- `The Verge` [Chamberlain is giving itself a permanent license to your data and may use it to train AI](https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license)
-> Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach...
 
 ---
 *🤖 由 Daily Tech News Collector 自动生成*
