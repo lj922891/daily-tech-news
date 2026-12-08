@@ -6,7 +6,7 @@
 
 # 📰 每日科技日报 — 2026-12-08
 
-> 自动收集于 2026-12-08 10:33 | 共 40 条
+> 自动收集于 2026-12-08 22:41 | 共 40 条
 
 ## 🇨🇳 中文科技
 
@@ -33,89 +33,95 @@
 
 ## 🌍 国际科技
 
-- `Hacker News` [Ten years ago I asked HN for help](https://news.ycombinator.com/item?id=50805617)
-> 2016: https://news.ycombinator.com/item?id=131341832018: https://news.ycombinator.com/item?id=1774568810 years ago today, I posted on here because I didn't know what else to do. I graduated with a ...
-- `Hacker News` [Jeveration: A frozen vision-language model –> 512 px image as one decision](https://carol-lyh.github.io/Jeveration/)
-> Article URL: https://carol-lyh.github.io/Jeveration/
-Comments URL: https://news.ycombinator.com/item?id=50805459
-Points: 14
-# Comments: 2
-- `Hacker News` [Zeit AI (YC S24) is hiring a product engineer (London)](https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593)
-> Article URL: https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593
-Comments URL: https://news.ycombinator.com/item?id=50805124
-Points: 0
-# Comments: 0
-- `Hacker News` [Neural Deformable Optimizer: a learned iterative solver for cloth simulation](https://zhoujingyu.com/nedo/)
-> Article URL: https://zhoujingyu.com/nedo/
-Comments URL: https://news.ycombinator.com/item?id=50803387
-Points: 125
-# Comments: 14
-- `Hacker News` [Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/)
-> Article URL: https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/
-Comments URL: https://news.ycombinator.com/item?id=50803268
-Points: 259...
-- `Hacker News` [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/)
-> Article URL: https://mrbruh.com/zoom/
-Comments URL: https://news.ycombinator.com/item?id=50803168
-Points: 211
+- `Hacker News` [You-Must-Not-Be-in-My-Tribe Disease](https://asopposedtowhat.com/posts/you-must-not-be-in-my-tribe-disease/)
+> Article URL: https://asopposedtowhat.com/posts/you-must-not-be-in-my-tribe-disease/
+Comments URL: https://news.ycombinator.com/item?id=50815150
+Points: 7
+# Comments: 4
+- `Hacker News` [After the Lead Detonation in Iowa](https://www.science.org/content/blog-post/after-lead-detonation-iowa)
+> Article URL: https://www.science.org/content/blog-post/after-lead-detonation-iowa
+Comments URL: https://news.ycombinator.com/item?id=50814491
+Points: 141
+# Comments: 33
+- `Hacker News` [Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html)
+> Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html
+Comments URL: https://news.ycombinator.com/item?id=50813672
+Points: 78
+# Comments: 24
+- `Hacker News` [Vega](https://www.nianticspatial.com/blog/vega)
+> Article URL: https://www.nianticspatial.com/blog/vega
+Comments URL: https://news.ycombinator.com/item?id=50813095
+Points: 187
 # Comments: 35
-- `Hacker News` [Beyond the Theorem Economy](https://davidbessis.substack.com/p/beyond-the-theorem-economy)
-> Previous writing by David Bessis includes his article “The fall of the theorem economy” (https://davidbessis.substack.com/p/the-fall-of-the-theorem-economy) which was widely shared in mathematical ...
-- `Hacker News` [The life and times of "Colorless green ideas sleep furiously"](https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/)
-> Article URL: https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/
-Comments URL: https://news.ycombinator.com/item?id=50802361
-Points: 40
-# Comments: 31
-- `Hacker News` [Let's Make a Theremin](https://blog.coredump.cx/p/lets-make-a-theremin)
-> Article URL: https://blog.coredump.cx/p/lets-make-a-theremin
-Comments URL: https://news.ycombinator.com/item?id=50802312
-Points: 53
-# Comments: 13
-- `Hacker News` [Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures](https://twitter.com/__alpoge__/status/2130080183470411888)
-> Article URL: https://twitter.com/__alpoge__/status/2130080183470411888
-Comments URL: https://news.ycombinator.com/item?id=50802204
-Points: 301
-# Comments: 212
-- `TechCrunch` [Instinct and DoorDash team up for agent-led deliveries](https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/)
-> Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.
-- `TechCrunch` [Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/)
-> In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.
-- `TechCrunch` [Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up](https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/)
-> DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.
-- `TechCrunch` [Suno wants to redefine what counts as AI-generated music with new label](https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/)
-> The new label doesn't indicate that there was no or minimal use of AI in the creation process.
-- `TechCrunch` [Meet the quantum diamond microscope — it could soon peer inside your brain](https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/)
-> Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.
-- `TechCrunch` [Wing and DoorDash ramp up as drone delivery goes mainstream](https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/)
-> Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.
-- `TechCrunch` [Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street](https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/)
-> This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.
-- `TechCrunch` [The plummeting price of bitcoin has put Trump Media in a difficult spot](https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/)
-> TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now the price of bitcoin has fallen far enough to trigger a margin call — e...
-- `TechCrunch` [Reddit tightens teens’ access to chat, mature content, and more](https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/)
-> The social platform is disabling teens' access to public profiles and followers and will now only allow teens to initiate chat requests and prevent them from receiving requests from other users.
-- `TechCrunch` [Kindle books are getting their own version of a director’s commentary with ‘Author Notes’](https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/)
-> Colleen Hoover is among the authors embracing Kindle’s new Author Notes feature, which offers readers insights into their favorite books.
-- `The Verge` [Lego is beginning to ship 3D-printed parts, like this working clock gearbox](https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox)
-> The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that contain tiny working mechanisms ...
-- `The Verge` [Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true](https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike)
-> Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's n...
-- `The Verge` [Here are the first photos from NASA’s new Roman Space Telescope](https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos)
-> NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapixel image of the c...
-- `The Verge` [The Verge’s 2026 fitness and wellness gift guide](https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026)
-> We could all use a hand when it comes to being more mindful about our health and fitness. The holidays provide plenty of reasons to focus on wellness in body and mind, and a good gift can be just t...
-- `The Verge` [The Verge’s favorite holiday gifts that cost $50 or less](https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026)
-> You've got $50 to spend on a friend or loved one this shopping season, and you're not sure what to spend it on. First off, that's actually really generous of you. While this price tier can sometime...
-- `The Verge` [The Fitbit Edge will now automatically turn off its screen when you’re asleep](https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update)
-> The Fitbit Edge will now turn off its display when it detects you're asleep, disabling calls, notifications, and its tilt-to-wake feature automatically. "Auto bedtime mode" first appeared with the ...
-- `The Verge` [Amazon’s Echo Time is back down to its Black Friday price](https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale)
-> Amazon has brought back many Black Friday deals on its Echo smart speakers and displays, taking up to 59 percent off the Echo Spot smart alarm clock, the latest Echo Show 8, and other Alexa-enabled...
-- `The Verge` [Kindle books are getting author commentaries](https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries)
-> Amazon's new Author Notes feature shows comments from the author in your Kindle books, like their favorite quotes or their inspiration for a scene. A few books that have the notes already include V...
-- `The Verge` [The PlayStation 5 is back in stock](https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy)
-> The monumental release of GTA VI has diminished the supply of consoles available at MSRP. Plenty of stores are happy to sell you one for hundreds more than they should cost. The digital edition con...
-- `The Verge` [Analogue’s gorgeous DAC finally puts Game Boy on your CRT](https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video)
-> Analogue is typically known for bringing old video games to the modern era, giving you an incredible HDMI signal to play, say, Nintendo 64 on your 4K OLED TV. But it also has one little-known produ...
+- `Hacker News` [Copilot Fusion](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/)
+> Article URL: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/
+Comments URL: https://news.ycombinator.com/item?id=50811663
+Points: 126
+# Comments: 83
+- `Hacker News` [Updates to our Usage Policy and cyber safeguards for cryptanalysis](https://claude.com/changelog/cyber-safeguards-cryptanalysis)
+> Article URL: https://claude.com/changelog/cyber-safeguards-cryptanalysis
+Comments URL: https://news.ycombinator.com/item?id=50811208
+Points: 67
+# Comments: 39
+- `Hacker News` [Frank Miller has died](https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/)
+> Article URL: https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/
+Comments URL: https://news.ycombinator.com/item?id=50811152
+Points...
+- `Hacker News` [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)
+> Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/
+Comments URL: https://news.ycombinator.com/item?id=50810966
+Points: 706
+# Comments: 359
+- `Hacker News` [State of AI, 2026](https://openrouter.ai/state-of-ai/2026)
+> Article URL: https://openrouter.ai/state-of-ai/2026
+Comments URL: https://news.ycombinator.com/item?id=50810899
+Points: 219
+# Comments: 84
+- `Hacker News` [The EU is sneaking Chat Control through the backdoor](https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance)
+> Article URL: https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance
+Comments URL: https://news.ycombinator.com/item?id=50810882
+Points: 500
+# Comments: 232
+- `TechCrunch` [Vevo is shutting down in 2027](https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/)
+> Artists’ music videos will continue to be accessible through their official YouTube channels.
+- `TechCrunch` [Making sense of Silicon Valley’s fears of broken web encryption](https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/)
+> Terrible messaging and a vacuum of information sparked a flood of fears that online encryption was broken. The threat is far more nuanced, and still likely still a distance away.
+- `TechCrunch` [Concept raises $18M to teach AI agents how to be good coworkers](https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/)
+> “When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think...
+- `TechCrunch` [Interesting fact: Nvidia took Enron’s place on the S&P 500](https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/)
+> For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.
+- `TechCrunch` [Anthropic bans use of Claude to research vulnerabilities in widely used encryption](https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/)
+> Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.
+- `TechCrunch` [Quiver debuts a newsreader that uses AI to organize articles by topic](https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/)
+> Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.
+- `TechCrunch` [Canva launches Cora, a new AI assistant, after layoffs and slowing growth](https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/)
+> Canva is hoping to attract more users with its Cora assistant after growth slowdown
+- `TechCrunch` [Uber backs Brazil’s newest unicorn Mottu in $125M deal](https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/)
+> The Uber-led deal values Brazilian motorcycle rental startup Mottu at $1.2 billion.
+- `TechCrunch` [US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed](https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/)
+> The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.
+- `TechCrunch` [Google’s Nano Banana 3 adds layers to take on pro image editing](https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/)
+> The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.
+- `The Verge` [Skydance’s co-CEO thinks it could be as big as YouTube](https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube)
+> Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communications Conference on Tuesday, Kreiz s...
+- `The Verge` [Anthropic blocks Claude from cybersecurity research that could crack encryption](https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research)
+> Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy ...
+- `The Verge` [Apple’s robot HomeView may launch next year](https://www.theverge.com/tech/1052352/apple-robot-homeview)
+> Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share "design elements" with th...
+- `The Verge` [Brand-new PS5 games can ship on disc in 2028](https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline)
+> Sony announced in July that it would stop producing PlayStation discs for new games starting in January 2028, and it has informed publishers that they have to submit orders for discs for new games ...
+- `The Verge` [With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case](https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case)
+> When Mophie's famous Juice Pack returned in 2024, it had barely changed - still a boring black bumper with a big battery bump to extend your iPhone's day. Now, it's finally evolving with the new Ju...
+- `The Verge` [DOJ links Megaspeed to alleged Nvidia chip smuggling](https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj)
+> The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New Yor...
+- `The Verge` [Vampire Survivors is joining Netflix’s TV games lineup](https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game)
+> Netflix is adding Vampire Survivors to its growing lineup of games that you can stream from the cloud and play on your TV (and other devices) by using your phone as a controller. Vampire Survivors:...
+- `The Verge` [A data center trade group set new standards for companies](https://www.theverge.com/news/1052007/data-center-coalition-standards)
+> The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communiti...
+- `The Verge` [Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it](https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety)
+> Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: "Humanity has lost control, collectively, over the AI we have created." The response, he ...
+- `The Verge` [Xbox brings GTA VI to Samsung’s smart TVs, no console required](https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs)
+> Microsoft is expanding access to Grand Theft Auto VI on Xbox Cloud Gaming today to Samsung smart TVs. Millions of Samsung smart TVs will now be able to stream GTA VI without needing to own an Xbox ...
 
 ---
 *🤖 由 Daily Tech News Collector 自动生成*
