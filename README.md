@@ -4,12 +4,16 @@
 
 <!-- NEWS_START -->
 
-# 📰 每日科技日报 — 2026-12-07
+# 📰 每日科技日报 — 2026-12-08
 
-> 自动收集于 2026-12-07 07:26 | 共 40 条
+> 自动收集于 2026-12-08 00:52 | 共 40 条
 
 ## 🇨🇳 中文科技
 
+- `少数派` [派评 | 近期值得关注的 App](https://sspai.com/post/120157)
+> >下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀查看全文
+- `少数派` [工作多年后，还有必要再读一个硕士吗？](https://sspai.com/post/120120)
+> 我对学生身份的一些想象，背后的代价可能远比我能承受的更大。查看全文
 - `少数派` [LaunchOS：原生的启动台，给念旧的你](https://sspai.com/post/103701)
 > LaunchOS 是一个专为 macOS 26 及以上研发的启动台替代产品，可以通过它找回近乎一模一样的原生旧版启动台的使用体验。查看全文
 - `少数派` [派早报：特斯拉 FSD 在中国落地](https://sspai.com/post/120108)
@@ -26,101 +30,90 @@
 > 为什么绝大部分人，包括我对于惠普早期的笔记本印象几乎都是 Evo、NX、NC 呢？惠普自家的 OmniBook 系列在「千禧年」之后哪去了？查看全文
 - `少数派` [为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器](https://sspai.com/post/119956)
 > 为什么阅读总是输给短视频我曾经多次在刷短视频刷到疲倦时问自己，如果今天拿一本书来读，哪怕只读一页，会怎么样。我也不止一次在社交媒体上刷到这样的帖子：一边沉迷短视频，一边又反思自己为什么不能少刷一点。短 ...查看全文
-- `少数派` [派早报：微信适配液态玻璃和 iPhone Duo 等](https://sspai.com/post/119998)
-> Apple 公布 2026 年度应用榜单，OpenAI 的近期动态等。查看全文
-- `少数派` [又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊](https://sspai.com/post/119984)
-> 又到年末，一年一度的2026年AppStoreAwards年度应用大奖如期而至。今年，中国大陆地区的AppStore编辑从19款入围作品中选出了五款，四个app奖项分属iPhone、iPad、Mac和 ...查看全文
 
 ## 🌍 国际科技
 
-- `Hacker News` [A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit](https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246)
-> Article URL: https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246
-Comments URL: https://news.ycombinator.com/item?id=5079...
-- `Hacker News` [Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single](https://chetaslua.github.io/pelican-ride/)
-> Article URL: https://chetaslua.github.io/pelican-ride/
-Comments URL: https://news.ycombinator.com/item?id=50790743
-Points: 355
-# Comments: 79
-- `Hacker News` [FreeCAD 26.3 released, moving to three releases a year](https://github.com/FreeCAD/FreeCAD/releases/tag/26.3)
-> Article URL: https://github.com/FreeCAD/FreeCAD/releases/tag/26.3
-Comments URL: https://news.ycombinator.com/item?id=50790663
-Points: 73
-# Comments: 29
-- `Hacker News` [I spent $715 trying to claim the Pangram bounty using the LessWrong corpus](https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the)
-> Article URL: https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the
-Comments URL: https://news.ycombinator.com/item?id=50790598
-Points: 114
-# ...
-- `Hacker News` [Sovereign Agents: The Pathway to Irreversible Loss of Control](https://www.cnas.org/publications/reports/sovereign-agents)
-> Article URL: https://www.cnas.org/publications/reports/sovereign-agents
-Comments URL: https://news.ycombinator.com/item?id=50790538
-Points: 74
-# Comments: 57
-- `Hacker News` [The Proof in the Code](https://www.quantabooks.org/books/the-proof-in-the-code/)
-> Article URL: https://www.quantabooks.org/books/the-proof-in-the-code/
-Comments URL: https://news.ycombinator.com/item?id=50790124
-Points: 21
-# Comments: 1
-- `Hacker News` [Anonymous Lean proof of resolution of singularities](https://www.math.ias.edu/~bhatt/resolutions/index.html)
-> Article URL: https://www.math.ias.edu/~bhatt/resolutions/index.html
-Comments URL: https://news.ycombinator.com/item?id=50790089
-Points: 320
-# Comments: 165
-- `Hacker News` ["ARR" Stands for "Fraud"](https://maddo.xxx/thoughts/arr-stands-for-fraud.html)
-> Article URL: https://maddo.xxx/thoughts/arr-stands-for-fraud.html
-Comments URL: https://news.ycombinator.com/item?id=50789142
-Points: 150
-# Comments: 69
-- `Hacker News` [A Wave of Data Leaks in Japan Comes from a Single Marketing Tool](https://unseen-japan.com/karte-data-leak-japan-banks/)
-> Article URL: https://unseen-japan.com/karte-data-leak-japan-banks/
-Comments URL: https://news.ycombinator.com/item?id=50788834
-Points: 64
-# Comments: 14
-- `Hacker News` [Claude now burns your own tokens preparing bug reports for Anthropic](https://twitter.com/game00dev/status/2129709935953076495)
-> Article URL: https://twitter.com/game00dev/status/2129709935953076495
-Comments URL: https://news.ycombinator.com/item?id=50788769
-Points: 333
-# Comments: 88
-- `TechCrunch` [Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/)
-> Anything is recommending that its app-building customers migrate to rival Replit.
-- `TechCrunch` [SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing](https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/)
-> This was probably inevitable.
-- `TechCrunch` [Attorney General Todd Blanche doesn’t think Nvidia committed any crimes](https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/)
-> The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.
-- `TechCrunch` [TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis](https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/)
-> Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.
-- `TechCrunch` [Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’](https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/)
-> Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”
-- `TechCrunch` [Done obsessing over Spotify Wrapped? Meet the copycats](https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/)
-> Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.
-- `TechCrunch` [OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)
-> OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.
-- `TechCrunch` [YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/)
-> YouTube stopped short of removing or fully demonetizing AI-generated music.
-- `TechCrunch` [XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package](https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/)
-> The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.
-- `TechCrunch` [Jensen Huang does not recall](https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/)
-> Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.
-- `The Verge` [Trump reportedly used TikTok settlement to fund DC arch and ballroom projects](https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover)
-> The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White Hous...
-- `The Verge` [Apple could build an App Store for AI agents](https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store)
-> We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get...
-- `The Verge` [The uncredited father of the CD has died](https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died)
-> James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could...
-- `The Verge` [YouTube is demonetizing AI music](https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music)
-> YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music f...
-- `The Verge` [Framework’s Laptop 12 is still flawed but it’s more fun with Linux](https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review)
-> From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Wind...
-- `The Verge` [There are too many yearly app recaps](https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many)
-> This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM E...
-- `The Verge` [Brooklyn art space faces backlash after hosting Palantir holiday party](https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party)
-> Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including reside...
-- `The Verge` [Yo, one of the most pointless apps ever, is back](https://www.theverge.com/tech/1050940/yo-social-app-back)
-> A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a "yo" to a friend - literally just the word "yo" - and then ...
-- `The Verge` [Fortnite launches its ‘next era’ with a new way to play](https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person)
-> Epic Games is rebooting Fortnite once again, and the game's "next era," called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match w...
-- `The Verge` [OpenAI and Anthropic found ‘weaknesses’ in internet cryptography](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography)
-> OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of ...
+- `Hacker News` [AI circular financing, mapped: is there an AI bubble?](https://ai-circular-economy.com/)
+> Article URL: https://ai-circular-economy.com/
+Comments URL: https://news.ycombinator.com/item?id=50802529
+Points: 28
+# Comments: 23
+- `Hacker News` [Beyond the Theorem Economy](https://davidbessis.substack.com/p/beyond-the-theorem-economy)
+> Previous writing by David Bessis includes his article “The fall of the theorem economy” (https://davidbessis.substack.com/p/the-fall-of-the-theorem-economy) which was widely shared in mathematical ...
+- `Hacker News` [21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/)
+> Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/
+Comments URL: https://news.ycombinator.com/item?id=50800830
+Points:...
+- `Hacker News` [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3)
+> https://agus.red/writeups/tcp-port-hijack/
+
+Comments URL: https://news.ycombinator.com/item?id=50800677
+Points: 341
+# Comments: 70
+- `Hacker News` [Cohere Transcribe 2: Open-Weight Speech Recognition](https://cohere.com/blog/transcribe-2)
+> Article URL: https://cohere.com/blog/transcribe-2
+Comments URL: https://news.ycombinator.com/item?id=50799662
+Points: 223
+# Comments: 80
+- `Hacker News` [Disruption with GitHub Actions](https://www.githubstatus.com/incidents/53t083fsgv4t)
+> Article URL: https://www.githubstatus.com/incidents/53t083fsgv4t
+Comments URL: https://news.ycombinator.com/item?id=50799396
+Points: 94
+# Comments: 60
+- `Hacker News` [Show HN: I found a dead Microsoft URL on a $3 shirt and registered it](https://defyallchallenges.com/)
+> Article URL: https://defyallchallenges.com/
+Comments URL: https://news.ycombinator.com/item?id=50799160
+Points: 78
+# Comments: 20
+- `Hacker News` [Show HN: A map of where your savings would last a lifetime](https://wheretoretire.app)
+> Article URL: https://wheretoretire.app
+Comments URL: https://news.ycombinator.com/item?id=50798894
+Points: 66
+# Comments: 48
+- `Hacker News` [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828)
+> Six years ago, the HN comment https://news.ycombinator.com/item?id=22407624 inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom.  I had a full-time...
+- `Hacker News` [Ask HN: Is Learning a Waste of Time?](https://news.ycombinator.com/item?id=50797973)
+> I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed.I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soo...
+- `TechCrunch` [Instinct and DoorDash team up for agent-led deliveries](https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/)
+> Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.
+- `TechCrunch` [Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/)
+> In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.
+- `TechCrunch` [Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up](https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/)
+> DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.
+- `TechCrunch` [Suno wants to redefine what counts as AI-generated music with new label](https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/)
+> The new label doesn't indicate that there was no or minimal use of AI in the creation process.
+- `TechCrunch` [Meet the quantum diamond microscope — it could soon peer inside your brain](https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/)
+> Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.
+- `TechCrunch` [Wing and DoorDash ramp up as drone delivery goes mainstream](https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/)
+> Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.
+- `TechCrunch` [Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street](https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/)
+> This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.
+- `TechCrunch` [The plummeting price of bitcoin has put Trump Media in a difficult spot](https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/)
+> TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now the price of bitcoin has fallen far enough to trigger a margin call — e...
+- `TechCrunch` [Reddit tightens teens’ access to chat, mature content, and more](https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/)
+> The social platform is disabling teens' access to public profiles and followers and will now only allow teens to initiate chat requests and prevent them from receiving requests from other users.
+- `TechCrunch` [Kindle books are getting their own version of a director’s commentary with ‘Author Notes’](https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/)
+> Colleen Hoover is among the authors embracing Kindle’s new Author Notes feature, which offers readers insights into their favorite books.
+- `The Verge` [Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true](https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike)
+> Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's n...
+- `The Verge` [Here are the first photos from NASA’s new Roman Space Telescope](https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos)
+> NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapixel image of the c...
+- `The Verge` [The Verge’s 2026 fitness and wellness gift guide](https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026)
+> We could all use a hand when it comes to being more mindful about our health and fitness. The holidays provide plenty of reasons to focus on wellness in body and mind, and a good gift can be just t...
+- `The Verge` [The Verge’s favorite holiday gifts that cost $50 or less](https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026)
+> You've got $50 to spend on a friend or loved one this shopping season, and you're not sure what to spend it on. First off, that's actually really generous of you. While this price tier can sometime...
+- `The Verge` [The Fitbit Edge will now automatically turn off its screen when you’re asleep](https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update)
+> The Fitbit Edge will now turn off its display when it detects you're asleep, disabling calls, notifications, and its tilt-to-wake feature automatically. "Auto bedtime mode" first appeared with the ...
+- `The Verge` [Amazon’s Echo Time is back down to its Black Friday price](https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale)
+> Amazon has brought back many Black Friday deals on its Echo smart speakers and displays, taking up to 59 percent off the Echo Spot smart alarm clock, the latest Echo Show 8, and other Alexa-enabled...
+- `The Verge` [Kindle books are getting author commentaries](https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries)
+> Amazon's new Author Notes feature shows comments from the author in your Kindle books, like their favorite quotes or their inspiration for a scene. A few books that have the notes already include V...
+- `The Verge` [The PlayStation 5 is back in stock](https://www.theverge.com/games/1048488/playstation-5-restock-where-to-buy)
+> The monumental release of GTA VI has diminished the supply of consoles available at MSRP. Plenty of stores are happy to sell you one for hundreds more than they should cost. The digital edition con...
+- `The Verge` [Analogue’s gorgeous DAC finally puts Game Boy on your CRT](https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video)
+> Analogue is typically known for bringing old video games to the modern era, giving you an incredible HDMI signal to play, say, Nintendo 64 on your 4K OLED TV. But it also has one little-known produ...
+- `The Verge` [Nvidia, Microsoft, and OpenAI team up to connect AI agents](https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect)
+> OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies com...
 
 ---
 *🤖 由 Daily Tech News Collector 自动生成*
