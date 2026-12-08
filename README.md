@@ -6,10 +6,18 @@
 
 # 📰 每日科技日报 — 2026-12-08
 
-> 自动收集于 2026-12-08 00:52 | 共 40 条
+> 自动收集于 2026-12-08 10:33 | 共 40 条
 
 ## 🇨🇳 中文科技
 
+- `少数派` [社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票](https://sspai.com/post/120201)
+> 除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文
+- `少数派` [我的 2026 年度好物](https://sspai.com/post/120162)
+> 完美的商品并不存在。查看全文
+- `少数派` [论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南](https://sspai.com/post/120065)
+> Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文
+- `少数派` [派早报：英国政府将于明年五月启动社交平台未成年人禁令等](https://sspai.com/post/120177)
+> 少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买少数派iOS客户端现已适配iPhoneDuo。下载看看 ...查看全文
 - `少数派` [派评 | 近期值得关注的 App](https://sspai.com/post/120157)
 > >下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀查看全文
 - `少数派` [工作多年后，还有必要再读一个硕士吗？](https://sspai.com/post/120120)
@@ -22,58 +30,52 @@
 > Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文
 - `少数派` [具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证](https://sspai.com/prime/story/inside-release-notes-261205)
 > [......]查看全文本文为会员文章，出自《单篇文章》，订阅后可阅读全文。
-- `少数派` [浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款](https://sspai.com/post/120053)
-> 我们又为你搜集了 7 款值得一试的浏览器扩展，其中既有派友自荐和社区分享的小工具，也有最近冒头的新面孔。查看全文
-- `少数派` [本周看什么 | 最近值得一看的 9 部作品](https://sspai.com/post/120038)
-> ☕️TL;DR近期佳作推荐：[电影]辩护倒数、[法剧]保罗、[动画]愚者之夜、[电影]每时每刻、[纪录片]泰森、[纪录片]马修·派瑞：老友最后的传记、🔦[纪录片]守护解放西·传承季、[真人秀]只是异性 ...查看全文
-- `少数派` [怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本](https://sspai.com/post/119145)
-> 为什么绝大部分人，包括我对于惠普早期的笔记本印象几乎都是 Evo、NX、NC 呢？惠普自家的 OmniBook 系列在「千禧年」之后哪去了？查看全文
-- `少数派` [为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器](https://sspai.com/post/119956)
-> 为什么阅读总是输给短视频我曾经多次在刷短视频刷到疲倦时问自己，如果今天拿一本书来读，哪怕只读一页，会怎么样。我也不止一次在社交媒体上刷到这样的帖子：一边沉迷短视频，一边又反思自己为什么不能少刷一点。短 ...查看全文
 
 ## 🌍 国际科技
 
-- `Hacker News` [AI circular financing, mapped: is there an AI bubble?](https://ai-circular-economy.com/)
-> Article URL: https://ai-circular-economy.com/
-Comments URL: https://news.ycombinator.com/item?id=50802529
-Points: 28
-# Comments: 23
+- `Hacker News` [Ten years ago I asked HN for help](https://news.ycombinator.com/item?id=50805617)
+> 2016: https://news.ycombinator.com/item?id=131341832018: https://news.ycombinator.com/item?id=1774568810 years ago today, I posted on here because I didn't know what else to do. I graduated with a ...
+- `Hacker News` [Jeveration: A frozen vision-language model –> 512 px image as one decision](https://carol-lyh.github.io/Jeveration/)
+> Article URL: https://carol-lyh.github.io/Jeveration/
+Comments URL: https://news.ycombinator.com/item?id=50805459
+Points: 14
+# Comments: 2
+- `Hacker News` [Zeit AI (YC S24) is hiring a product engineer (London)](https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593)
+> Article URL: https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593
+Comments URL: https://news.ycombinator.com/item?id=50805124
+Points: 0
+# Comments: 0
+- `Hacker News` [Neural Deformable Optimizer: a learned iterative solver for cloth simulation](https://zhoujingyu.com/nedo/)
+> Article URL: https://zhoujingyu.com/nedo/
+Comments URL: https://news.ycombinator.com/item?id=50803387
+Points: 125
+# Comments: 14
+- `Hacker News` [Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/)
+> Article URL: https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/
+Comments URL: https://news.ycombinator.com/item?id=50803268
+Points: 259...
+- `Hacker News` [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/)
+> Article URL: https://mrbruh.com/zoom/
+Comments URL: https://news.ycombinator.com/item?id=50803168
+Points: 211
+# Comments: 35
 - `Hacker News` [Beyond the Theorem Economy](https://davidbessis.substack.com/p/beyond-the-theorem-economy)
 > Previous writing by David Bessis includes his article “The fall of the theorem economy” (https://davidbessis.substack.com/p/the-fall-of-the-theorem-economy) which was widely shared in mathematical ...
-- `Hacker News` [21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/)
-> Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/
-Comments URL: https://news.ycombinator.com/item?id=50800830
-Points:...
-- `Hacker News` [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3)
-> https://agus.red/writeups/tcp-port-hijack/
-
-Comments URL: https://news.ycombinator.com/item?id=50800677
-Points: 341
-# Comments: 70
-- `Hacker News` [Cohere Transcribe 2: Open-Weight Speech Recognition](https://cohere.com/blog/transcribe-2)
-> Article URL: https://cohere.com/blog/transcribe-2
-Comments URL: https://news.ycombinator.com/item?id=50799662
-Points: 223
-# Comments: 80
-- `Hacker News` [Disruption with GitHub Actions](https://www.githubstatus.com/incidents/53t083fsgv4t)
-> Article URL: https://www.githubstatus.com/incidents/53t083fsgv4t
-Comments URL: https://news.ycombinator.com/item?id=50799396
-Points: 94
-# Comments: 60
-- `Hacker News` [Show HN: I found a dead Microsoft URL on a $3 shirt and registered it](https://defyallchallenges.com/)
-> Article URL: https://defyallchallenges.com/
-Comments URL: https://news.ycombinator.com/item?id=50799160
-Points: 78
-# Comments: 20
-- `Hacker News` [Show HN: A map of where your savings would last a lifetime](https://wheretoretire.app)
-> Article URL: https://wheretoretire.app
-Comments URL: https://news.ycombinator.com/item?id=50798894
-Points: 66
-# Comments: 48
-- `Hacker News` [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828)
-> Six years ago, the HN comment https://news.ycombinator.com/item?id=22407624 inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom.  I had a full-time...
-- `Hacker News` [Ask HN: Is Learning a Waste of Time?](https://news.ycombinator.com/item?id=50797973)
-> I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed.I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soo...
+- `Hacker News` [The life and times of "Colorless green ideas sleep furiously"](https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/)
+> Article URL: https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/
+Comments URL: https://news.ycombinator.com/item?id=50802361
+Points: 40
+# Comments: 31
+- `Hacker News` [Let's Make a Theremin](https://blog.coredump.cx/p/lets-make-a-theremin)
+> Article URL: https://blog.coredump.cx/p/lets-make-a-theremin
+Comments URL: https://news.ycombinator.com/item?id=50802312
+Points: 53
+# Comments: 13
+- `Hacker News` [Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures](https://twitter.com/__alpoge__/status/2130080183470411888)
+> Article URL: https://twitter.com/__alpoge__/status/2130080183470411888
+Comments URL: https://news.ycombinator.com/item?id=50802204
+Points: 301
+# Comments: 212
 - `TechCrunch` [Instinct and DoorDash team up for agent-led deliveries](https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/)
 > Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.
 - `TechCrunch` [Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/)
@@ -94,6 +96,8 @@ Points: 66
 > The social platform is disabling teens' access to public profiles and followers and will now only allow teens to initiate chat requests and prevent them from receiving requests from other users.
 - `TechCrunch` [Kindle books are getting their own version of a director’s commentary with ‘Author Notes’](https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/)
 > Colleen Hoover is among the authors embracing Kindle’s new Author Notes feature, which offers readers insights into their favorite books.
+- `The Verge` [Lego is beginning to ship 3D-printed parts, like this working clock gearbox](https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox)
+> The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that contain tiny working mechanisms ...
 - `The Verge` [Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true](https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike)
 > Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's n...
 - `The Verge` [Here are the first photos from NASA’s new Roman Space Telescope](https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos)
@@ -112,8 +116,6 @@ Points: 66
 > The monumental release of GTA VI has diminished the supply of consoles available at MSRP. Plenty of stores are happy to sell you one for hundreds more than they should cost. The digital edition con...
 - `The Verge` [Analogue’s gorgeous DAC finally puts Game Boy on your CRT](https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video)
 > Analogue is typically known for bringing old video games to the modern era, giving you an incredible HDMI signal to play, say, Nintendo 64 on your 4K OLED TV. But it also has one little-known produ...
-- `The Verge` [Nvidia, Microsoft, and OpenAI team up to connect AI agents](https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect)
-> OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies com...
 
 ---
 *🤖 由 Daily Tech News Collector 自动生成*
