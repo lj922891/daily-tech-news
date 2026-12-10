@@ -6,10 +6,14 @@
 
 # 📰 每日科技日报 — 2026-12-10
 
-> 自动收集于 2026-12-10 01:50 | 共 40 条
+> 自动收集于 2026-12-10 13:58 | 共 40 条
 
 ## 🇨🇳 中文科技
 
+- `少数派` [一日一技｜借 ESP8266 实现 NAS 远程开机](https://sspai.com/post/117393)
+> 用 Cloudflare Worker 当外网按钮和状态机，用一块 ESP8266 当信使发 Wake-on-LAN。查看全文
+- `少数派` [冬天也不用裹成球，这是你需要了解的冬季穿衣指南](https://sspai.com/post/93614)
+> 你必须要知道的秋衣外穿和 ECWCS 穿衣系统的细节。查看全文
 - `少数派` [派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等](https://sspai.com/post/120288)
 > 字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。查看全文
 - `少数派` [大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法](https://sspai.com/post/120244)
@@ -26,66 +30,67 @@
 > 完美的商品并不存在。查看全文
 - `少数派` [论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南](https://sspai.com/post/120065)
 > Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文
-- `少数派` [派早报：英国政府将于明年五月启动社交平台未成年人禁令等](https://sspai.com/post/120177)
-> 少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买少数派iOS客户端现已适配iPhoneDuo。下载看看 ...查看全文
-- `少数派` [派评 | 近期值得关注的 App](https://sspai.com/post/120157)
-> >下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀查看全文
 
 ## 🌍 国际科技
 
-- `Hacker News` [Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)](https://www.fortiguard.com/psirt/FG-IR-26-290)
-> Article URL: https://www.fortiguard.com/psirt/FG-IR-26-290
-Comments URL: https://news.ycombinator.com/item?id=50831882
-Points: 8
-# Comments: 0
-- `Hacker News` [Cold Sore Virus Is Now a Leading Suspect in Alzheimer's Disease](https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds)
-> Article URL: https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds
-Comments URL: https://news.ycombinator.com/item?id=50831834
-Points: 13
-# Comme...
-- `Hacker News` [Show HN: Canaryfile. Post-quantum E2EE file sending](https://canaryfile.com)
-> For the curious and the paranoid.
-Encrypted on your device with AES-256-GCM.
-Hybrid ML-KEM + X25519 protects the file key.
-
-Comments URL: https://news.ycombinator.com/item?id=50831784
-Points: 3
-# C...
-- `Hacker News` [Nvidia Just Issued a Slew of New Warnings About Problems with Its Business](https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/)
-> Article URL: https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/
-Comments URL: https://news.ycombinator.com/item?id=50831621
-Points: 12
-# C...
-- `Hacker News` [Free Domainsproject.org Tool – Domain Overview](https://domainsproject.org/tools/overview)
-> Article URL: https://domainsproject.org/tools/overview
-Comments URL: https://news.ycombinator.com/item?id=50831613
-Points: 3
-# Comments: 1
-- `Hacker News` [I rebuilt Chromium in Rust to reduce the memory overhead](https://github.com/ShikeChen01/feather-browser)
-> Article URL: https://github.com/ShikeChen01/feather-browser
-Comments URL: https://news.ycombinator.com/item?id=50831385
-Points: 10
-# Comments: 2
-- `Hacker News` [Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW)
-> Article URL: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW
-Comments URL: https://news.ycombinator.com/item?id=50831338
-Points: 51
-# Co...
-- `Hacker News` [Zerostack Client SDK – the Unix-like library for building agents](https://crates.io/crates/zerostack-client-sdk)
-> Article URL: https://crates.io/crates/zerostack-client-sdk
-Comments URL: https://news.ycombinator.com/item?id=50829799
-Points: 18
-# Comments: 2
-- `Hacker News` [Anthropic announces Explore, a Claude artifacts app store](https://claude.com/resources/articles/explore-artifacts)
-> Article URL: https://claude.com/resources/articles/explore-artifacts
-Comments URL: https://news.ycombinator.com/item?id=50829443
-Points: 36
+- `Hacker News` [Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)
+> Article URL: https://github.com/QwenLM/Qwen-SVG
+Comments URL: https://news.ycombinator.com/item?id=50837516
+Points: 79
 # Comments: 17
-- `Hacker News` [Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/)
-> Article URL: https://olo-desktop.com/
-Comments URL: https://news.ycombinator.com/item?id=50829167
-Points: 214
-# Comments: 125
+- `Hacker News` [Programming Vehicles in Games](https://wassimulator.com/blog/programming-vehicles-in-games)
+> Article URL: https://wassimulator.com/blog/programming-vehicles-in-games
+Comments URL: https://news.ycombinator.com/item?id=50837498
+Points: 24
+# Comments: 3
+- `Hacker News` [Unpatched Critical Vulnerabilities in Orjson](https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/)
+> Article URL: https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/
+Comments URL: https://news.ycombinator.com/item?id=50837317
+Points: 6
+# Comments: 0
+- `Hacker News` [GitHub Sponsors took a $1k fee on a $1k donation](https://hyperknot.com/blog/github-sponsors-fee-bug/)
+> Article URL: https://hyperknot.com/blog/github-sponsors-fee-bug/
+Comments URL: https://news.ycombinator.com/item?id=50837118
+Points: 644
+# Comments: 98
+- `Hacker News` [Danish nonprofit Facebook alternative passed its two-year user goal in two days](https://maccus.fr/en/theta-danish-social-network/)
+> Article URL: https://maccus.fr/en/theta-danish-social-network/
+Comments URL: https://news.ycombinator.com/item?id=50836606
+Points: 294
+# Comments: 149
+- `Hacker News` [Cloudflare's forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium/)
+> Article URL: https://blog.cloudflare.com/1111-withdrawal-from-belgium/
+Comments URL: https://news.ycombinator.com/item?id=50836021
+Points: 481
+# Comments: 290
+- `Hacker News` [Why Postgres synchronous replication doesn't have to cost 3x](https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x)
+> Article URL: https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x
+Comments URL: https://news.ycombinator.com/item?id=50835970
+Points: 40
+# Comments: 11
+- `Hacker News` [Apple tests locking iPhone apps over missed device payments](https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/)
+> Article URL: https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/
+Comments URL: https://news.ycombinator.com/item?id=50835942
+Points: 106
+# Comments: 68
+- `Hacker News` [Stolen ebike recovery, the FLIT way](https://flit.bike/stolen-ebike-recovery-the-flit-way/)
+> Article URL: https://flit.bike/stolen-ebike-recovery-the-flit-way/
+Comments URL: https://news.ycombinator.com/item?id=50835779
+Points: 90
+# Comments: 55
+- `Hacker News` [Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall](https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/)
+> Article URL: https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/
+Comments URL: https://news.ycombinator.com/item?id=50835309
+Points: 88
+# Comments: 30
+- `TechCrunch` [Government immigration systems around the world exposed millions of people’s passports and travel...](https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/)
+> A security researcher found several countries' immigration systems exposed to the web. The bugs, now fixed, spilled millions of people's records online.
+- `TechCrunch` [Palantir alums hit $1.35B valuation betting on what AI coding tools miss](https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/)
+> Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.
+- `TechCrunch` [Uber launches EV charging features to get more drivers to go electric](https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/)
+> The Charge with Uber feature lets drivers find available chargers, compare prices, initiate charging sessions, and pay for them, all within the Uber Driver app.
+- `TechCrunch` [Nothing plans to be more than a challenger in AI wearables, says Carl Pei](https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/)
+> Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.
 - `TechCrunch` [Nvidia just issued a slew of new warnings about problems with its business](https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/)
 > Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.
 - `TechCrunch` [Former product chief at X launches trust infrastructure startup called Foil](https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/)
@@ -98,14 +103,14 @@ Points: 214
 > A foundational U.S. patent office decision has gone against Oura, but it doesn't automatically cancel the U.S. import ban on Ultrahuman's Ring Air. Oura says it will appeal if necessary.
 - `TechCrunch` [World Mechanics launches with $30 million to peer inside the AI that powers robots](https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/)
 > A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.
-- `TechCrunch` [Senator Hawley introduces a data center moratorium bill, the first from a Republican](https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/)
-> Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.
-- `TechCrunch` [You might be able to get an iPhone Duo for the holidays after all](https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/)
-> A leaked Apple sales training video and data from independent inventory trackers suggest the foldable iPhone is getting easier to find.
-- `TechCrunch` [AI’s Jevons paradox may be losing steam](https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/)
-> New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.
-- `TechCrunch` [AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months](https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/)
-> After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is "to organize all of the world’s information" much like Google's mission in its early d...
+- `The Verge` [Xiaomi 18 boasts the best of the 18 Pro’s camera](https://www.theverge.com/tech/1053560/xiaomi-18-launch-china-cameras-specs-price)
+> The Xiaomi 18 flagship has belatedly launched in China - joining the 18 Pro, 18 Pro Max, and 18 Fold - and on paper it looks like the phone I'd pick over either Pro model. That's because it has man...
+- `The Verge` [How do you capture a data center?](https://www.theverge.com/tech/1048448/data-center-photography-stephen-voss)
+> A few years ago - before data centers were the hot-button issue they are now - I saw photographs of these enormous gray boxes coming out of Loudoun County, Virginia. The images were striking, beaut...
+- `The Verge` [Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs](https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals)
+> Nvidia is finally releasing its new latency-reducing technology, Reflex 2, almost two years after first announcing it. While more than 200 games already support the original Reflex tech, which redu...
+- `The Verge` [Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out](https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered)
+> Last year, Baseus introduced a dash cam designed to record incidents outside your vehicle while it was left parked and unattended for an extended period of time. The new Baseus Security V2 Pro Dash...
 - `The Verge` [House House confirms it pulled Untitled Goose Game from Xbox](https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott)
 > Untitled Goose Game developer House House has delisted the game from the Xbox Store in line with the Palestinian-led BDS (Boycott, Divestment, Sanctions) movement, it confirms to The Verge. The BDS...
 - `The Verge` [OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others](https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations)
@@ -118,14 +123,6 @@ Points: 214
 > Gone are the days when you could just buy your father a random tie or some leather-clad alcohol vessel or a shaving kit. Dads want - nay, deserve - something memorable. Luckily for you, it's not th...
 - `The Verge` [Here are the shipping deadlines to send your holiday gifts on time](https://www.theverge.com/gadgets/1053233/holiday-christmas-shipping-deadlines-2026-usps-ups-fedex)
 > Let’s face it, the same thing happens year after year. Things get busy with work, school, and life in general until you’re suddenly up against the clock, racing your gifts to your local post office...
-- `The Verge` [YouTube now shows different thumbnails to different people](https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails)
-> The YouTube thumbnail you see might now be different than what the platform shows to somebody else thanks to dynamic thumbnails, which are rolling out now. Creators can upload up to three thumbnail...
-- `The Verge` [Anker’s 140W charger can power four gadgets at once, and it’s down to $60](https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale)
-> If you’re traveling for the holidays and want to pack light, Anker’s 140W four-port charger can save you from having to lug around multiple power adapters. And right now, you can pick it up at Amaz...
-- `The Verge` [SteelSeries’ lightweight gaming headset is on sale for under $70 for the first time](https://www.theverge.com/gadgets/1052959/steelseries-arctis-nova-3-headset-macbook-neo-deal-sale)
-> If heavy gaming headsets are giving you neck pain, the lightweight SteelSeries Arctis Nova 3 Wireless is on sale at Best Buy for an all-time low of $69.99 ($40 off) until 1AM ET tomorrow, December ...
-- `The Verge` [Matthew Prince’s security warning has turned X into crypto vs. Cloudflare](https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare)
-> Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami...
 
 ---
 *🤖 由 Daily Tech News Collector 自动生成*
