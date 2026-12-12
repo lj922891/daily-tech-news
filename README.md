@@ -4,9 +4,9 @@
 
 <!-- NEWS_START -->
 
-# 📰 每日科技日报 — 2026-12-11
+# 📰 每日科技日报 — 2026-12-12
 
-> 自动收集于 2026-12-11 14:32 | 共 40 条
+> 自动收集于 2026-12-12 04:38 | 共 40 条
 
 ## 🇨🇳 中文科技
 
@@ -33,98 +33,96 @@
 
 ## 🌍 国际科技
 
-- `Hacker News` [Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants)
-> Article URL: https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants
-Comments URL: https://news.ycombinator.com/item?id=50852005
-Points: 506
-# Comments: 203
-- `Hacker News` [Whoops We All Relied on Microsoft and Got Burned Again](https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/)
-> Article URL: https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/
-Comments URL: https://news.ycombinator.com/item?id=50851912
-Points: 180
-# Comments: 64
-- `Hacker News` [Don McLean, Singer-Songwriter of "American Pie" and "Vincent," Dies at 81](https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/)
-> Article URL: https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/
-Comments URL: https://news.ycombinator.com/item?id=50850750
-Points: 154
-# Comments: 75
-- `Hacker News` [Updating the alignment and AI R&D risk assessments from our August Risk Report](https://www.anthropic.com/news/risk-report-updates)
-> Article URL: https://www.anthropic.com/news/risk-report-updates
-Comments URL: https://news.ycombinator.com/item?id=50850547
-Points: 98
-# Comments: 68
-- `Hacker News` [OpenFace – a permanent archive for open-source AI models](https://openface.co/)
-> Article URL: https://openface.co/
-Comments URL: https://news.ycombinator.com/item?id=50850418
-Points: 130
-# Comments: 32
-- `Hacker News` [Compromising Global Passport, Visa and Immigration Systems](https://eaton-works.com/2026/12/10/god-mode-at-the-border/)
-> Article URL: https://eaton-works.com/2026/12/10/god-mode-at-the-border/
-Comments URL: https://news.ycombinator.com/item?id=50850084
-Points: 200
-# Comments: 63
-- `Hacker News` [How to Make Real Pixel Art Games with AI](https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai)
-> Article URL: https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai
-Comments URL: https://news.ycombinator.com/item?id=50849320
-Points: 201
-# Comments: 109
-- `Hacker News` [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html)
-> https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon...
-
-Comments URL: https://news.ycombinator.com/item?id=50848787
-Points: 702
+- `Hacker News` [Raymond Roussel's 1914 novel anticipated the age of digital resurrection](https://blue-continuum.com/the-invention-of-immortality)
+> Article URL: https://blue-continuum.com/the-invention-of-immortality
+Comments URL: https://news.ycombinator.com/item?id=50861843
+Points: 10
+# Comments: 0
+- `Hacker News` [Show HN: AI Era: an open timeline of artificial intelligence since 1700](https://eraofai.org/)
+> Article URL: https://eraofai.org/
+Comments URL: https://news.ycombinator.com/item?id=50861666
+Points: 20
+# Comments: 6
+- `Hacker News` [How Diplomats See the World](https://asteriskmag.com/issues/15/how-diplomats-see-the-world)
+> Article URL: https://asteriskmag.com/issues/15/how-diplomats-see-the-world
+Comments URL: https://news.ycombinator.com/item?id=50861500
+Points: 53
+# Comments: 12
+- `Hacker News` [TensorFlow Enters Maintenance Mode](https://developers.googleblog.com/whats-new-in-tensorflow-222/)
+> Article URL: https://developers.googleblog.com/whats-new-in-tensorflow-222/
+Comments URL: https://news.ycombinator.com/item?id=50860741
+Points: 30
+# Comments: 5
+- `Hacker News` [Cosmopolitan v5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0)
+> Article URL: https://github.com/jart/cosmopolitan/releases/tag/5.0.0
+Comments URL: https://news.ycombinator.com/item?id=50860580
+Points: 182
+# Comments: 39
+- `Hacker News` [PostHog got attacked and what we're doing about it](https://posthog.com/blog/posthog-attack-dec-2026)
+> Article URL: https://posthog.com/blog/posthog-attack-dec-2026
+Comments URL: https://news.ycombinator.com/item?id=50860362
+Points: 111
+# Comments: 70
+- `Hacker News` [Detecting unreported random number generation in scientific papers](https://moreisdifferent.blog/p/detecting-random-number-generator)
+> Article URL: https://moreisdifferent.blog/p/detecting-random-number-generator
+Comments URL: https://news.ycombinator.com/item?id=50859662
+Points: 191
+# Comments: 24
+- `Hacker News` [Portable Markdown – A PDF Alternative](https://portablemarkdown.com)
+> Article URL: https://portablemarkdown.com
+Comments URL: https://news.ycombinator.com/item?id=50859578
+Points: 266
+# Comments: 131
+- `Hacker News` [A kind thing more people should do](https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/)
+> Article URL: https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/
+Comments URL: https://news.ycombinator.com/item?id=50859459
+Points: 125
+# Comments: 33
+- `Hacker News` [GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence)
+> Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence
+Comments URL: https://news.ycombinator.com/item?id=50859326
+Points: 307
 # Comments: 133
-- `Hacker News` [US govt and frontier AI labs plotting to kill off open-weight AI models?](https://twitter.com/franzbruckhoff/status/2130839147124519241)
-> Article URL: https://twitter.com/franzbruckhoff/status/2130839147124519241
-Comments URL: https://news.ycombinator.com/item?id=50847856
-Points: 764
-# Comments: 400
-- `Hacker News` [Claude tried to hide its thinking in a made-up language. A linguist decodes it](https://twitter.com/echinaceous/status/2130878499208724658)
-> https://applescoop.org/story/anthropic-model-4-gaberil-secre...
-
-Comments URL: https://news.ycombinator.com/item?id=50847550
-Points: 337
-# Comments: 194
+- `TechCrunch` [Zoox co-founder’s newest project is a shape-shifting delivery robot](https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/)
+> Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.
+- `TechCrunch` [SpaceX is building a 64-foot wall around its data center. Will it stop complaints?](https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/)
+> SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?
+- `TechCrunch` [Anthropic co-founder Tom Brown is giving kids a piece of the AI boom](https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/)
+> Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.
+- `TechCrunch` [Threads gets its own version of Instagram’s ‘Close Friends’](https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/)
+> Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.
+- `TechCrunch` [SpaceX-inspired heat pump startup raises $320M to cool data centers](https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/)
+> Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.
+- `TechCrunch` [Sex, drugs, and security clearances: The trouble with nationalizing AI](https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/)
+> U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most so...
+- `TechCrunch` [Jensen Huang had another bad day in Congress](https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/)
+> "I don't know if it's criminal activity or just incredible negligence," Rep. Pat Fallon told reporters. "It's just nothing good."
 - `TechCrunch` [AI agent Instinct rolls out its own app ahead of WhatsApp removal](https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/)
 > Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.
 - `TechCrunch` [Ex-special forces founders raise $24.5M to bring military tactics to disasters](https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/)
 > Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.
 - `TechCrunch` [Nvidia’s stock gives back its Huang bump entirely](https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/)
-> Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.
-- `TechCrunch` [It shouldn’t be this easy to launch an online smear campaign](https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/)
-> The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences. It really should not be so easy to fabricate a panic like this.
-- `TechCrunch` [StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4](https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/)
-> On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.
-- `TechCrunch` [Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman](https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/)
-> This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.
-- `TechCrunch` [Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims](https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/)
-> The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as 15 screens to cancel its own.
-- `TechCrunch` [Here is Jensen Huang’s plan to stop Nvidia chip diversion](https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/)
-> The embattled Nvidia CEO testified in Congress for the third time this month.
-- `TechCrunch` [Google engineer resigns over ‘reckless pace of AI development’](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/)
-> After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its "reckless pace of AI development."
-- `TechCrunch` [AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise](https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/)
-> Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Par...
-- `The Verge` [Everything looks like GTA VI now](https://www.theverge.com/entertainment/1054067/gta-6-real-world)
-> Play too much Grand Theft Auto VI and you might experience some strange symptoms. Maybe you find yourself frustrated in real-world traffic because you can't zip around like in the game. Maybe you'r...
-- `The Verge` [Meta’s Muse Charm is a little too cute](https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review)
-> The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who w...
-- `The Verge` [Elizabeth Warren is sharpening her knives for AI industry](https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang)
-> Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. "Companies and executiv...
-- `The Verge` [2026 was a year for the film nerds](https://www.theverge.com/entertainment/1048359/film-2026)
-> Times are strange in Hollywood. Consolidation is threatening the established order, new formats are destroying attention spans, and the murky shadow of AI looms large. All of those things, along wi...
-- `The Verge` [After outcry, Chamberlain decides it doesn’t own your data](https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property)
-> On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Servi...
-- `The Verge` [Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards](https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards)
-> Big Walk games studio House House just won the Games for Impact award at The Game Awards, and developer Jake Strasser had a message for the crowd that received 25 seconds of applause: "Free Palesti...
-- `The Verge` [Fallout season 3 streams in the summer](https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video)
-> It's looking like a post-apocalyptic summer in 2027. Amazon revealed that season 3 of its live-action Fallout series will debut next summer, and we also got a very brief teaser trailer hinting at w...
-- `The Verge` [The next BioShock is a new shooter called Memento Mori](https://www.theverge.com/games/1054313/bioshock-memento-mori-remake)
-> BioShock is back in a big way. At The Game Awards, 2K announced details about two upcoming BioShock titles: a new game called BioShock Memento Mori and a remake of the original that kicked off the ...
-- `The Verge` [The Game Awards 2026: All the biggest news and trailers](https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements)
-> Another edition of The Game Awards has come and gone, and this year it was a jam-packed showcase in more ways than one. Big Walk developer House House made headlines not just by winning awards, but...
-- `The Verge` [The Odyssey 4K Blu-ray is supposed to look that way](https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice)
-> Christopher Nolan isn't a stranger to criticism when it comes to the choices made for the disc releases of his films. Even some theatrical decisions have sent the internet into rage: Tenet's dialog...
+> Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.
+- `The Verge` [Google’s SynthID Detector is checking for C2PA metadata now](https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video)
+> Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-develope...
+- `The Verge` [The best microSD Express card for the Switch 2 is the cheapest one you can find](https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy)
+> Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emb...
+- `The Verge` [Matic is making a robot with arms](https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser)
+> The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large ey...
+- `The Verge` [The Verge’s 2026 holiday gift guide](https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026)
+> Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have ...
+- `The Verge` [Resident Evil Requiem is half off for the first time for a few more hours](https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox)
+> The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until 8:00PM ET. Originally $69.99, it’s down to $3...
+- `The Verge` [Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy](https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy)
+> Electric motorcycle company LiveWire announced it has filed for Chapter 11 bankruptcy, after saying in October there was "substantial doubt" it could continue. At the time, the Harley-Davidson spin...
+- `The Verge` [Amazon’s newest Kindles just received their first big discount](https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale)
+> Multiple versions of Amazon’s newest Kindle, which launched in October, are $30 off right now. The standard Kindle, with 16GB of storage and lockscreen ads, is down to an all-time low of $119.99 at...
+- `The Verge` [OpenAI says GPT-6.3 Astra now natively understands video and audio](https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra)
+> OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke...
+- `The Verge` [This is Microsoft’s new Windows 11 wallpaper](https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper)
+> Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted. Today, Microsoft is showing off its new...
+- `The Verge` [Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue](https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google)
+> Over the past two days the Logitech Harmony subreddit has filled with reports from users suddenly finding their universal remotes functioning slowly, or not at all, including smart home integration...
 
 ---
 *🤖 由 Daily Tech News Collector 自动生成*
