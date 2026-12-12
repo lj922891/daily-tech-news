@@ -6,10 +6,14 @@
 
 # 📰 每日科技日报 — 2026-12-12
 
-> 自动收集于 2026-12-12 04:38 | 共 40 条
+> 自动收集于 2026-12-12 14:23 | 共 40 条
 
 ## 🇨🇳 中文科技
 
+- `少数派` [如何看待可穿戴设备给出的健康建议？](https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices)
+> 自从6年前入手第一个Fitbit，可穿戴设备已经变成了我生活中不可缺少的一部分。从最开始只是运动的时候每天戴，到现在两三个设备双管齐下，「能实时观测身体数据」这件事总让能让我安心。今年最让我期待的新玩 ...查看全文本文为会员文章，出自《单篇文章》，订阅后可阅读全文。
+- `少数派` [2026 全球主流 AI 大模型实测盘点](https://sspai.com/post/120297)
+> 从模型能力、订阅价格到用量额度，今年国内和海外大模型都在卷什么？查看全文
 - `少数派` [本周看什么 | 最近值得一看的 11 部作品](https://sspai.com/post/120420)
 > ☕️TL;DR近期佳作推荐：[韩剧]第二个信号、[电影]目击者约瑟芬、[电影]悲惨世界、[英剧]斯特莱克探案集：奔跑的坟墓、[美剧]伦敦只有谋杀、[英剧]账单全包、[电影]蚊子杯：最后一役、[电影]荒 ...查看全文
 - `少数派` [Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案](https://sspai.com/post/84834)
@@ -26,63 +30,59 @@
 > 字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。查看全文
 - `少数派` [大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法](https://sspai.com/post/120244)
 > 在近期举行的一场AppleatWork活动上，咖啡品牌三顿半向我们讲起了一件看似简单的事：在品牌发起的回收咖啡空罐的长期计划「返航计划」中，如何数清从用户手中回收上来的咖啡空罐。不过，三顿半的咖啡空罐 ...查看全文
-- `少数派` [当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事](https://sspai.com/post/120224)
-> 12月5日晚，由中央广播电视总台联合广东省人民政府打造的2026鸿蒙星光盛典在深圳湾体育中心「春茧」落幕。操作系统向来是藏在屏幕背后、晦涩枯燥的底层工程，把这样一件事连续两年搬上大众文艺晚会的舞台，本 ...查看全文
-- `少数派` [城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋](https://sspai.com/post/120073)
-> Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文
 
 ## 🌍 国际科技
 
-- `Hacker News` [Raymond Roussel's 1914 novel anticipated the age of digital resurrection](https://blue-continuum.com/the-invention-of-immortality)
-> Article URL: https://blue-continuum.com/the-invention-of-immortality
-Comments URL: https://news.ycombinator.com/item?id=50861843
-Points: 10
-# Comments: 0
+- `Hacker News` [Which UK city leaves you with the most money after rent?](https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026)
+> Article URL: https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026
+Comments URL: https://news.ycombinator.com/item?id=50865159
+Points: 9
+# Comments: 1
+- `Hacker News` [What the Old Internet Was and Why It Was Better](https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html)
+> Article URL: https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html
+Comments URL: https://news.ycombinator.com/item?id=50864711
+Points: 23
+# Comments: 13
+- `Hacker News` [Majority of proposed data centres in Texas do not have customers](https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914)
+> Article URL: https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914
+Comments URL: https://news.ycombinator.com/item?id=50864702
+Points: 37
+# Comments: 15
+- `Hacker News` [Show HN: Building a Peer to Peer "Internet"](https://github.com/plainprince/pwb)
+> Article URL: https://github.com/plainprince/pwb
+Comments URL: https://news.ycombinator.com/item?id=50864434
+Points: 53
+# Comments: 22
+- `Hacker News` [LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage](https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/)
+> Article URL: https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/
+Comments URL: https://news.ycombinator.com/item?id=50864368
+Points: 29
+# Comments: 11
+- `Hacker News` [Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent](https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups)
+> Article URL: https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups
+Comments URL: https://news.ycombinator.com/item?id=50864336
+Points: 86
+# Comments: 57
+- `Hacker News` [Search smuggling: AI rigs its research to prove its point](https://www.danshapiro.com/blog/2026/12/search-smuggling/)
+> Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/
+Comments URL: https://news.ycombinator.com/item?id=50863065
+Points: 329
+# Comments: 96
+- `Hacker News` [Notes on the TRACE Act](https://neilmacintyre.com/posts/trace-act/)
+> Article URL: https://neilmacintyre.com/posts/trace-act/
+Comments URL: https://news.ycombinator.com/item?id=50862859
+Points: 192
+# Comments: 66
 - `Hacker News` [Show HN: AI Era: an open timeline of artificial intelligence since 1700](https://eraofai.org/)
 > Article URL: https://eraofai.org/
 Comments URL: https://news.ycombinator.com/item?id=50861666
-Points: 20
-# Comments: 6
+Points: 83
+# Comments: 25
 - `Hacker News` [How Diplomats See the World](https://asteriskmag.com/issues/15/how-diplomats-see-the-world)
 > Article URL: https://asteriskmag.com/issues/15/how-diplomats-see-the-world
 Comments URL: https://news.ycombinator.com/item?id=50861500
-Points: 53
-# Comments: 12
-- `Hacker News` [TensorFlow Enters Maintenance Mode](https://developers.googleblog.com/whats-new-in-tensorflow-222/)
-> Article URL: https://developers.googleblog.com/whats-new-in-tensorflow-222/
-Comments URL: https://news.ycombinator.com/item?id=50860741
-Points: 30
-# Comments: 5
-- `Hacker News` [Cosmopolitan v5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0)
-> Article URL: https://github.com/jart/cosmopolitan/releases/tag/5.0.0
-Comments URL: https://news.ycombinator.com/item?id=50860580
-Points: 182
-# Comments: 39
-- `Hacker News` [PostHog got attacked and what we're doing about it](https://posthog.com/blog/posthog-attack-dec-2026)
-> Article URL: https://posthog.com/blog/posthog-attack-dec-2026
-Comments URL: https://news.ycombinator.com/item?id=50860362
-Points: 111
-# Comments: 70
-- `Hacker News` [Detecting unreported random number generation in scientific papers](https://moreisdifferent.blog/p/detecting-random-number-generator)
-> Article URL: https://moreisdifferent.blog/p/detecting-random-number-generator
-Comments URL: https://news.ycombinator.com/item?id=50859662
-Points: 191
-# Comments: 24
-- `Hacker News` [Portable Markdown – A PDF Alternative](https://portablemarkdown.com)
-> Article URL: https://portablemarkdown.com
-Comments URL: https://news.ycombinator.com/item?id=50859578
-Points: 266
-# Comments: 131
-- `Hacker News` [A kind thing more people should do](https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/)
-> Article URL: https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/
-Comments URL: https://news.ycombinator.com/item?id=50859459
-Points: 125
-# Comments: 33
-- `Hacker News` [GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence)
-> Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence
-Comments URL: https://news.ycombinator.com/item?id=50859326
-Points: 307
-# Comments: 133
+Points: 386
+# Comments: 85
 - `TechCrunch` [Zoox co-founder’s newest project is a shape-shifting delivery robot](https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/)
 > Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.
 - `TechCrunch` [SpaceX is building a 64-foot wall around its data center. Will it stop complaints?](https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/)
@@ -103,6 +103,12 @@ Points: 307
 > Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.
 - `TechCrunch` [Nvidia’s stock gives back its Huang bump entirely](https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/)
 > Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.
+- `The Verge` [Teenage Engineering’s KO-Amp is almost a knockout](https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review)
+> The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product...
+- `The Verge` [Time to get back into Fortnite](https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer)
+> Hi, friends! Welcome to Installer No. 155, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy 12-12, and also you can read all the old editions at the Ins...
+- `The Verge` [AI fan films have none of their low-budget predecessors’ human charm](https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman)
+> Most of this year's bigger AI "films" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic t...
 - `The Verge` [Google’s SynthID Detector is checking for C2PA metadata now](https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video)
 > Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-develope...
 - `The Verge` [The best microSD Express card for the Switch 2 is the cheapest one you can find](https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy)
@@ -117,12 +123,6 @@ Points: 307
 > Electric motorcycle company LiveWire announced it has filed for Chapter 11 bankruptcy, after saying in October there was "substantial doubt" it could continue. At the time, the Harley-Davidson spin...
 - `The Verge` [Amazon’s newest Kindles just received their first big discount](https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale)
 > Multiple versions of Amazon’s newest Kindle, which launched in October, are $30 off right now. The standard Kindle, with 16GB of storage and lockscreen ads, is down to an all-time low of $119.99 at...
-- `The Verge` [OpenAI says GPT-6.3 Astra now natively understands video and audio](https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra)
-> OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke...
-- `The Verge` [This is Microsoft’s new Windows 11 wallpaper](https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper)
-> Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted. Today, Microsoft is showing off its new...
-- `The Verge` [Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue](https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google)
-> Over the past two days the Logitech Harmony subreddit has filled with reports from users suddenly finding their universal remotes functioning slowly, or not at all, including smart home integration...
 
 ---
 *🤖 由 Daily Tech News Collector 自动生成*
