@@ -4,9 +4,9 @@
 
 <!-- NEWS_START -->
 
-# 📰 每日科技日报 — 2026-12-12
+# 📰 每日科技日报 — 2026-12-13
 
-> 自动收集于 2026-12-12 14:23 | 共 40 条
+> 自动收集于 2026-12-13 03:24 | 共 40 条
 
 ## 🇨🇳 中文科技
 
@@ -33,76 +33,82 @@
 
 ## 🌍 国际科技
 
-- `Hacker News` [Which UK city leaves you with the most money after rent?](https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026)
-> Article URL: https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026
-Comments URL: https://news.ycombinator.com/item?id=50865159
-Points: 9
-# Comments: 1
-- `Hacker News` [What the Old Internet Was and Why It Was Better](https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html)
-> Article URL: https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html
-Comments URL: https://news.ycombinator.com/item?id=50864711
-Points: 23
-# Comments: 13
-- `Hacker News` [Majority of proposed data centres in Texas do not have customers](https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914)
-> Article URL: https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914
-Comments URL: https://news.ycombinator.com/item?id=50864702
-Points: 37
-# Comments: 15
-- `Hacker News` [Show HN: Building a Peer to Peer "Internet"](https://github.com/plainprince/pwb)
-> Article URL: https://github.com/plainprince/pwb
-Comments URL: https://news.ycombinator.com/item?id=50864434
+- `Hacker News` [Seagate has sold out all of next years HDD supply, raising prices to test demand](https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage)
+> Article URL: https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-...
+- `Hacker News` [S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors](https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/)
+> Article URL: https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/
+Comments URL: https://news.ycombinator.com/item?id...
+- `Hacker News` [Installing PWA just became way easier](https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/)
+> Article URL: https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/
+Comments URL: https://news.ycombinator.com/item?id=50871407
+Points: 79
+# Comm...
+- `Hacker News` [OpenAI's proof of the Extended Riemann Hypothesis passes lean checks](https://math.mit.edu/~drew/erh/)
+> Article URL: https://math.mit.edu/~drew/erh/
+Comments URL: https://news.ycombinator.com/item?id=50870672
+Points: 204
+# Comments: 121
+- `Hacker News` [Algebraic Independence of Odd Zeta Values [pdf]](https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf)
+> Article URL: https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf
+Comments URL: https://news.ycombinator.com/item?id=50870425
+Poin...
+- `Hacker News` [BMDS – Bare Metal Do Stuff](https://github.com/jthwho/bmds)
+> Article URL: https://github.com/jthwho/bmds
+Comments URL: https://news.ycombinator.com/item?id=50870327
+Points: 49
+# Comments: 12
+- `Hacker News` [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)
+> Article URL: https://science.caseyhandmer.com/alzheimers/
+Comments URL: https://news.ycombinator.com/item?id=50870018
+Points: 349
+# Comments: 154
+- `Hacker News` [Zinc: An OCaml Bytecode CPU on FPGA](https://www.tunbury.org/2026/12/02/zinc-fpga/)
+> Article URL: https://www.tunbury.org/2026/12/02/zinc-fpga/
+Comments URL: https://news.ycombinator.com/item?id=50869674
+Points: 98
+# Comments: 5
+- `Hacker News` [The Making of a Market Maker (2025)](https://colossus.com/article/thomas-peterffy-market-maker/)
+> Article URL: https://colossus.com/article/thomas-peterffy-market-maker/
+Comments URL: https://news.ycombinator.com/item?id=50869526
+Points: 32
+# Comments: 6
+- `Hacker News` [Debian Linux on 2020 iPad Pro with A12Z SoC](https://github.com/Pauli1Go/a12z-linux)
+> Article URL: https://github.com/Pauli1Go/a12z-linux
+Comments URL: https://news.ycombinator.com/item?id=50869295
 Points: 53
-# Comments: 22
-- `Hacker News` [LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage](https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/)
-> Article URL: https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/
-Comments URL: https://news.ycombinator.com/item?id=50864368
-Points: 29
-# Comments: 11
-- `Hacker News` [Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent](https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups)
-> Article URL: https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups
-Comments URL: https://news.ycombinator.com/item?id=50864336
-Points: 86
-# Comments: 57
-- `Hacker News` [Search smuggling: AI rigs its research to prove its point](https://www.danshapiro.com/blog/2026/12/search-smuggling/)
-> Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/
-Comments URL: https://news.ycombinator.com/item?id=50863065
-Points: 329
-# Comments: 96
-- `Hacker News` [Notes on the TRACE Act](https://neilmacintyre.com/posts/trace-act/)
-> Article URL: https://neilmacintyre.com/posts/trace-act/
-Comments URL: https://news.ycombinator.com/item?id=50862859
-Points: 192
-# Comments: 66
-- `Hacker News` [Show HN: AI Era: an open timeline of artificial intelligence since 1700](https://eraofai.org/)
-> Article URL: https://eraofai.org/
-Comments URL: https://news.ycombinator.com/item?id=50861666
-Points: 83
-# Comments: 25
-- `Hacker News` [How Diplomats See the World](https://asteriskmag.com/issues/15/how-diplomats-see-the-world)
-> Article URL: https://asteriskmag.com/issues/15/how-diplomats-see-the-world
-Comments URL: https://news.ycombinator.com/item?id=50861500
-Points: 386
-# Comments: 85
+# Comments: 2
+- `TechCrunch` [Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party](https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/)
+> Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.
+- `TechCrunch` [Google may have paused its work with data labeling startup Mercor](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/)
+> The news is ostensibly unrelated to accusations about Mercor's business in China.
+- `TechCrunch` [Done obsessing over Spotify Wrapped? Meet the copycats](https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/)
+> Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.
+- `TechCrunch` [Can Rivian’s adventurous spirit survive the robotaxi era?](https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/)
+> Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.
+- `TechCrunch` [Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)
+> Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensur...
+- `TechCrunch` [OpenAI reportedly sees major revenue slowdown](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/)
+> OpenAI reportedly missed most of its revenue targets in November.
+- `TechCrunch` [The best apps for tracking your reading and discovering new books](https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/)
+> There are numerous apps on the market that promise to do just that, so we’ve compiled a list of some of the best ones to help you pick the right one for you.
+- `TechCrunch` [Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game](https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/)
+> Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.
 - `TechCrunch` [Zoox co-founder’s newest project is a shape-shifting delivery robot](https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/)
 > Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.
 - `TechCrunch` [SpaceX is building a 64-foot wall around its data center. Will it stop complaints?](https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/)
 > SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?
-- `TechCrunch` [Anthropic co-founder Tom Brown is giving kids a piece of the AI boom](https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/)
-> Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.
-- `TechCrunch` [Threads gets its own version of Instagram’s ‘Close Friends’](https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/)
-> Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.
-- `TechCrunch` [SpaceX-inspired heat pump startup raises $320M to cool data centers](https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/)
-> Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.
-- `TechCrunch` [Sex, drugs, and security clearances: The trouble with nationalizing AI](https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/)
-> U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most so...
-- `TechCrunch` [Jensen Huang had another bad day in Congress](https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/)
-> "I don't know if it's criminal activity or just incredible negligence," Rep. Pat Fallon told reporters. "It's just nothing good."
-- `TechCrunch` [AI agent Instinct rolls out its own app ahead of WhatsApp removal](https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/)
-> Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.
-- `TechCrunch` [Ex-special forces founders raise $24.5M to bring military tactics to disasters](https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/)
-> Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.
-- `TechCrunch` [Nvidia’s stock gives back its Huang bump entirely](https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/)
-> Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.
+- `The Verge` [Researchers derailed AI cyberattacks with video games](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games)
+> Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to per...
+- `The Verge` [I tested a bunch of Switch 2 screen protectors, and these are the best](https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte)
+> A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as ...
+- `The Verge` [OpenAI’s new water and power numbers are missing the big picture](https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures)
+> OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published thi...
+- `The Verge` [Ledger tells Taproot users to move funds](https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds)
+> Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot ...
+- `The Verge` [Boys Noize on his tech obsessions and investing in yourself](https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire)
+> Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio r...
+- `The Verge` [Why the SpaceX-Tesla merger fell apart](https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart)
+> Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla. He’s here to talk about one of the biggest surprises i...
 - `The Verge` [Teenage Engineering’s KO-Amp is almost a knockout](https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review)
 > The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product...
 - `The Verge` [Time to get back into Fortnite](https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer)
@@ -111,18 +117,6 @@ Points: 386
 > Most of this year's bigger AI "films" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic t...
 - `The Verge` [Google’s SynthID Detector is checking for C2PA metadata now](https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video)
 > Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-develope...
-- `The Verge` [The best microSD Express card for the Switch 2 is the cheapest one you can find](https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy)
-> Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emb...
-- `The Verge` [Matic is making a robot with arms](https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser)
-> The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large ey...
-- `The Verge` [The Verge’s 2026 holiday gift guide](https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026)
-> Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have ...
-- `The Verge` [Resident Evil Requiem is half off for the first time for a few more hours](https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox)
-> The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until 8:00PM ET. Originally $69.99, it’s down to $3...
-- `The Verge` [Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy](https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy)
-> Electric motorcycle company LiveWire announced it has filed for Chapter 11 bankruptcy, after saying in October there was "substantial doubt" it could continue. At the time, the Harley-Davidson spin...
-- `The Verge` [Amazon’s newest Kindles just received their first big discount](https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale)
-> Multiple versions of Amazon’s newest Kindle, which launched in October, are $30 off right now. The standard Kindle, with 16GB of storage and lockscreen ads, is down to an all-time low of $119.99 at...
 
 ---
 *🤖 由 Daily Tech News Collector 自动生成*
