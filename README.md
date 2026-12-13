@@ -6,10 +6,12 @@
 
 # 📰 每日科技日报 — 2026-12-13
 
-> 自动收集于 2026-12-13 03:24 | 共 40 条
+> 自动收集于 2026-12-13 12:50 | 共 40 条
 
 ## 🇨🇳 中文科技
 
+- `少数派` [我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告](https://sspai.com/post/118271)
+> 如果一台设备在物理上属于你，在软件和固件层面却始终由厂商决定你能做什么，那么你究竟拥有了这台设备的多少？查看全文
 - `少数派` [如何看待可穿戴设备给出的健康建议？](https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices)
 > 自从6年前入手第一个Fitbit，可穿戴设备已经变成了我生活中不可缺少的一部分。从最开始只是运动的时候每天戴，到现在两三个设备双管齐下，「能实时观测身体数据」这件事总让能让我安心。今年最让我期待的新玩 ...查看全文本文为会员文章，出自《单篇文章》，订阅后可阅读全文。
 - `少数派` [2026 全球主流 AI 大模型实测盘点](https://sspai.com/post/120297)
@@ -28,55 +30,56 @@
 > 你必须要知道的秋衣外穿和 ECWCS 穿衣系统的细节。查看全文
 - `少数派` [派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等](https://sspai.com/post/120288)
 > 字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。查看全文
-- `少数派` [大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法](https://sspai.com/post/120244)
-> 在近期举行的一场AppleatWork活动上，咖啡品牌三顿半向我们讲起了一件看似简单的事：在品牌发起的回收咖啡空罐的长期计划「返航计划」中，如何数清从用户手中回收上来的咖啡空罐。不过，三顿半的咖啡空罐 ...查看全文
 
 ## 🌍 国际科技
 
-- `Hacker News` [Seagate has sold out all of next years HDD supply, raising prices to test demand](https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage)
-> Article URL: https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-...
-- `Hacker News` [S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors](https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/)
-> Article URL: https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/
-Comments URL: https://news.ycombinator.com/item?id...
-- `Hacker News` [Installing PWA just became way easier](https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/)
-> Article URL: https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/
-Comments URL: https://news.ycombinator.com/item?id=50871407
-Points: 79
-# Comm...
-- `Hacker News` [OpenAI's proof of the Extended Riemann Hypothesis passes lean checks](https://math.mit.edu/~drew/erh/)
-> Article URL: https://math.mit.edu/~drew/erh/
-Comments URL: https://news.ycombinator.com/item?id=50870672
-Points: 204
-# Comments: 121
-- `Hacker News` [Algebraic Independence of Odd Zeta Values [pdf]](https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf)
-> Article URL: https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf
-Comments URL: https://news.ycombinator.com/item?id=50870425
-Poin...
-- `Hacker News` [BMDS – Bare Metal Do Stuff](https://github.com/jthwho/bmds)
-> Article URL: https://github.com/jthwho/bmds
-Comments URL: https://news.ycombinator.com/item?id=50870327
+- `Hacker News` [Engineered fabric cools skin by up to 12°C in extreme heat](https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat)
+> Article URL: https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat
+Comments URL: https://news.ycombinator.com/item?id=50875205
+Points: 15
+# Comme...
+- `Hacker News` [Disappearing White Christmas](https://www.adriankrebs.ch/blog/white-christmas/)
+> Article URL: https://www.adriankrebs.ch/blog/white-christmas/
+Comments URL: https://news.ycombinator.com/item?id=50874752
+Points: 38
+# Comments: 28
+- `Hacker News` [Tracing PostgreSQL Production Builds with eBPF and Dwarf](https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html)
+> Article URL: https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html
+Comments URL: https://news.ycombinator.com/item?id=50874099
+Points: 20
+# Comments: 0
+- `Hacker News` [Oxford Handbooks](https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk)
+> Article URL: https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk
+Comments URL: https://news.ycombinator.com/item?id=50873458
+Points: 52
+# Comments: 27
+- `Hacker News` [Memory safe C and C++, checked at compile time](https://safe-c-project.github.io/)
+> Article URL: https://safe-c-project.github.io/
+Comments URL: https://news.ycombinator.com/item?id=50873078
+Points: 211
+# Comments: 112
+- `Hacker News` [OriDomi – fold the DOM like paper](https://oridomi.dmotz.net/)
+> Article URL: https://oridomi.dmotz.net/
+Comments URL: https://news.ycombinator.com/item?id=50873021
 Points: 49
-# Comments: 12
-- `Hacker News` [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/)
-> Article URL: https://science.caseyhandmer.com/alzheimers/
-Comments URL: https://news.ycombinator.com/item?id=50870018
-Points: 349
-# Comments: 154
-- `Hacker News` [Zinc: An OCaml Bytecode CPU on FPGA](https://www.tunbury.org/2026/12/02/zinc-fpga/)
-> Article URL: https://www.tunbury.org/2026/12/02/zinc-fpga/
-Comments URL: https://news.ycombinator.com/item?id=50869674
-Points: 98
-# Comments: 5
-- `Hacker News` [The Making of a Market Maker (2025)](https://colossus.com/article/thomas-peterffy-market-maker/)
-> Article URL: https://colossus.com/article/thomas-peterffy-market-maker/
-Comments URL: https://news.ycombinator.com/item?id=50869526
-Points: 32
 # Comments: 6
-- `Hacker News` [Debian Linux on 2020 iPad Pro with A12Z SoC](https://github.com/Pauli1Go/a12z-linux)
-> Article URL: https://github.com/Pauli1Go/a12z-linux
-Comments URL: https://news.ycombinator.com/item?id=50869295
-Points: 53
-# Comments: 2
+- `Hacker News` [Inside Nokia's 60 KB General MIDI Soundbank](https://www.mattmontag.com/music/nokia-chippy-soundbank)
+> Article URL: https://www.mattmontag.com/music/nokia-chippy-soundbank
+Comments URL: https://news.ycombinator.com/item?id=50872944
+Points: 39
+# Comments: 5
+- `Hacker News` [RScode: A VSCode Clone in Rust](https://github.com/rokartur/rscode)
+> Article URL: https://github.com/rokartur/rscode
+Comments URL: https://news.ycombinator.com/item?id=50872936
+Points: 91
+# Comments: 58
+- `Hacker News` [Extracting Smart Home Device Firmware with Electromagnetic Fault Injection](https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md)
+> Article URL: https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md
+Comments URL: https://news.ycombinator.com/item?id=50872883
+Points: 121
+# Comments: 11
+- `Hacker News` [Ask HN: What are you optimistic about?](https://news.ycombinator.com/item?id=50872798)
+> I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN.Link to the question on edge.org (https://www.edge.org/annual-question/what-are-you-o...
 - `TechCrunch` [Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party](https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/)
 > Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.
 - `TechCrunch` [Google may have paused its work with data labeling startup Mercor](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/)
