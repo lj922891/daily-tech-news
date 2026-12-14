@@ -4,12 +4,14 @@
 
 <!-- NEWS_START -->
 
-# 📰 每日科技日报 — 2026-12-13
+# 📰 每日科技日报 — 2026-12-14
 
-> 自动收集于 2026-12-13 12:50 | 共 40 条
+> 自动收集于 2026-12-14 02:44 | 共 40 条
 
 ## 🇨🇳 中文科技
 
+- `少数派` [派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班](https://sspai.com/post/120643)
+> 民航局将充电宝 3C 要求扩大到境内始发国际航班OpenAI 发布 GPT-6.3 AstraTGA 2026 奖项公布澳大利亚青少年社交媒体禁令实施半年效果不佳闲鱼禁售境外大模型账号及境内外 API、Token 中转服务苹果计划在 2027 年全面更新产品线看看就行的简讯少数派的近期动态你可能错过的好文章查看全文
 - `少数派` [我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告](https://sspai.com/post/118271)
 > 如果一台设备在物理上属于你，在软件和固件层面却始终由厂商决定你能做什么，那么你究竟拥有了这台设备的多少？查看全文
 - `少数派` [如何看待可穿戴设备给出的健康建议？](https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices)
@@ -28,98 +30,99 @@
 > 用 Cloudflare Worker 当外网按钮和状态机，用一块 ESP8266 当信使发 Wake-on-LAN。查看全文
 - `少数派` [冬天也不用裹成球，这是你需要了解的冬季穿衣指南](https://sspai.com/post/93614)
 > 你必须要知道的秋衣外穿和 ECWCS 穿衣系统的细节。查看全文
-- `少数派` [派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等](https://sspai.com/post/120288)
-> 字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。查看全文
 
 ## 🌍 国际科技
 
-- `Hacker News` [Engineered fabric cools skin by up to 12°C in extreme heat](https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat)
-> Article URL: https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat
-Comments URL: https://news.ycombinator.com/item?id=50875205
-Points: 15
-# Comme...
-- `Hacker News` [Disappearing White Christmas](https://www.adriankrebs.ch/blog/white-christmas/)
-> Article URL: https://www.adriankrebs.ch/blog/white-christmas/
-Comments URL: https://news.ycombinator.com/item?id=50874752
-Points: 38
-# Comments: 28
-- `Hacker News` [Tracing PostgreSQL Production Builds with eBPF and Dwarf](https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html)
-> Article URL: https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html
-Comments URL: https://news.ycombinator.com/item?id=50874099
-Points: 20
+- `Hacker News` [Show HN: A robot that physically operate an iPhone](https://github.com/physiclaw/PhysiClaw)
+> Article URL: https://github.com/physiclaw/PhysiClaw
+Comments URL: https://news.ycombinator.com/item?id=50884028
+Points: 3
+# Comments: 1
+- `Hacker News` [Young viewers are rapidly losing interest in AI-made content](https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/)
+> Article URL: https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/
+Comments URL: https://news.ycombinator.com/item?id=50883914
+Points: 26
+# Comments: 25
+- `Hacker News` [At 17, Hannah Cairo Solved a Major Math Mystery](https://www.quantamagazine.org/at-17-hannah-cairo-solved-a-major-math-mystery-20250801/)
+> Article URL: https://www.quantamagazine.org/at-17-hannah-cairo-solved-a-major-math-mystery-20250801/
+Comments URL: https://news.ycombinator.com/item?id=50883757
+Points: 17
+# Comments: 2
+- `Hacker News` [Photographic VR at 30 FPS on a 90 MHz Pentium in 1994](https://colo.to/vtv.html)
+> Article URL: https://colo.to/vtv.html
+Comments URL: https://news.ycombinator.com/item?id=50883499
+Points: 26
+# Comments: 4
+- `Hacker News` [Blood: A memory-safe systems language](https://blood-lang.org/)
+> Article URL: https://blood-lang.org/
+Comments URL: https://news.ycombinator.com/item?id=50883381
+Points: 13
+# Comments: 10
+- `Hacker News` [Be sure to clean up your SPF records when moving hosts](https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/)
+> Article URL: https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/
+Comments URL: https://news.ycombinator.com/item?id=50883376
+Points: 13
 # Comments: 0
-- `Hacker News` [Oxford Handbooks](https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk)
-> Article URL: https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk
-Comments URL: https://news.ycombinator.com/item?id=50873458
-Points: 52
-# Comments: 27
-- `Hacker News` [Memory safe C and C++, checked at compile time](https://safe-c-project.github.io/)
-> Article URL: https://safe-c-project.github.io/
-Comments URL: https://news.ycombinator.com/item?id=50873078
-Points: 211
-# Comments: 112
-- `Hacker News` [OriDomi – fold the DOM like paper](https://oridomi.dmotz.net/)
-> Article URL: https://oridomi.dmotz.net/
-Comments URL: https://news.ycombinator.com/item?id=50873021
-Points: 49
-# Comments: 6
-- `Hacker News` [Inside Nokia's 60 KB General MIDI Soundbank](https://www.mattmontag.com/music/nokia-chippy-soundbank)
-> Article URL: https://www.mattmontag.com/music/nokia-chippy-soundbank
-Comments URL: https://news.ycombinator.com/item?id=50872944
-Points: 39
-# Comments: 5
-- `Hacker News` [RScode: A VSCode Clone in Rust](https://github.com/rokartur/rscode)
-> Article URL: https://github.com/rokartur/rscode
-Comments URL: https://news.ycombinator.com/item?id=50872936
-Points: 91
-# Comments: 58
-- `Hacker News` [Extracting Smart Home Device Firmware with Electromagnetic Fault Injection](https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md)
-> Article URL: https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md
-Comments URL: https://news.ycombinator.com/item?id=50872883
-Points: 121
-# Comments: 11
-- `Hacker News` [Ask HN: What are you optimistic about?](https://news.ycombinator.com/item?id=50872798)
-> I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN.Link to the question on edge.org (https://www.edge.org/annual-question/what-are-you-o...
+- `Hacker News` [CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key](https://nvd.nist.gov/vuln/detail/cve-2026-146431)
+> Article URL: https://nvd.nist.gov/vuln/detail/cve-2026-146431
+Comments URL: https://news.ycombinator.com/item?id=50883369
+Points: 106
+# Comments: 21
+- `Hacker News` [MIT CADR Lisp Machine Emulator in the Browser](https://stass.github.io/webcadr/)
+> Article URL: https://stass.github.io/webcadr/
+Comments URL: https://news.ycombinator.com/item?id=50883325
+Points: 20
+# Comments: 3
+- `Hacker News` [Why I Am Leaving Canonical](https://vurt.org/articles/leaving-canonical/)
+> Article URL: https://vurt.org/articles/leaving-canonical/
+Comments URL: https://news.ycombinator.com/item?id=50882876
+Points: 161
+# Comments: 34
+- `Hacker News` [Native macOS on OnePlus Pad 2 Pro](https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md)
+> Article URL: https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md
+Comments URL: https://news.ycombinator.com/item?id=50881180
+Points: 120
+# Comments: 48
+- `TechCrunch` [In 2027, Apple could launch smart glasses and so many iPhones](https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/)
+> Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.
+- `TechCrunch` [The best apps to make new friends right now](https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/)
+> We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.
+- `TechCrunch` [Claude users’ biggest request is AI safety](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/)
+> Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.
+- `TechCrunch` [The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’](https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/)
+> A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.
+- `TechCrunch` [TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off](https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/)
+> Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.
+- `TechCrunch` [There’s more to the AI viking slop that’s circulating the internet](https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/)
+> These videos echo Viking-inspired imagery that lingers around far-right political movements.
+- `TechCrunch` [Researchers found that video games like Tetris can hinder AI cyberattacks](https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/)
+> Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.
 - `TechCrunch` [Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party](https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/)
 > Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.
 - `TechCrunch` [Google may have paused its work with data labeling startup Mercor](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/)
 > The news is ostensibly unrelated to accusations about Mercor's business in China.
 - `TechCrunch` [Done obsessing over Spotify Wrapped? Meet the copycats](https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/)
 > Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.
-- `TechCrunch` [Can Rivian’s adventurous spirit survive the robotaxi era?](https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/)
-> Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.
-- `TechCrunch` [Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)
-> Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensur...
-- `TechCrunch` [OpenAI reportedly sees major revenue slowdown](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/)
-> OpenAI reportedly missed most of its revenue targets in November.
-- `TechCrunch` [The best apps for tracking your reading and discovering new books](https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/)
-> There are numerous apps on the market that promise to do just that, so we’ve compiled a list of some of the best ones to help you pick the right one for you.
-- `TechCrunch` [Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game](https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/)
-> Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.
-- `TechCrunch` [Zoox co-founder’s newest project is a shape-shifting delivery robot](https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/)
-> Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.
-- `TechCrunch` [SpaceX is building a 64-foot wall around its data center. Will it stop complaints?](https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/)
-> SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?
+- `The Verge` [Justice made more music for GTA VI than the rest of their albums combined](https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview)
+> Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score fo...
+- `The Verge` [Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays](https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026)
+> If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which...
+- `The Verge` [My favorite albums of 2026](https://www.theverge.com/entertainment/1055235/best-albums-of-2026)
+> Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list). So, please indulge me for ...
+- `The Verge` [Sega wants players to vote on what franchise to bring back in 2027](https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027)
+> Alex Kidd? Space Harrier? D? Ecco? Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the opportunity to v...
+- `The Verge` [Boox’s Picco takes the tiny e-reader crown](https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on)
+> Boox’s phone-sized Palma was one of the first pocketable e-readers, and Xteink’s devices quickly became a popular alternative over the past year for being smaller and cheaper. The Picco is Boox’s a...
+- `The Verge` [Why I’m returning the hottest cameras of the year](https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins)
+> Last weekend, I put 2026's hottest new cameras to the ultimate test - a kids' ballet recital. Can you really call yourself a techy parent until you've fought for grainy footage of tutu-wearing 6-ye...
+- `The Verge` [Dune vs. Avengers is a fight for the soul of blockbuster movies](https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend)
+> This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the constantly changing world of entertainment, follow Andrew Webster. The Stepback arri...
 - `The Verge` [Researchers derailed AI cyberattacks with video games](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games)
 > Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to per...
 - `The Verge` [I tested a bunch of Switch 2 screen protectors, and these are the best](https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte)
 > A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as ...
 - `The Verge` [OpenAI’s new water and power numbers are missing the big picture](https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures)
 > OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published thi...
-- `The Verge` [Ledger tells Taproot users to move funds](https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds)
-> Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot ...
-- `The Verge` [Boys Noize on his tech obsessions and investing in yourself](https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire)
-> Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio r...
-- `The Verge` [Why the SpaceX-Tesla merger fell apart](https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart)
-> Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla. He’s here to talk about one of the biggest surprises i...
-- `The Verge` [Teenage Engineering’s KO-Amp is almost a knockout](https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review)
-> The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product...
-- `The Verge` [Time to get back into Fortnite](https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer)
-> Hi, friends! Welcome to Installer No. 155, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy 12-12, and also you can read all the old editions at the Ins...
-- `The Verge` [AI fan films have none of their low-budget predecessors’ human charm](https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman)
-> Most of this year's bigger AI "films" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic t...
-- `The Verge` [Google’s SynthID Detector is checking for C2PA metadata now](https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video)
-> Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-develope...
 
 ---
 *🤖 由 Daily Tech News Collector 自动生成*
