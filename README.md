@@ -6,10 +6,16 @@
 
 # 📰 每日科技日报 — 2026-12-14
 
-> 自动收集于 2026-12-14 02:44 | 共 40 条
+> 自动收集于 2026-12-14 13:28 | 共 40 条
 
 ## 🇨🇳 中文科技
 
+- `少数派` [派评 | 近期值得关注的 App](https://sspai.com/post/120675)
+> >下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀查看全文
+- `少数派` [从 iPhone Duo 到触摸屏 Mac，听开发者聊 Apple 游戏体验](https://sspai.com/post/120661)
+> 在iPhone、iPad和Mac这些屏幕尺寸、交互方式各不相同的设备上玩游戏，体验上有什么区别？最近，我们有机会体验到了几款国内外开发商出品的游戏，其中不少还专门为iPhoneDuo做了适配。借着这个 ...查看全文
+- `少数派` [不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感](https://sspai.com/post/120610)
+> 常年与王家卫合作的摄影指导杜可风，在接受《FilmandDigitalTimes》采访时，把灯光比作空间里的「风水」，他认为光线是最容易操控的元素，可以用来营造舒适感，而演员一旦因此和空间有了默契，动 ...查看全文
 - `少数派` [派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班](https://sspai.com/post/120643)
 > 民航局将充电宝 3C 要求扩大到境内始发国际航班OpenAI 发布 GPT-6.3 AstraTGA 2026 奖项公布澳大利亚青少年社交媒体禁令实施半年效果不佳闲鱼禁售境外大模型账号及境内外 API、Token 中转服务苹果计划在 2027 年全面更新产品线看看就行的简讯少数派的近期动态你可能错过的好文章查看全文
 - `少数派` [我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告](https://sspai.com/post/118271)
@@ -24,65 +30,58 @@
 > Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文
 - `少数派` [AI 时代，孩子还需要培养阅读能力吗？](https://sspai.com/post/118462)
 > 人会选择最省力的路径。那时，不仅是 AI 的工作原理，连 AI 的工作产出本身，也将变成「黑箱」。查看全文
-- `少数派` [派早报：小米推出多款新品等](https://sspai.com/post/120372)
-> 大上科技发布彩色墨水屏手机投屏器 Link2C 等。查看全文
-- `少数派` [一日一技｜借 ESP8266 实现 NAS 远程开机](https://sspai.com/post/117393)
-> 用 Cloudflare Worker 当外网按钮和状态机，用一块 ESP8266 当信使发 Wake-on-LAN。查看全文
-- `少数派` [冬天也不用裹成球，这是你需要了解的冬季穿衣指南](https://sspai.com/post/93614)
-> 你必须要知道的秋衣外穿和 ECWCS 穿衣系统的细节。查看全文
 
 ## 🌍 国际科技
 
-- `Hacker News` [Show HN: A robot that physically operate an iPhone](https://github.com/physiclaw/PhysiClaw)
-> Article URL: https://github.com/physiclaw/PhysiClaw
-Comments URL: https://news.ycombinator.com/item?id=50884028
-Points: 3
-# Comments: 1
-- `Hacker News` [Young viewers are rapidly losing interest in AI-made content](https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/)
-> Article URL: https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/
-Comments URL: https://news.ycombinator.com/item?id=50883914
-Points: 26
-# Comments: 25
-- `Hacker News` [At 17, Hannah Cairo Solved a Major Math Mystery](https://www.quantamagazine.org/at-17-hannah-cairo-solved-a-major-math-mystery-20250801/)
-> Article URL: https://www.quantamagazine.org/at-17-hannah-cairo-solved-a-major-math-mystery-20250801/
-Comments URL: https://news.ycombinator.com/item?id=50883757
-Points: 17
-# Comments: 2
+- `Hacker News` [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)
+> Article URL: https://api-docs.deepseek.com/zh-cn/updates/
+Comments URL: https://news.ycombinator.com/item?id=50889013
+Points: 169
+# Comments: 48
+- `Hacker News` [Radio ga ga replaces screens with analog dials and e-ink display for AI audio](https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/)
+> Article URL: https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/
+Comments URL: https://news.ycombinator.com/item?id=50888828
+Points: 9
+# Commen...
+- `Hacker News` [Show HN: Clackety – Mechanical keyboard sounds for the web](https://clackety.hunvreus.workers.dev/)
+> I used this in https://classy.md initially and thought I'd reuse it in other places.Kind of silly, but it helps me get in the zone when I'm writing.
+
+Comments URL: https://news.ycombinator.com/item...
+- `Hacker News` [GitHub Sponsors is still not paying thousands of dollars to open source devs](https://tadhglewis.dev/github-sponsors-not-paid/)
+> Article URL: https://tadhglewis.dev/github-sponsors-not-paid/
+Comments URL: https://news.ycombinator.com/item?id=50888574
+Points: 397
+# Comments: 51
+- `Hacker News` [Advent of NT4](https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html)
+> Article URL: https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html
+Comments URL: https://news.ycombinator.com/item?id=50888384
+Points: 41
+# Comments: 9
+- `Hacker News` [Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log](https://github.com/google-antigravity/antigravity-cli/issues/1641)
+> Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1641
+Comments URL: https://news.ycombinator.com/item?id=50888073
+Points: 118
+# Comments: 56
+- `Hacker News` [TortillaGit: TortoiseGit for Everyone!](https://tortillagit.org)
+> Article URL: https://tortillagit.org
+Comments URL: https://news.ycombinator.com/item?id=50885546
+Points: 55
+# Comments: 69
 - `Hacker News` [Photographic VR at 30 FPS on a 90 MHz Pentium in 1994](https://colo.to/vtv.html)
 > Article URL: https://colo.to/vtv.html
 Comments URL: https://news.ycombinator.com/item?id=50883499
-Points: 26
-# Comments: 4
-- `Hacker News` [Blood: A memory-safe systems language](https://blood-lang.org/)
-> Article URL: https://blood-lang.org/
-Comments URL: https://news.ycombinator.com/item?id=50883381
-Points: 13
-# Comments: 10
+Points: 98
+# Comments: 13
 - `Hacker News` [Be sure to clean up your SPF records when moving hosts](https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/)
 > Article URL: https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/
 Comments URL: https://news.ycombinator.com/item?id=50883376
-Points: 13
-# Comments: 0
-- `Hacker News` [CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key](https://nvd.nist.gov/vuln/detail/cve-2026-146431)
-> Article URL: https://nvd.nist.gov/vuln/detail/cve-2026-146431
-Comments URL: https://news.ycombinator.com/item?id=50883369
-Points: 106
-# Comments: 21
-- `Hacker News` [MIT CADR Lisp Machine Emulator in the Browser](https://stass.github.io/webcadr/)
-> Article URL: https://stass.github.io/webcadr/
-Comments URL: https://news.ycombinator.com/item?id=50883325
-Points: 20
-# Comments: 3
-- `Hacker News` [Why I Am Leaving Canonical](https://vurt.org/articles/leaving-canonical/)
+Points: 121
+# Comments: 35
+- `Hacker News` [I’m leaving Canonical and planning to support open source software in Namibia](https://vurt.org/articles/leaving-canonical/)
 > Article URL: https://vurt.org/articles/leaving-canonical/
 Comments URL: https://news.ycombinator.com/item?id=50882876
-Points: 161
-# Comments: 34
-- `Hacker News` [Native macOS on OnePlus Pad 2 Pro](https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md)
-> Article URL: https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md
-Comments URL: https://news.ycombinator.com/item?id=50881180
-Points: 120
-# Comments: 48
+Points: 521
+# Comments: 134
 - `TechCrunch` [In 2027, Apple could launch smart glasses and so many iPhones](https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/)
 > Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.
 - `TechCrunch` [The best apps to make new friends right now](https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/)
@@ -103,6 +102,10 @@ Points: 120
 > The news is ostensibly unrelated to accusations about Mercor's business in China.
 - `TechCrunch` [Done obsessing over Spotify Wrapped? Meet the copycats](https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/)
 > Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.
+- `The Verge` [The best games of 2026](https://www.theverge.com/entertainment/1048609/best-games-2026)
+> Any discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI-shaped shadow descended over the industry and much of pop culture. Since then, it's be...
+- `The Verge` [Xbox lifts bans triggered by profane GTA VI achievement](https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban)
+> Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily-titled achievement in Grand Theft Auto VI. The "Tits Ass Drug Money...
 - `The Verge` [Justice made more music for GTA VI than the rest of their albums combined](https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview)
 > Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score fo...
 - `The Verge` [Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays](https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026)
@@ -119,10 +122,6 @@ Points: 120
 > This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the constantly changing world of entertainment, follow Andrew Webster. The Stepback arri...
 - `The Verge` [Researchers derailed AI cyberattacks with video games](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games)
 > Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to per...
-- `The Verge` [I tested a bunch of Switch 2 screen protectors, and these are the best](https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte)
-> A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as ...
-- `The Verge` [OpenAI’s new water and power numbers are missing the big picture](https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures)
-> OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published thi...
 
 ---
 *🤖 由 Daily Tech News Collector 自动生成*
