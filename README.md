@@ -6,10 +6,12 @@
 
 # 📰 每日科技日报 — 2026-12-15
 
-> 自动收集于 2026-12-15 08:59 | 共 40 条
+> 自动收集于 2026-12-15 19:09 | 共 40 条
 
 ## 🇨🇳 中文科技
 
+- `少数派` [社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物](https://sspai.com/post/120727)
+> 除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文
 - `少数派` [具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性](https://sspai.com/post/120587)
 > 如果你一直在等国行Apple智能上线，那么今天凌晨推送的iOS27.3，可能是今年下半年最值得你关注的一次系统更新。除了国行Apple智能终于落地，在iOS27.2测试期间短暂露面又被撤回的新版健康A ...查看全文
 - `少数派` [这个跨年夜，来贵阳和科技一起过节](https://sspai.com/post/120730)
@@ -28,98 +30,96 @@
 > 民航局将充电宝 3C 要求扩大到境内始发国际航班OpenAI 发布 GPT-6.3 AstraTGA 2026 奖项公布澳大利亚青少年社交媒体禁令实施半年效果不佳闲鱼禁售境外大模型账号及境内外 API、Token 中转服务苹果计划在 2027 年全面更新产品线看看就行的简讯少数派的近期动态你可能错过的好文章查看全文
 - `少数派` [我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告](https://sspai.com/post/118271)
 > 如果一台设备在物理上属于你，在软件和固件层面却始终由厂商决定你能做什么，那么你究竟拥有了这台设备的多少？查看全文
-- `少数派` [如何看待可穿戴设备给出的健康建议？](https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices)
-> 自从6年前入手第一个Fitbit，可穿戴设备已经变成了我生活中不可缺少的一部分。从最开始只是运动的时候每天戴，到现在两三个设备双管齐下，「能实时观测身体数据」这件事总让能让我安心。今年最让我期待的新玩 ...查看全文本文为会员文章，出自《单篇文章》，订阅后可阅读全文。
 
 ## 🌍 国际科技
 
-- `Hacker News` [Beal's Conjecture Solved [pdf]](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf)
-> Article URL: https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf
-Comments URL: https://news.ycombinator.com/item?id=50902382
-Poi...
-- `Hacker News` [Why Scientists Can't Recreate the Sound of Stradivarius Violins](https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html)
-> Article URL: https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html
-Comments URL: https://news.ycombinator.com...
-- `Hacker News` [Programmable Flow Protection: Filtering custom UDP traffic with verified C](https://blog.cloudflare.com/programmable-flow-protection-ga/)
-> Article URL: https://blog.cloudflare.com/programmable-flow-protection-ga/
-Comments URL: https://news.ycombinator.com/item?id=50900996
+- `Hacker News` [Ask HN: Are you using your co-workers vibecoded tools?](https://news.ycombinator.com/item?id=50908326)
+> I'm probably not alone in sitting through lots of demos of vibecoded internal toolsThings to automate certain repetitive workflows, etc... and every demo ends like "here's where you can download it...
+- `Hacker News` [Fibmalloc, the new fastest general-purpose memory allocator](https://github.com/rfgplk/fibmalloc)
+> Article URL: https://github.com/rfgplk/fibmalloc
+Comments URL: https://news.ycombinator.com/item?id=50907779
+Points: 64
+# Comments: 17
+- `Hacker News` [Windows testing 2 new sub system NtBasic and TrustedApp](https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/)
+> Article URL: https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/
+Comments URL: https://news.ycombinator.com/item?id=50907564
+Points: 17
+# Comments: 11
+- `Hacker News` [Kyber – An OSS in-database reactivity engine for live queries in Postgres](https://kybersql.com/whitepaper)
+> Article URL: https://kybersql.com/whitepaper
+Comments URL: https://news.ycombinator.com/item?id=50907117
 Points: 22
-# Comments: 2
-- `Hacker News` [Kill Your Darlings: Your Network Edge Needs to Go](https://taggart-tech.com/edge/)
-> Article URL: https://taggart-tech.com/edge/
-Comments URL: https://news.ycombinator.com/item?id=50899866
-Points: 94
-# Comments: 35
-- `Hacker News` [Haiku Activity and Contract Report, November 2026](https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026)
-> Article URL: https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026
-Comments URL: https://news.ycombinator.com/item?id=50899849
-Points: 73
-# Comments: 30
-- `Hacker News` [Brazil's Nubank will provide an MCP server for AI agents](https://nu-mcp.nubank.com.br/?lang=en)
-> Article URL: https://nu-mcp.nubank.com.br/?lang=en
-Comments URL: https://news.ycombinator.com/item?id=50899739
-Points: 48
-# Comments: 16
-- `Hacker News` [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)
-> Article URL: https://simonwillison.net/2026/Dec/13/astra-is-a-beast/
-Comments URL: https://news.ycombinator.com/item?id=50899404
-Points: 570
-# Comments: 249
-- `Hacker News` [Verification of the Alpöge–Anonymous–Claude Lean Proofs](https://math.mit.edu/~drew/alpoge-anon-claude/index.html)
-> Article URL: https://math.mit.edu/~drew/alpoge-anon-claude/index.html
-Comments URL: https://news.ycombinator.com/item?id=50899093
-Points: 105
-# Comments: 75
-- `Hacker News` [Unauthorized access to the information system of France's Ministry of Finance](https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/)
-> Article URL: https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/
-Comments URL: https://news.ycombinator.com/item?id=50897197
-Points: 215
-# C...
-- `Hacker News` [MacBooks can feel what you type: read keystrokes from the built-in motion sensor](https://github.com/ds-kimi/keytremor)
-> Article URL: https://github.com/ds-kimi/keytremor
-Comments URL: https://news.ycombinator.com/item?id=50896804
-Points: 313
-# Comments: 93
-- `TechCrunch` [Oracle said it immediately sold Microsoft’s abandoned GPUs](https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/)
-> Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh.
-- `TechCrunch` [Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out](https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/)
-> Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.
-- `TechCrunch` [Kodiak AI makes the leap to commercial driverless trucking on public highways](https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/)
-> A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.
-- `TechCrunch` [Perplexity raises at $35B valuation with participation from Nvidia](https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/)
-> Perplexity's pivot to enterprise AI is working.
-- `TechCrunch` [OpenAI’s Skydive offers high-speed voice-controlled computer use](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/)
-> Skydive allows you to control your computer by speaking to OpenAI's models directly.
-- `TechCrunch` [Apple says Siri Recap and Live Rewind won’t ship with its latest software update](https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/)
-> Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.
-- `TechCrunch` [ClickHouse raises $500M at $25B valuation from Goldman Sachs](https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/)
-> With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.
-- `TechCrunch` [Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise](https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/)
-> Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military.
-- `TechCrunch` [Disney+ will soon include TikTok videos from fans and creators](https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/)
-> The partnership kicks off with fan videos about "Avengers: Doomsday." Select creators will also be invited to Disney’s Creator Ambassador Program.
-- `TechCrunch` [Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams](https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/)
-> Microsoft says most reports are coming from Europe as it works to restore access to Teams, SharePoint, OneDrive, and other services.
-- `The Verge` [State AGs sue to block federal rule governing sports betting on prediction markets](https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule)
-> A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters. In ...
-- `The Verge` [Kodiak launches daily driverless freight runs in Texas](https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas)
-> Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The in...
-- `The Verge` [The EPA is about to pull the plug on 30 years of environmental records](https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters)
-> The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st - jeopardizing tens of thousands of historical records, according to researchers and pu...
-- `The Verge` [One label is about to change how you shop online](https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok)
-> People know that online marketplaces sell gadgets they probably shouldn't. Banned, hackable, misleading, unsafe, and copyright-infringing items keep popping up like sore thumbs, despite laws that s...
-- `The Verge` [OpenAI claims ChatGPT will use your computer faster than you can with Skydive](https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use)
-> OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done "in a fraction of the time it would take a human." It's calling the sp...
-- `The Verge` [Apple’s iOS 27.3 update expands Siri AI](https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability)
-> Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update si...
-- `The Verge` [The sweat-resistant Beats 360 headphones are back to their best price](https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale)
-> If you’re looking to get a head start on your fitness resolutions but prefer working out with over-ear headphones instead of earbuds, the Beats 360 have returned to their all-time low of $249 ($101...
-- `The Verge` [Apple is delaying Siri Recap and Live Rewind](https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind)
-> Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. "We are delaying the public release of S...
-- `The Verge` [Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri](https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview)
-> If you ask John Ternus, Apple isn't "passive" on AI - it just doesn't want to "ship technology for technology's sake." Apple's sluggish roll-out of its AI features was one of the biggest problems f...
-- `The Verge` [Gemini AI is getting a Muse-like agentic makeover](https://www.theverge.com/tech/1055733/google-gemini-ai-agent)
-> Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI ...
+# Comments: 5
+- `Hacker News` [Sprites 2](https://docs.fly.io/sprites/sprites-2/overview)
+> Article URL: https://docs.fly.io/sprites/sprites-2/overview
+Comments URL: https://news.ycombinator.com/item?id=50906969
+Points: 49
+# Comments: 21
+- `Hacker News` [ChatGPT: Chat, Work and Codex now share usage limits](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
+> Article URL: https://help.openai.com/en/articles/6825453-chatgpt-release-notes
+Comments URL: https://news.ycombinator.com/item?id=50906936
+Points: 85
+# Comments: 58
+- `Hacker News` [Amazon’s email campaign against NYC’s Intro 518, the Delivery Protection Act](https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/)
+> Article URL: https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/
+Comments URL: https://news.ycombinator.com/item?id=50906896
+Points: 132
+# Comments: 64
+- `Hacker News` [The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB](https://jo3-l.dev/posts/chonky-sdk/)
+> Article URL: https://jo3-l.dev/posts/chonky-sdk/
+Comments URL: https://news.ycombinator.com/item?id=50906767
+Points: 79
+# Comments: 23
+- `Hacker News` [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)
+> Article URL: https://github.com/lostfnm/hotd0g
+Comments URL: https://news.ycombinator.com/item?id=50906571
+Points: 893
+# Comments: 430
+- `Hacker News` [Spanish court has ordered Proton to comply with LaLiga's request and block sites](https://twitter.com/ProtonVPN/status/2132843995231666445)
+> Article URL: https://twitter.com/ProtonVPN/status/2132843995231666445
+Comments URL: https://news.ycombinator.com/item?id=50906352
+Points: 117
+# Comments: 73
+- `TechCrunch` [Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog](https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/)
+> The streaming service is also introducing new audiobook subscriptions for families and students as it ramps up its competition with Audible.
+- `TechCrunch` [As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund](https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/)
+> The fund will value Stripe at $159 billion.
+- `TechCrunch` [Tesla gets green light to sell its assisted driving software across the EU](https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/)
+> The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.
+- `TechCrunch` [GM’s CEO succession plans are being shaped by AI, autonomy, and robotics](https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/)
+> Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to Chair and CEO Mary Barra.
+- `TechCrunch` [Apple expands the App Store’s business model by letting devs offer group subscriptions](https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/)
+> Apple's new Group Purchases could help the company accelerate App Store revenue growth by expanding its reach beyond individual consumers.
+- `TechCrunch` [Nvidia reportedly pauses AI chip shipments to China](https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/)
+> Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.
+- `TechCrunch` [Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays](https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/)
+> The discount for the new convenience option could help Amazon push people to buy or renew their Prime subscriptions, the retailer hopes.
+- `TechCrunch` [MetLife confirms data breach after November cyberattack](https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/)
+> The benefits giant, which has over 100 million customers worldwide, is the latest financial services company to be hacked.
+- `TechCrunch` [Freebuff raises $15M as it bets ads can pay for free AI tools](https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/)
+> The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.
+- `TechCrunch` [UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct](https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/)
+> CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.
+- `The Verge` [Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low](https://www.theverge.com/gadgets/1056533/anker-soundcore-liberty-5-pro-silent-hill-townfall-deal-sale)
+> If you’re on the hunt for a great set of earbuds that excel at voice calls, the Soundcore Liberty 5 Pro are on sale for $129.99 at Amazon, Best Buy, Walmart, and directly from Anker (with code WS7D...
+- `The Verge` [Of course the Avengers sat down with Kai Cenat](https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers)
+> As common as it has become for people to insist that no one is interested in seeing more Marvel movies, the hype around Avengers: Doomsday has been building up in the days before its debut this Fri...
+- `The Verge` [AI is getting smarter — and better at hiding what it’s up to](https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research)
+> Recent advancements in AI are not only making agents smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which foun...
+- `The Verge` [Muse AI now has a Windows app](https://www.theverge.com/games/1056824/meta-muse-windows-app)
+> Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on th...
+- `The Verge` [Google’s Lyria 4 lays out a song’s structure before generating it](https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music)
+> Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including "sections from intro and build-up to verse, chorus, bridge, and outro, along...
+- `The Verge` [Nintendo’s Switch 2 Pro Controller is receiving a rare discount right now](https://www.theverge.com/gadgets/1050034/nintendo-switch-2-pro-controller-deal-woot-holiday-sale-2026)
+> Thanks to Woot’s ongoing Super Awesome Holiday Gaming Sale, you can now save on a number of excellent items, including Nintendo’s Switch 2 Pro Controller. That brings the price down to $82.99 with ...
+- `The Verge` [I tried Apple’s new indoor security camera](https://www.theverge.com/tech/1056241/apple-home-collection-lg-indoor-camera-hands-on)
+> I've had Apple's new Home Collection smart home devices in my hands for under 24 hours, and so far I've been impressed with how easy setup has been. Thanks to a new NFC pairing process, I didn't ev...
+- `The Verge` [Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping](https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots)
+> The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the pas...
+- `The Verge` [Former Microsoft exec Joe Belfiore is back with a new AI app](https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch)
+> There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe ...
+- `The Verge` [Public’s new trading platform is built around AI](https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform)
+> The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull ...
 
 ---
 *🤖 由 Daily Tech News Collector 自动生成*
