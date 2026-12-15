@@ -4,12 +4,20 @@
 
 <!-- NEWS_START -->
 
-# 📰 每日科技日报 — 2026-12-14
+# 📰 每日科技日报 — 2026-12-15
 
-> 自动收集于 2026-12-14 13:28 | 共 40 条
+> 自动收集于 2026-12-15 08:59 | 共 40 条
 
 ## 🇨🇳 中文科技
 
+- `少数派` [具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性](https://sspai.com/post/120587)
+> 如果你一直在等国行Apple智能上线，那么今天凌晨推送的iOS27.3，可能是今年下半年最值得你关注的一次系统更新。除了国行Apple智能终于落地，在iOS27.2测试期间短暂露面又被撤回的新版健康A ...查看全文
+- `少数派` [这个跨年夜，来贵阳和科技一起过节](https://sspai.com/post/120730)
+> 今年年末，由贵阳阿云朵仓（AYDC）发起，少数派、节庆系统设计团队nńñ、舞台现场体验设计团队「响AHEM」联合共创2026–2027跨年企划「盛筵将至FEASTINCOMING」。这次聚会你不会看到 ...查看全文
+- `少数派` [国行 Apple 智能正式发布：这些功能已经准备好](https://sspai.com/post/118404)
+> iOS 27.3 Beta 带来了姗姗来迟的国行版 Apple 智能，这些细节你值得了解。查看全文
+- `少数派` [派早报：vivo 发布 vivo S70 系列新机等](https://sspai.com/post/120722)
+> 少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章不靠摆拍留住氛围，vivoS70旗舰版 ...查看全文
 - `少数派` [派评 | 近期值得关注的 App](https://sspai.com/post/120675)
 > >下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀查看全文
 - `少数派` [从 iPhone Duo 到触摸屏 Mac，听开发者聊 Apple 游戏体验](https://sspai.com/post/120661)
@@ -22,106 +30,96 @@
 > 如果一台设备在物理上属于你，在软件和固件层面却始终由厂商决定你能做什么，那么你究竟拥有了这台设备的多少？查看全文
 - `少数派` [如何看待可穿戴设备给出的健康建议？](https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices)
 > 自从6年前入手第一个Fitbit，可穿戴设备已经变成了我生活中不可缺少的一部分。从最开始只是运动的时候每天戴，到现在两三个设备双管齐下，「能实时观测身体数据」这件事总让能让我安心。今年最让我期待的新玩 ...查看全文本文为会员文章，出自《单篇文章》，订阅后可阅读全文。
-- `少数派` [2026 全球主流 AI 大模型实测盘点](https://sspai.com/post/120297)
-> 从模型能力、订阅价格到用量额度，今年国内和海外大模型都在卷什么？查看全文
-- `少数派` [本周看什么 | 最近值得一看的 11 部作品](https://sspai.com/post/120420)
-> ☕️TL;DR近期佳作推荐：[韩剧]第二个信号、[电影]目击者约瑟芬、[电影]悲惨世界、[英剧]斯特莱克探案集：奔跑的坟墓、[美剧]伦敦只有谋杀、[英剧]账单全包、[电影]蚊子杯：最后一役、[电影]荒 ...查看全文
-- `少数派` [Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案](https://sspai.com/post/84834)
-> Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文
-- `少数派` [AI 时代，孩子还需要培养阅读能力吗？](https://sspai.com/post/118462)
-> 人会选择最省力的路径。那时，不仅是 AI 的工作原理，连 AI 的工作产出本身，也将变成「黑箱」。查看全文
 
 ## 🌍 国际科技
 
-- `Hacker News` [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/)
-> Article URL: https://api-docs.deepseek.com/zh-cn/updates/
-Comments URL: https://news.ycombinator.com/item?id=50889013
-Points: 169
-# Comments: 48
-- `Hacker News` [Radio ga ga replaces screens with analog dials and e-ink display for AI audio](https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/)
-> Article URL: https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/
-Comments URL: https://news.ycombinator.com/item?id=50888828
-Points: 9
-# Commen...
-- `Hacker News` [Show HN: Clackety – Mechanical keyboard sounds for the web](https://clackety.hunvreus.workers.dev/)
-> I used this in https://classy.md initially and thought I'd reuse it in other places.Kind of silly, but it helps me get in the zone when I'm writing.
-
-Comments URL: https://news.ycombinator.com/item...
-- `Hacker News` [GitHub Sponsors is still not paying thousands of dollars to open source devs](https://tadhglewis.dev/github-sponsors-not-paid/)
-> Article URL: https://tadhglewis.dev/github-sponsors-not-paid/
-Comments URL: https://news.ycombinator.com/item?id=50888574
-Points: 397
-# Comments: 51
-- `Hacker News` [Advent of NT4](https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html)
-> Article URL: https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html
-Comments URL: https://news.ycombinator.com/item?id=50888384
-Points: 41
-# Comments: 9
-- `Hacker News` [Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log](https://github.com/google-antigravity/antigravity-cli/issues/1641)
-> Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1641
-Comments URL: https://news.ycombinator.com/item?id=50888073
-Points: 118
-# Comments: 56
-- `Hacker News` [TortillaGit: TortoiseGit for Everyone!](https://tortillagit.org)
-> Article URL: https://tortillagit.org
-Comments URL: https://news.ycombinator.com/item?id=50885546
-Points: 55
-# Comments: 69
-- `Hacker News` [Photographic VR at 30 FPS on a 90 MHz Pentium in 1994](https://colo.to/vtv.html)
-> Article URL: https://colo.to/vtv.html
-Comments URL: https://news.ycombinator.com/item?id=50883499
-Points: 98
-# Comments: 13
-- `Hacker News` [Be sure to clean up your SPF records when moving hosts](https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/)
-> Article URL: https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/
-Comments URL: https://news.ycombinator.com/item?id=50883376
-Points: 121
+- `Hacker News` [Beal's Conjecture Solved [pdf]](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf)
+> Article URL: https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf
+Comments URL: https://news.ycombinator.com/item?id=50902382
+Poi...
+- `Hacker News` [Why Scientists Can't Recreate the Sound of Stradivarius Violins](https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html)
+> Article URL: https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html
+Comments URL: https://news.ycombinator.com...
+- `Hacker News` [Programmable Flow Protection: Filtering custom UDP traffic with verified C](https://blog.cloudflare.com/programmable-flow-protection-ga/)
+> Article URL: https://blog.cloudflare.com/programmable-flow-protection-ga/
+Comments URL: https://news.ycombinator.com/item?id=50900996
+Points: 22
+# Comments: 2
+- `Hacker News` [Kill Your Darlings: Your Network Edge Needs to Go](https://taggart-tech.com/edge/)
+> Article URL: https://taggart-tech.com/edge/
+Comments URL: https://news.ycombinator.com/item?id=50899866
+Points: 94
 # Comments: 35
-- `Hacker News` [I’m leaving Canonical and planning to support open source software in Namibia](https://vurt.org/articles/leaving-canonical/)
-> Article URL: https://vurt.org/articles/leaving-canonical/
-Comments URL: https://news.ycombinator.com/item?id=50882876
-Points: 521
-# Comments: 134
-- `TechCrunch` [In 2027, Apple could launch smart glasses and so many iPhones](https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/)
-> Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.
-- `TechCrunch` [The best apps to make new friends right now](https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/)
-> We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.
-- `TechCrunch` [Claude users’ biggest request is AI safety](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/)
-> Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.
-- `TechCrunch` [The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’](https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/)
-> A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.
-- `TechCrunch` [TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off](https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/)
-> Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.
-- `TechCrunch` [There’s more to the AI viking slop that’s circulating the internet](https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/)
-> These videos echo Viking-inspired imagery that lingers around far-right political movements.
-- `TechCrunch` [Researchers found that video games like Tetris can hinder AI cyberattacks](https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/)
-> Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.
-- `TechCrunch` [Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party](https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/)
-> Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.
-- `TechCrunch` [Google may have paused its work with data labeling startup Mercor](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/)
-> The news is ostensibly unrelated to accusations about Mercor's business in China.
-- `TechCrunch` [Done obsessing over Spotify Wrapped? Meet the copycats](https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/)
-> Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.
-- `The Verge` [The best games of 2026](https://www.theverge.com/entertainment/1048609/best-games-2026)
-> Any discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI-shaped shadow descended over the industry and much of pop culture. Since then, it's be...
-- `The Verge` [Xbox lifts bans triggered by profane GTA VI achievement](https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban)
-> Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily-titled achievement in Grand Theft Auto VI. The "Tits Ass Drug Money...
-- `The Verge` [Justice made more music for GTA VI than the rest of their albums combined](https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview)
-> Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score fo...
-- `The Verge` [Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays](https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026)
-> If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which...
-- `The Verge` [My favorite albums of 2026](https://www.theverge.com/entertainment/1055235/best-albums-of-2026)
-> Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list). So, please indulge me for ...
-- `The Verge` [Sega wants players to vote on what franchise to bring back in 2027](https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027)
-> Alex Kidd? Space Harrier? D? Ecco? Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the opportunity to v...
-- `The Verge` [Boox’s Picco takes the tiny e-reader crown](https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on)
-> Boox’s phone-sized Palma was one of the first pocketable e-readers, and Xteink’s devices quickly became a popular alternative over the past year for being smaller and cheaper. The Picco is Boox’s a...
-- `The Verge` [Why I’m returning the hottest cameras of the year](https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins)
-> Last weekend, I put 2026's hottest new cameras to the ultimate test - a kids' ballet recital. Can you really call yourself a techy parent until you've fought for grainy footage of tutu-wearing 6-ye...
-- `The Verge` [Dune vs. Avengers is a fight for the soul of blockbuster movies](https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend)
-> This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the constantly changing world of entertainment, follow Andrew Webster. The Stepback arri...
-- `The Verge` [Researchers derailed AI cyberattacks with video games](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games)
-> Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to per...
+- `Hacker News` [Haiku Activity and Contract Report, November 2026](https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026)
+> Article URL: https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026
+Comments URL: https://news.ycombinator.com/item?id=50899849
+Points: 73
+# Comments: 30
+- `Hacker News` [Brazil's Nubank will provide an MCP server for AI agents](https://nu-mcp.nubank.com.br/?lang=en)
+> Article URL: https://nu-mcp.nubank.com.br/?lang=en
+Comments URL: https://news.ycombinator.com/item?id=50899739
+Points: 48
+# Comments: 16
+- `Hacker News` [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)
+> Article URL: https://simonwillison.net/2026/Dec/13/astra-is-a-beast/
+Comments URL: https://news.ycombinator.com/item?id=50899404
+Points: 570
+# Comments: 249
+- `Hacker News` [Verification of the Alpöge–Anonymous–Claude Lean Proofs](https://math.mit.edu/~drew/alpoge-anon-claude/index.html)
+> Article URL: https://math.mit.edu/~drew/alpoge-anon-claude/index.html
+Comments URL: https://news.ycombinator.com/item?id=50899093
+Points: 105
+# Comments: 75
+- `Hacker News` [Unauthorized access to the information system of France's Ministry of Finance](https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/)
+> Article URL: https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/
+Comments URL: https://news.ycombinator.com/item?id=50897197
+Points: 215
+# C...
+- `Hacker News` [MacBooks can feel what you type: read keystrokes from the built-in motion sensor](https://github.com/ds-kimi/keytremor)
+> Article URL: https://github.com/ds-kimi/keytremor
+Comments URL: https://news.ycombinator.com/item?id=50896804
+Points: 313
+# Comments: 93
+- `TechCrunch` [Oracle said it immediately sold Microsoft’s abandoned GPUs](https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/)
+> Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh.
+- `TechCrunch` [Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out](https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/)
+> Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.
+- `TechCrunch` [Kodiak AI makes the leap to commercial driverless trucking on public highways](https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/)
+> A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.
+- `TechCrunch` [Perplexity raises at $35B valuation with participation from Nvidia](https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/)
+> Perplexity's pivot to enterprise AI is working.
+- `TechCrunch` [OpenAI’s Skydive offers high-speed voice-controlled computer use](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/)
+> Skydive allows you to control your computer by speaking to OpenAI's models directly.
+- `TechCrunch` [Apple says Siri Recap and Live Rewind won’t ship with its latest software update](https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/)
+> Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.
+- `TechCrunch` [ClickHouse raises $500M at $25B valuation from Goldman Sachs](https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/)
+> With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.
+- `TechCrunch` [Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise](https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/)
+> Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military.
+- `TechCrunch` [Disney+ will soon include TikTok videos from fans and creators](https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/)
+> The partnership kicks off with fan videos about "Avengers: Doomsday." Select creators will also be invited to Disney’s Creator Ambassador Program.
+- `TechCrunch` [Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams](https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/)
+> Microsoft says most reports are coming from Europe as it works to restore access to Teams, SharePoint, OneDrive, and other services.
+- `The Verge` [State AGs sue to block federal rule governing sports betting on prediction markets](https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule)
+> A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters. In ...
+- `The Verge` [Kodiak launches daily driverless freight runs in Texas](https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas)
+> Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The in...
+- `The Verge` [The EPA is about to pull the plug on 30 years of environmental records](https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters)
+> The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st - jeopardizing tens of thousands of historical records, according to researchers and pu...
+- `The Verge` [One label is about to change how you shop online](https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok)
+> People know that online marketplaces sell gadgets they probably shouldn't. Banned, hackable, misleading, unsafe, and copyright-infringing items keep popping up like sore thumbs, despite laws that s...
+- `The Verge` [OpenAI claims ChatGPT will use your computer faster than you can with Skydive](https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use)
+> OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done "in a fraction of the time it would take a human." It's calling the sp...
+- `The Verge` [Apple’s iOS 27.3 update expands Siri AI](https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability)
+> Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update si...
+- `The Verge` [The sweat-resistant Beats 360 headphones are back to their best price](https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale)
+> If you’re looking to get a head start on your fitness resolutions but prefer working out with over-ear headphones instead of earbuds, the Beats 360 have returned to their all-time low of $249 ($101...
+- `The Verge` [Apple is delaying Siri Recap and Live Rewind](https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind)
+> Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. "We are delaying the public release of S...
+- `The Verge` [Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri](https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview)
+> If you ask John Ternus, Apple isn't "passive" on AI - it just doesn't want to "ship technology for technology's sake." Apple's sluggish roll-out of its AI features was one of the biggest problems f...
+- `The Verge` [Gemini AI is getting a Muse-like agentic makeover](https://www.theverge.com/tech/1055733/google-gemini-ai-agent)
+> Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI ...
 
 ---
 *🤖 由 Daily Tech News Collector 自动生成*
