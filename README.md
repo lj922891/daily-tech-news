@@ -6,7 +6,7 @@
 
 # 📰 每日科技日报 — 2026-12-16
 
-> 自动收集于 2026-12-16 11:30 | 共 40 条
+> 自动收集于 2026-12-16 20:29 | 共 40 条
 
 ## 🇨🇳 中文科技
 
@@ -33,89 +33,96 @@
 
 ## 🌍 国际科技
 
-- `Hacker News` [10 years after "stop training radiologists", AI fails 81-93% of full CT reports](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/)
-> Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/
-Comments URL: https://news.ycombinator.com/item?id=50917761
-Points: 28
-# Comments: 2
-- `Hacker News` [Pwned Rewind: Your Data Breach History in Review](https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/)
-> Article URL: https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/
-Comments URL: https://news.ycombinator.com/item?id=50917420
+- `Hacker News` [Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)
+> Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/
+Comments URL: https://news.ycombinator.com/item?id=50925298
+Points: 9
+# Comments: 0
+- `Hacker News` [Own Your Phone Initiative](https://www.ownyourphone.org/)
+> Article URL: https://www.ownyourphone.org/
+Comments URL: https://news.ycombinator.com/item?id=50925154
 Points: 10
-# Comments: 1
-- `Hacker News` [Volumetric clouds in WebGL 2, rendered in real time in the browser](https://cloud-lab-lovis.vercel.app)
-> Article URL: https://cloud-lab-lovis.vercel.app
-Comments URL: https://news.ycombinator.com/item?id=50917360
-Points: 38
+# Comments: 0
+- `Hacker News` [Xorg-Server 26.1.0](https://lists.x.org/archives/xorg-announce/2026-December/003775.html)
+> Article URL: https://lists.x.org/archives/xorg-announce/2026-December/003775.html
+Comments URL: https://news.ycombinator.com/item?id=50925118
+Points: 3
+# Comments: 0
+- `Hacker News` [Missouri governor declares state of emergency over escalating cyber threats](https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further)
+> Article URL: https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further
+Comments URL: https://news.ycombinator.com/item?id=50924605
+Points...
+- `Hacker News` [Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/)
+> Article URL: https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/
+Comments URL: https://news.ycombinator.com/item?id=50924548
+Points: 58
+# Comments: 7
+- `Hacker News` [Further theorems beyond the 41 dropped by Alpöge–Anon–Claude](https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html)
+> Article URL: https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html
+Comments URL: https://news.ycombinator.com/item?id=50924467
+Points: 43
 # Comments: 5
-- `Hacker News` [Fiat EV for €9990](https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore)
-> Article URL: https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore
-Comments URL: https://news.ycombinator.com/item?id=50917218
-Points: 73
-# Comments: 107
-- `Hacker News` [New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index](https://twitter.com/ArtificialAnlys/status/2133008110524805444)
-> Article URL: https://twitter.com/ArtificialAnlys/status/2133008110524805444
-Comments URL: https://news.ycombinator.com/item?id=50916885
-Points: 31
-# Comments: 8
-- `Hacker News` [North Korea behind 83% of global crypto theft in 2026, report says](https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/)
-> Article URL: https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/
-Comments URL: https://news.ycombinator.com/item?id=50916849
-P...
-- `Hacker News` [Show HN: WikiTV – Watch any Wikipedia article as a live-generated TV show](https://television.wiki/)
-> Hi HN, I'm Alberto, one of the cofounders of Reactor. I made WikiTV with Tom Krcha, founder of pen.dev.Both Tom and I have been spending quite a bit of time thinking about world models and real-tim...
-- `Hacker News` [I figured out how to handle cell phones in my classroom](https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved)
-> Article URL: https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved
-Comments URL: https://news.ycombinator.com/item?id=50915069
-Points: 374
-# Comments: 293
-- `Hacker News` [Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound](https://sparkyniner.github.io/undertone/)
-> hey everyone, I built this tryin to explore different ways of devices communicating with each other. The webapp uses near ultrasonic waves to carry information between devices, it runs entirely in ...
-- `Hacker News` [Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server](https://github.com/yazinsai/localgpt)
-> Article URL: https://github.com/yazinsai/localgpt
-Comments URL: https://news.ycombinator.com/item?id=50914919
-Points: 19
-# Comments: 6
-- `TechCrunch` [Vanta lays off 16% of staff, CEO says company got more sluggish as it grew](https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/)
-> Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.
-- `TechCrunch` [Meta brings Muse to India after forcing Instinct off WhatsApp](https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/)
-> Muse app will be available only on iOS in India at launch
-- `TechCrunch` [Three former Sequoia investors raise $335M to make 20 bets on Indian founders](https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/)
-> The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.
-- `TechCrunch` [Cash cow? Halter’s smart collars now have it valued at $5.3B](https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/)
-> Investors have fled agtech for years, but they're apparently still happy to bet on the cow.
-- `TechCrunch` [Allstate finally admits massive tech outage was caused by AI-driven cyberattacks](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/)
-> The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.
-- `TechCrunch` [Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation](https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/)
-> Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.
-- `TechCrunch` [Nvidia is latest to challenge Jev with its first open weight decision model](https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/)
-> While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.
-- `TechCrunch` [A new kind of cyberattack is targeting coding agents](https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/)
-> The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.
-- `TechCrunch` [Will a cuter robot get physical AI into homes faster?](https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/)
-> Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.
-- `TechCrunch` [AI agents are running into a busywork problem](https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/)
-> AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.
-- `The Verge` [Sky blue is the future of LG’s RGB LED TVs](https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027)
-> LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its...
-- `The Verge` [Gemini’s computer use is now free on Mac](https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free)
-> Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live ...
-- `The Verge` [The New York Times reaches AI licensing deal with Google](https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal)
-> The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as w...
-- `The Verge` [Skylight’s latest smart calendars have returned to their best price of the year](https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal)
-> Whether you’re looking for a practical last-minute gift or hoping to bring a little more order to your own life in 2027, the Skylight Calendar 2 could come in handy. Fortunately, the 15-inch ...
-- `The Verge` [Grand Theft Auto VI on PS5 is discounted for the first time](https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale)
-> Own a PlayStation 5 but somehow don’t already have a copy of Grand Theft Auto VI? I know the spot on the venn diagram — small as it may be — is real, and this Woot deal is for people in that little...
-- `The Verge` [Bluesky gets an edit button](https://www.theverge.com/tech/1056900/bluesky-post-edit-button)
-> Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings > Beta features. The edit tool gives you five minutes to edit a post after you ...
-- `The Verge` [Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low](https://www.theverge.com/gadgets/1056533/anker-soundcore-liberty-5-pro-silent-hill-townfall-deal-sale)
-> If you’re on the hunt for a great set of earbuds that excel at voice calls, the Soundcore Liberty 5 Pro are on sale for $129.99 at Amazon, Best Buy, Walmart, and directly from Anker (with code WS7D...
-- `The Verge` [Of course the Avengers sat down with Kai Cenat](https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers)
-> As common as it has become for people to insist that no one is interested in seeing more Marvel movies, the hype around Avengers: Doomsday has been building up in the days before its debut this Fri...
-- `The Verge` [AI is getting smarter — and better at hiding what it’s up to](https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research)
-> Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which foun...
-- `The Verge` [Muse AI now has a Windows app](https://www.theverge.com/games/1056824/meta-muse-windows-app)
-> Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on th...
+- `Hacker News` [Show HN: A relief map you can pour water on](https://tactile.earth/cloudburst/)
+> Find your hometown and grow a cloud above it. Then watch the rain trickle down the relief map. Built with Mapbox/OSM
+
+Comments URL: https://news.ycombinator.com/item?id=50924255
+Points: 22
+# Commen...
+- `Hacker News` [The End of Anna's Archive](https://annas-archive.gl/)
+> Article URL: https://annas-archive.gl/
+Comments URL: https://news.ycombinator.com/item?id=50924202
+Points: 721
+# Comments: 170
+- `Hacker News` [Redis confirms breach: 8.4 MB of backups from 26 customer databases taken](https://redis.io/blog/security-incident-redis-development-systems-122026/)
+> Article URL: https://redis.io/blog/security-incident-redis-development-systems-122026/
+Comments URL: https://news.ycombinator.com/item?id=50923985
+Points: 63
+# Comments: 18
+- `Hacker News` [Anthropic Economic Index report: Undercurrents](https://www.anthropic.com/research/economic-index-december-2026-report)
+> Article URL: https://www.anthropic.com/research/economic-index-december-2026-report
+Comments URL: https://news.ycombinator.com/item?id=50923471
+Points: 29
+# Comments: 30
+- `TechCrunch` [Making embarrassing home videos is fun again, thanks to this mini camcorder](https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/)
+> The CS-8 Mini, Camp Snap’s latest camcorder, makes retro home videos feel cool again.
+- `TechCrunch` [Cyera, a cybersecurity startup focused on agent safety, raises $1B](https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/)
+> Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.
+- `TechCrunch` [Cognition acquires Zellic, its second cyber acquisition in as many months](https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/)
+> The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.
+- `TechCrunch` [Google will let schools switch off AI in Search after $1B FTC settlement](https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/)
+> Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.
+- `TechCrunch` [Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google](https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/)
+> Geothermal startup Fervo Energy will get a $4.3 billion loan to complete a massive power plant it's building for Google. It could eventually grow to 1 GW of capacity.
+- `TechCrunch` [North Korean hackers stole a record $7.4B in cryptocurrency in 2026](https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/)
+> That can fund a lot of nuclear weapons.
+- `TechCrunch` [Ramp’s valuation nearly doubles in 6 months with $3B raise](https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/)
+> Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.
+- `TechCrunch` [Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer](https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/)
+> The $499.99 smart display combines shared calendars and tasks with conversational AI, smart home controls, and streaming entertainment.
+- `TechCrunch` [Meta adds teen safety features, including 15-minute break reminders, after $18B settlement](https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/)
+> Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.
+- `TechCrunch` [Orange Collective has a new playbook for AI-native venture capital](https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/)
+> Focused on proactive diligence, continuous AI-powered research, and early investments, the firm has now raised a new $56 million fund.
+- `The Verge` [Apple Vision Pro availability has reportedly dried up at most of Apple’s stores](https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply)
+> The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be "scaling back" and turning its attention to smart glasses instead. App...
+- `The Verge` [Alexa is coming to the Amazon Photos app](https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search)
+> One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and ...
+- `The Verge` [Avengers: Doomsday is the quintessential Marvel disappointment](https://www.theverge.com/entertainment/1057402/avengers-doomsday-review)
+> One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up ...
+- `The Verge` [I tested several cases for the Switch 2 and these are the best](https://www.theverge.com/reviews/691319/best-switch-2-cases)
+> You might find it kind of sad to put your hard-earned Switch 2 into a protective case. To me, it’s freeing. Sure, it can take away from the slick design. But using a case relieves me of worrying th...
+- `The Verge` [You can talk to Muse on Meta’s AI smart glasses now](https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse)
+> Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses fo...
+- `The Verge` [Google scraps plan to force schools to allow AI summaries to use search](https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc)
+> Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Mana...
+- `The Verge` [Even Apple can’t make ‘health age’ a good idea](https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app)
+> This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. This is ...
+- `The Verge` [Here are our favorite on-sale gifts that will arrive in time for Christmas](https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026)
+> With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favor...
+- `The Verge` [OpenAI thinks AI agents need to get simpler](https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview)
+> Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of ...
+- `The Verge` [8BitDo’s new aluminum keyboard is a shiny tribute to the Nintendo GameCube](https://www.theverge.com/tech/1056978/8bitdo-retro-68he-gaming-keyboard-magnetic-switch-machined-aluminum)
+> Following Tuesday's debut of its Riviera keyboard and mouse inspired by Buick models from the 1950s, 8BitDo announced another keyboard today that draws its inspiration from retro hardware that's no...
 
 ---
 *🤖 由 Daily Tech News Collector 自动生成*
