@@ -4,12 +4,16 @@
 
 <!-- NEWS_START -->
 
-# 📰 每日科技日报 — 2026-12-17
+# 📰 每日科技日报 — 2026-12-18
 
-> 自动收集于 2026-12-17 17:22 | 共 40 条
+> 自动收集于 2026-12-18 04:50 | 共 40 条
 
 ## 🇨🇳 中文科技
 
+- `少数派` [11月音乐精选：听这6张专辑，开启新的缘分](https://sspai.com/post/120946)
+> 编者注：2026年我们将重启少数派音乐推荐栏目FM3.14，特邀资深音乐从业者及爱好者为大家推荐优质的华语独立、流行音乐，今年我们也很荣幸邀请到老朋友飞傲，为本栏目冠名。飞傲目前拥有品牌以音乐发烧友为 ...查看全文
+- `少数派` [派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等](https://sspai.com/post/120954)
+> Anthropic 与 Arm 合作推进 MHS 标准、一加发布 Turbo 7 系列等。查看全文
 - `少数派` [你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧](https://sspai.com/post/99910)
 > 这篇文章整理了一些能够让你更好地保护 iPhone 数据和隐私安全的技巧，希望能对你有所帮助。查看全文
 - `少数派` [淘宝开店两年多，我开始用 AI 打理自己的生意](https://sspai.com/post/120090)
@@ -26,102 +30,97 @@
 > 希望每一个忙碌的人，都能在这碗朴素的味道中找到一丝慰藉，找到属于自己的幸福滋味。查看全文
 - `少数派` [用好 AI 的第一步：折腾提示词之前，先搞懂数据安全](https://sspai.com/post/118379)
 > 用任何 AI 工具之前，先弄清自己的数据从哪来、到哪去，我认为比先学什么技巧都更有长期价值。查看全文
-- `少数派` [派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等](https://sspai.com/post/120800)
-> Google 发布 Lyria 4 音乐模型，iPhone 国行上线地震预警通知等。查看全文
-- `少数派` [社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物](https://sspai.com/post/120727)
-> 除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文
 
 ## 🌍 国际科技
 
-- `Hacker News` [Go 1.28 Release Candidate is released](https://go.dev/doc/go1.28)
-> Article URL: https://go.dev/doc/go1.28
-Comments URL: https://news.ycombinator.com/item?id=50938897
-Points: 3
+- `Hacker News` [Formally Verifying Signal's Security at the Machine-Code Level](https://arxiv.org/abs/2612.26424)
+> Article URL: https://arxiv.org/abs/2612.26424
+Comments URL: https://news.ycombinator.com/item?id=50946331
+Points: 20
 # Comments: 0
-- `Hacker News` [Tasklet (YC P26) Is Hiring for Customer Success in SF](https://tasklet.ai/careers/customer-success-engineer)
-> Article URL: https://tasklet.ai/careers/customer-success-engineer
-Comments URL: https://news.ycombinator.com/item?id=50938786
+- `Hacker News` [GCC, Clang and Rust string sorting is quadratically slow](https://github.com/tczajka/slow-sort)
+> Article URL: https://github.com/tczajka/slow-sort
+Comments URL: https://news.ycombinator.com/item?id=50946046
+Points: 10
+# Comments: 3
+- `Hacker News` [Mathocalypse Tracker](https://defensesindepth.bio/mathocalypse-tracker/)
+> Article URL: https://defensesindepth.bio/mathocalypse-tracker/
+Comments URL: https://news.ycombinator.com/item?id=50945279
+Points: 96
+# Comments: 77
+- `Hacker News` [Π1: Expanding the Horizon of Physical Autonomy](https://www.pi.website/blog/pi1)
+> Article URL: https://www.pi.website/blog/pi1
+Comments URL: https://news.ycombinator.com/item?id=50945268
+Points: 69
+# Comments: 16
+- `Hacker News` [Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed](https://github.com/FedNazar/KittenRed)
+> Article URL: https://github.com/FedNazar/KittenRed
+Comments URL: https://news.ycombinator.com/item?id=50944081
+Points: 61
+# Comments: 16
+- `Hacker News` [Sprites (YC W22) is hiring an AI harness engineer in San Francisco](https://www.workatastartup.com/jobs/131519)
+> Article URL: https://www.workatastartup.com/jobs/131519
+Comments URL: https://news.ycombinator.com/item?id=50942629
 Points: 0
 # Comments: 0
-- `Hacker News` [WebKit Features for Safari 27.3](https://webkit.org/blog/18661/webkit-features-for-safari-27-3/)
-> Article URL: https://webkit.org/blog/18661/webkit-features-for-safari-27-3/
-Comments URL: https://news.ycombinator.com/item?id=50938459
-Points: 21
-# Comments: 5
-- `Hacker News` [I Miss My Humans](https://www.parand.com/i-miss-my-humans.html)
-> Article URL: https://www.parand.com/i-miss-my-humans.html
-Comments URL: https://news.ycombinator.com/item?id=50938432
-Points: 28
-# Comments: 16
-- `Hacker News` [US population sees sharp decline in growth as more leave country than enter](https://www.bbc.com/news/articles/cq4gnn299rddo)
-> Article URL: https://www.bbc.com/news/articles/cq4gnn299rddo
-Comments URL: https://news.ycombinator.com/item?id=50938286
-Points: 16
-# Comments: 2
-- `Hacker News` [Mistral 5 Flash and Nano](https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7)
-> Article URL: https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7
-Comments URL: https://news.ycombinator.com/item?id=50937919
-Points: 147
-# C...
-- `Hacker News` [Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists](https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists)
-> Article URL: https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists
-Comments URL: https://news.ycombinator.com/item?id=50937717
-Points: 122...
-- `Hacker News` [New Mistral Model](https://twitter.com/MistralAI/status/2133584867233268201)
-> Article URL: https://twitter.com/MistralAI/status/2133584867233268201
-Comments URL: https://news.ycombinator.com/item?id=50937281
-Points: 87
-# Comments: 14
-- `Hacker News` [USB Lidar](https://github.com/RemiFM/USB-LiDAR-VL53L9)
-> Article URL: https://github.com/RemiFM/USB-LiDAR-VL53L9
-Comments URL: https://news.ycombinator.com/item?id=50937027
-Points: 67
-# Comments: 13
-- `Hacker News` [OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM](https://opencode.ai/changelog/v2.6.0)
-> Article URL: https://opencode.ai/changelog/v2.6.0
-Comments URL: https://news.ycombinator.com/item?id=50936753
-Points: 341
-# Comments: 166
-- `TechCrunch` [Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll](https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/)
-> The startup’s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library.
-- `TechCrunch` [Pocket says it has sold 600k devices as it preps to launch an agent for work automation](https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/)
-> Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.
-- `TechCrunch` [Readwise Books launches its all-in-one alternative to Kindle and Goodreads](https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/)
-> The app lets book lovers track their reading across e-books, audiobooks, and physical books, while offering detailed reading stats and AI tools.
-- `TechCrunch` [Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer](https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/)
-> Marathon Fusion is pivoting to become a "full-stack" fusion startup. But to get there, it'll need a profitable market for its devices.
-- `TechCrunch` [Frontier labs aren’t opening up AI chatbots for user safety testing](https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/)
-> AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.
-- `TechCrunch` [TikTok fined $2B by EU over harmful impact of its ‘addictive design’](https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/)
-> Regulators are demanding changes to features such as infinite scrolling and autoplay, which lead to "excessive and compulsive use of its service," the commission said in its announcement on Thursday.
-- `TechCrunch` [Crux raises $100M Series C to help finance energy for the AI buildout](https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/)
-> Demand for electricity is rising at unprecedented rates, which helped energy finance platform Crux raise $100 million.
-- `TechCrunch` [Spotify now lets users upload and stream their own audio across devices](https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/)
-> With this update, Spotify is playing catchup with its rivals YouTube Music and Apple Music, both of which already offer ways for users to upload and access their personal music libraries across dev...
-- `TechCrunch` [Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’](https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/)
-> Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urgi...
-- `TechCrunch` [Cybersecurity leaders are not alright](https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/)
-> A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet ...
-- `The Verge` [The Fitbit Air and Fitbit Edge are both on sale for the first time](https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals)
-> For anyone looking to track their fitness progress in the new year, the Fitbit Air and Fitbit Edge are now on sale for $89.99 and $149.99, respectively, marking the first discount we’ve seen on eit...
-- `The Verge` [The Halide camera app is now faster at capturing photos](https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora)
-> Lux Optics' Halide camera app for the iPhone and iPad just got a big speed boost when taking photos as part of an update to Halide Mark III released yesterday. Capturing photos using the app's Proc...
-- `The Verge` [Spotify will let you stream your own uploaded music and podcast files anywhere](https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing)
-> Spotify is rolling out a local files update on mobile and desktop for free and Premium users that lets you upload audio from your devices to the cloud so you can listen to it on other devices, like...
-- `The Verge` [Signal’s Meredith Whittaker warns AI could end private messaging within two years](https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption)
-> Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of t...
-- `The Verge` [GTA VI had the biggest game launch in US history](https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us)
-> We already knew that Grand Theft Auto VI had a very good launch day, and one month later we now have some detail on just how successful Rockstar's long-awaited game is. According to analyst firm Ci...
-- `The Verge` [GTA VI has made me obsessed with virtual photography](https://www.theverge.com/entertainment/1056276/gta-6-photography-photo-mode)
-> Grand Theft Auto VI is like some buried monolith peeking out from the sands of the current zeitgeist, one where players keep on uncovering new things. A popular refrain has been "everyone is playin...
-- `The Verge` [Who’s responsible for what an AI agent does with your money? No one’s sure](https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law)
-> Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come ...
-- `The Verge` [TikTok hit with record $1.6 billion EU fine over ‘addictive’ design](https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features)
-> TikTok has been fined €1.91 billion (about $1.6 billion) under the European Union's online protection laws for "neglecting the harmful impact of its addictive design" on its users. The Europe...
-- `The Verge` [Your Govee smart Christmas lights could have given a hacker your home address](https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks)
-> 'Tis the season you might be jealous of your neighbor's house, all lit up in festive color. Perhaps it's time to add a string of smart LEDs? But before you buy, you might want to hear how Govee, on...
-- `The Verge` [Tesla spent 2026 quietly quitting the car business](https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab)
-> When Elon Musk took the stage at Tesla's annual shareholder meeting in Austin, Texas, earlier this month, he was flanked by two of the newest members of the family: the revamped Roadster and the Cy...
+- `Hacker News` [Keycloak authentication bypass/account takeover vulnerability](https://nvd.nist.gov/vuln/detail/cve-2026-127227)
+> https://cert.europa.eu/publications/security-advisories/2026...
+
+Comments URL: https://news.ycombinator.com/item?id=50942394
+Points: 315
+# Comments: 92
+- `Hacker News` [Magnolia, a free post-quantum CA operated in Europe](https://blog.magnolia-ca.eu/hello/)
+> Article URL: https://blog.magnolia-ca.eu/hello/
+Comments URL: https://news.ycombinator.com/item?id=50942178
+Points: 216
+# Comments: 32
+- `Hacker News` [Show HN: Whiteboard (YC W26) – code review for the 10k-line PR](https://whiteboard.build/)
+> Hello, we're the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It's similar to internal code review tools at Anthropic [1].Each Whiteboard starts...
+- `Hacker News` [Mojo v1.3.0](https://mojolang.org/releases/v1.3.0/)
+> Article URL: https://mojolang.org/releases/v1.3.0/
+Comments URL: https://news.ycombinator.com/item?id=50940786
+Points: 122
+# Comments: 38
+- `TechCrunch` [Thinking Machines launches its real-time AI model in limited preview, about seven months after fi...](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/)
+> After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.
+- `TechCrunch` [India’s deep tech ambitions collide with its VCs’ risk appetite](https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/)
+> Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.
+- `TechCrunch` [Tesla Cybercab crash in Texas comes amid robotaxi expansion](https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/)
+> The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.
+- `TechCrunch` [Grok offered suicide advice to a man who gambled away his savings, lawsuit says](https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/)
+> The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.
+- `TechCrunch` [VW spinoff Scout Motors will build an off-road Audi for the US market](https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/)
+> The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.
+- `TechCrunch` [Mercor acknowledges customers paused projects after security incident](https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/)
+> The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.
+- `TechCrunch` [Lutnick stands by embattled Nvidia CEO Jensen Huang](https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/)
+> "You realize how crazy this is," one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.
+- `TechCrunch` [Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China](https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/)
+> Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.
+- `TechCrunch` [Small pipes could be a big business—if Autofac can automate it](https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/)
+> Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneur...
+- `TechCrunch` [Google Finance lands on iPhone with a dedicated iOS app](https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/)
+> The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.
+- `The Verge` [Meta’s massive AI data center is putting Congress’ new permitting law to the test](https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law)
+> To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby ...
+- `The Verge` [NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries](https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon)
+> The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate "last mile deliveries" by Amazon and other co...
+- `The Verge` [Dreame drops out of CES 2027 amid signs of financial trouble](https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble)
+> At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot va...
+- `The Verge` [Netflix will stream the World Cup in 2030 and 2034](https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034)
+> Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's Worl...
+- `The Verge` [Googlebooks are getting a new Apps Lab for running Linux apps](https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab)
+> Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we ...
+- `The Verge` [Congress found a guy they’re madder at than Jensen Huang](https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing)
+> Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with "LFG" energy. But over three hours, his attempt to redirect blame for th...
+- `The Verge` [I’ve tested many Switch 2 controllers, and these are the best](https://www.theverge.com/tech/791574/best-switch-2-controllers)
+> If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the...
+- `The Verge` [Hoto’s electric PixelDrive screwdriver is matching its lowest price to date](https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale)
+> If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s ex...
+- `The Verge` [The latest MacBook Air is now as cheap as it was on Black Friday](https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale)
+> Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to in...
+- `The Verge` [People are going viral turning GPT-6.3 Astra into a surveillance machine](https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine)
+> From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to...
 
 ---
 *🤖 由 Daily Tech News Collector 自动生成*
