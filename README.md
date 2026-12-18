@@ -6,10 +6,16 @@
 
 # 📰 每日科技日报 — 2026-12-18
 
-> 自动收集于 2026-12-18 04:50 | 共 40 条
+> 自动收集于 2026-12-18 16:58 | 共 40 条
 
 ## 🇨🇳 中文科技
 
+- `少数派` [本周看什么 | 最近值得一看的 9 部作品](https://sspai.com/post/120995)
+> ☕️TL;DR近期佳作推荐：[韩剧]梦响年代、[电影]沧海琴声、[电影]戴高乐之战：淬炼时代、[韩剧]好搭档2、[美剧]好女儿、[台剧]我们的蓝调时光、[英剧]我是海伦、[真人秀]钢铁女人团3、[综艺 ...查看全文
+- `少数派` [具透 Plus：近期你可能感兴趣的小众硬件和外设](https://sspai.com/prime/story/inside-release-notes-261218)
+> iPhone13mini，现（拟）以Android提供考验小屏手机党诚意的时刻（又）到了。2022年，因为找不到合适的屏幕供应商，Pebble创始人EricMigicovsky提出的SmallAndr ...查看全文本文为会员文章，出自《单篇文章》，订阅后可阅读全文。
+- `少数派` [受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey](https://sspai.com/post/119798)
+> Lokey 是一款主打离线输入的 iOS 中文输入法，在尽可能还原原生键盘手感的同时，支持自定义词库、本地纠错和多种拼音输入方案。查看全文
 - `少数派` [11月音乐精选：听这6张专辑，开启新的缘分](https://sspai.com/post/120946)
 > 编者注：2026年我们将重启少数派音乐推荐栏目FM3.14，特邀资深音乐从业者及爱好者为大家推荐优质的华语独立、流行音乐，今年我们也很荣幸邀请到老朋友飞傲，为本栏目冠名。飞傲目前拥有品牌以音乐发烧友为 ...查看全文
 - `少数派` [派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等](https://sspai.com/post/120954)
@@ -24,64 +30,59 @@
 > Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文
 - `少数派` [派早报：Google 发布决策模型 Gemini Decision 2 等](https://sspai.com/post/120876)
 > 字节跳动发布新款模型、微软推出多款小型 AI 模型等。查看全文
-- `少数派` [有关后量子加密，你值得了解的这些事](https://sspai.com/prime/story/post-quantum-migration-under-the-hood)
-> 在此前的《向后量子密码学的提前迁移》中，我们介绍了最近AI在数学研究上的进展，如何打乱了密码学界原本为应对量子计算而制定的迁移计划。本文中，我们继续这个话题，从一次具体的上网经历出发，聊聊这些变化和你 ...查看全文本文为会员文章，出自《单篇文章》，订阅后可阅读全文。
-- `少数派` [在寒冷的冬天，来一碗热乎乎的汤面吧](https://sspai.com/post/94969)
-> 希望每一个忙碌的人，都能在这碗朴素的味道中找到一丝慰藉，找到属于自己的幸福滋味。查看全文
-- `少数派` [用好 AI 的第一步：折腾提示词之前，先搞懂数据安全](https://sspai.com/post/118379)
-> 用任何 AI 工具之前，先弄清自己的数据从哪来、到哪去，我认为比先学什么技巧都更有长期价值。查看全文
 
 ## 🌍 国际科技
 
-- `Hacker News` [Formally Verifying Signal's Security at the Machine-Code Level](https://arxiv.org/abs/2612.26424)
-> Article URL: https://arxiv.org/abs/2612.26424
-Comments URL: https://news.ycombinator.com/item?id=50946331
-Points: 20
-# Comments: 0
-- `Hacker News` [GCC, Clang and Rust string sorting is quadratically slow](https://github.com/tczajka/slow-sort)
-> Article URL: https://github.com/tczajka/slow-sort
-Comments URL: https://news.ycombinator.com/item?id=50946046
-Points: 10
-# Comments: 3
-- `Hacker News` [Mathocalypse Tracker](https://defensesindepth.bio/mathocalypse-tracker/)
-> Article URL: https://defensesindepth.bio/mathocalypse-tracker/
-Comments URL: https://news.ycombinator.com/item?id=50945279
-Points: 96
-# Comments: 77
-- `Hacker News` [Π1: Expanding the Horizon of Physical Autonomy](https://www.pi.website/blog/pi1)
-> Article URL: https://www.pi.website/blog/pi1
-Comments URL: https://news.ycombinator.com/item?id=50945268
-Points: 69
-# Comments: 16
-- `Hacker News` [Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed](https://github.com/FedNazar/KittenRed)
-> Article URL: https://github.com/FedNazar/KittenRed
-Comments URL: https://news.ycombinator.com/item?id=50944081
-Points: 61
-# Comments: 16
-- `Hacker News` [Sprites (YC W22) is hiring an AI harness engineer in San Francisco](https://www.workatastartup.com/jobs/131519)
-> Article URL: https://www.workatastartup.com/jobs/131519
-Comments URL: https://news.ycombinator.com/item?id=50942629
-Points: 0
-# Comments: 0
-- `Hacker News` [Keycloak authentication bypass/account takeover vulnerability](https://nvd.nist.gov/vuln/detail/cve-2026-127227)
-> https://cert.europa.eu/publications/security-advisories/2026...
-
-Comments URL: https://news.ycombinator.com/item?id=50942394
-Points: 315
-# Comments: 92
-- `Hacker News` [Magnolia, a free post-quantum CA operated in Europe](https://blog.magnolia-ca.eu/hello/)
-> Article URL: https://blog.magnolia-ca.eu/hello/
-Comments URL: https://news.ycombinator.com/item?id=50942178
-Points: 216
-# Comments: 32
-- `Hacker News` [Show HN: Whiteboard (YC W26) – code review for the 10k-line PR](https://whiteboard.build/)
-> Hello, we're the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It's similar to internal code review tools at Anthropic [1].Each Whiteboard starts...
-- `Hacker News` [Mojo v1.3.0](https://mojolang.org/releases/v1.3.0/)
-> Article URL: https://mojolang.org/releases/v1.3.0/
-Comments URL: https://news.ycombinator.com/item?id=50940786
-Points: 122
-# Comments: 38
-- `TechCrunch` [Thinking Machines launches its real-time AI model in limited preview, about seven months after fi...](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/)
+- `Hacker News` [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
+> Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+Comments URL: https://news.ycombinator.com/item?id=50953587
+Points: 75
+# Comments: 34
+- `Hacker News` [Ask HN: Intentional Typos on HN?](https://news.ycombinator.com/item?id=50953555)
+> Is anyone noticing an uptick of odd typos? I'm used to slang (tech slang or otherwise) and commonly misspelled words. Common mistakes could be misspelled English words, especially for non-native En...
+- `Hacker News` [Gemini Helium](https://docs.cloud.google.com/gemini/platform/models/gemini/helium)
+> Article URL: https://docs.cloud.google.com/gemini/platform/models/gemini/helium
+Comments URL: https://news.ycombinator.com/item?id=50953462
+Points: 18
+# Comments: 2
+- `Hacker News` [Anthropic's Rattle Language](https://github.com/anthropics/rattle)
+> Article URL: https://github.com/anthropics/rattle
+Comments URL: https://news.ycombinator.com/item?id=50953345
+Points: 86
+# Comments: 31
+- `Hacker News` [GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/)
+> Article URL: https://openai.com/index/introducing-gpt-live-1-2/
+Comments URL: https://news.ycombinator.com/item?id=50953208
+Points: 113
+# Comments: 23
+- `Hacker News` [Nvidia's Smooth Profit Margins Deserve More Scrutiny](https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138)
+> Article URL: https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138
+Comments URL: https://news.ycombinator.com/item?id=50952722
+Points: 29
+# Comments: 18
+- `Hacker News` [Run Gemma 4 faster on desktop with new LiteRT accelerators](https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/)
+> Article URL: https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/
+Comments URL: https://news.ycombinator.com/item?id=50952346
+Points: 8
+# Comments: 2
+- `Hacker News` [The Future of Libjpeg-Turbo](https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959)
+> Article URL: https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959
+Comments URL: https://news.ycombinator.com/item?id=50951802
+Points: 62
+# Comments: 26
+- `Hacker News` [Contabo got pwned. How bad is it? They'd like to know too](https://chalmovsky.com/posts/contabo)
+> Article URL: https://chalmovsky.com/posts/contabo
+Comments URL: https://news.ycombinator.com/item?id=50951711
+Points: 167
+# Comments: 41
+- `Hacker News` [Using Apple's foundation models in Wolfram Language sessions](https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659)
+> Article URL: https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659
+Comments URL: https://news.ycombinator.com/item?id=50951473
+Points: 52
+# Comments: 14
+- `TechCrunch` [OpenAI adds live video chat to ChatGPT](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/)
+> The feature is powered by a new model called GPT-Live-1.2
+- `TechCrunch` [Thinking Machines launches its real-time AI model in limited preview](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/)
 > After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.
 - `TechCrunch` [India’s deep tech ambitions collide with its VCs’ risk appetite](https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/)
 > Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.
@@ -99,28 +100,26 @@ Points: 122
 > Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.
 - `TechCrunch` [Small pipes could be a big business—if Autofac can automate it](https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/)
 > Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneur...
-- `TechCrunch` [Google Finance lands on iPhone with a dedicated iOS app](https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/)
-> The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.
-- `The Verge` [Meta’s massive AI data center is putting Congress’ new permitting law to the test](https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law)
-> To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby ...
-- `The Verge` [NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries](https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon)
-> The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate "last mile deliveries" by Amazon and other co...
-- `The Verge` [Dreame drops out of CES 2027 amid signs of financial trouble](https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble)
-> At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot va...
-- `The Verge` [Netflix will stream the World Cup in 2030 and 2034](https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034)
-> Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's Worl...
-- `The Verge` [Googlebooks are getting a new Apps Lab for running Linux apps](https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab)
-> Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we ...
-- `The Verge` [Congress found a guy they’re madder at than Jensen Huang](https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing)
-> Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with "LFG" energy. But over three hours, his attempt to redirect blame for th...
-- `The Verge` [I’ve tested many Switch 2 controllers, and these are the best](https://www.theverge.com/tech/791574/best-switch-2-controllers)
-> If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the...
-- `The Verge` [Hoto’s electric PixelDrive screwdriver is matching its lowest price to date](https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale)
-> If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s ex...
-- `The Verge` [The latest MacBook Air is now as cheap as it was on Black Friday](https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale)
-> Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to in...
-- `The Verge` [People are going viral turning GPT-6.3 Astra into a surveillance machine](https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine)
-> From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to...
+- `The Verge` [Amazon’s latest streaming sticks are over 50 percent off right now](https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale)
+> If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the late...
+- `The Verge` [007 First Light is getting a sequel](https://www.theverge.com/entertainment/1059072/007-first-light-sequel)
+> Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follo...
+- `The Verge` [The Snap Specs are a disaster](https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses)
+> In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy ...
+- `The Verge` [The first live-action Zelda movie footage is coming next week](https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date)
+> Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-actio...
+- `The Verge` [Leaked specs reveal a better processor and battery life for the Google Pixel 11a](https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak)
+> An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements co...
+- `The Verge` [Silksong’s first expansion feels like a grand pirate adventure](https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review)
+> Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry constructed an intricately crafted world us...
+- `The Verge` [Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’](https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses)
+> Anthropic says its Claude AI agents have generated "tens of thousands" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's "conjectures" out in the re...
+- `The Verge` [In 2026, we asked what TVs were really doing with our data](https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying)
+> The past few months have seen the biggest conversation around TV privacy in a decade - at least since Vizio settled claims it was spying on TV viewing in 2017. That settlement was a warning to the ...
+- `The Verge` [Rivian thinks it can shrink Tesla’s self-driving lead — here’s how](https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day)
+> Can Rivian catch up to Tesla? It's a question I pondered during Rivian's AI and Autonomy event last week in Palo Alto, California, at which the automaker made a series of bold predictions about its...
+- `The Verge` [TP-Link changed its name to Arqorem in the US](https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban)
+> TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers. The company says its name change reflects its...
 
 ---
 *🤖 由 Daily Tech News Collector 自动生成*
