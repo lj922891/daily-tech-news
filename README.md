@@ -4,9 +4,9 @@
 
 <!-- NEWS_START -->
 
-# 📰 每日科技日报 — 2026-12-18
+# 📰 每日科技日报 — 2026-12-19
 
-> 自动收集于 2026-12-18 16:58 | 共 40 条
+> 自动收集于 2026-12-19 04:41 | 共 40 条
 
 ## 🇨🇳 中文科技
 
@@ -33,73 +33,86 @@
 
 ## 🌍 国际科技
 
-- `Hacker News` [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
-> Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
-Comments URL: https://news.ycombinator.com/item?id=50953587
-Points: 75
-# Comments: 34
-- `Hacker News` [Ask HN: Intentional Typos on HN?](https://news.ycombinator.com/item?id=50953555)
-> Is anyone noticing an uptick of odd typos? I'm used to slang (tech slang or otherwise) and commonly misspelled words. Common mistakes could be misspelled English words, especially for non-native En...
-- `Hacker News` [Gemini Helium](https://docs.cloud.google.com/gemini/platform/models/gemini/helium)
-> Article URL: https://docs.cloud.google.com/gemini/platform/models/gemini/helium
-Comments URL: https://news.ycombinator.com/item?id=50953462
-Points: 18
+- `Hacker News` [Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937)
+> in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?
+
+Comments URL: https://news.ycombinator.com/item?id=50960937
+Points: 53
+# Commen...
+- `Hacker News` [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html)
+> Article URL: https://weirdware.io/aurora/cyberpunk-performance.html
+Comments URL: https://news.ycombinator.com/item?id=50960211
+Points: 94
+# Comments: 60
+- `Hacker News` [Muse Video 2](https://dev.meta.ai/models/muse-video)
+> Article URL: https://dev.meta.ai/models/muse-video
+Comments URL: https://news.ycombinator.com/item?id=50960160
+Points: 72
+# Comments: 49
+- `Hacker News` [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
+> Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/
+Comments URL: https://news.ycombinator.com/item?id=50958822
+Points: 363
+# Comments: 88
+- `Hacker News` [LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels](https://arxiv.org/abs/2612.14168)
+> Article URL: https://arxiv.org/abs/2612.14168
+Comments URL: https://news.ycombinator.com/item?id=50958793
+Points: 23
+# Comments: 3
+- `Hacker News` [Next-token prediction in 0.76 milliseconds on a single CPU core](https://arxiv.org/abs/2612.28930)
+> Article URL: https://arxiv.org/abs/2612.28930
+Comments URL: https://news.ycombinator.com/item?id=50958326
+Points: 60
 # Comments: 2
-- `Hacker News` [Anthropic's Rattle Language](https://github.com/anthropics/rattle)
-> Article URL: https://github.com/anthropics/rattle
-Comments URL: https://news.ycombinator.com/item?id=50953345
-Points: 86
-# Comments: 31
-- `Hacker News` [GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/)
-> Article URL: https://openai.com/index/introducing-gpt-live-1-2/
-Comments URL: https://news.ycombinator.com/item?id=50953208
-Points: 113
-# Comments: 23
-- `Hacker News` [Nvidia's Smooth Profit Margins Deserve More Scrutiny](https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138)
-> Article URL: https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138
-Comments URL: https://news.ycombinator.com/item?id=50952722
-Points: 29
-# Comments: 18
-- `Hacker News` [Run Gemma 4 faster on desktop with new LiteRT accelerators](https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/)
-> Article URL: https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/
-Comments URL: https://news.ycombinator.com/item?id=50952346
-Points: 8
-# Comments: 2
-- `Hacker News` [The Future of Libjpeg-Turbo](https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959)
-> Article URL: https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959
-Comments URL: https://news.ycombinator.com/item?id=50951802
-Points: 62
-# Comments: 26
-- `Hacker News` [Contabo got pwned. How bad is it? They'd like to know too](https://chalmovsky.com/posts/contabo)
-> Article URL: https://chalmovsky.com/posts/contabo
-Comments URL: https://news.ycombinator.com/item?id=50951711
-Points: 167
-# Comments: 41
-- `Hacker News` [Using Apple's foundation models in Wolfram Language sessions](https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659)
-> Article URL: https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659
-Comments URL: https://news.ycombinator.com/item?id=50951473
-Points: 52
-# Comments: 14
+- `Hacker News` [Immich v4.0](https://immich.app/blog/v4.0.0-release)
+> Article URL: https://immich.app/blog/v4.0.0-release
+Comments URL: https://news.ycombinator.com/item?id=50957839
+Points: 211
+# Comments: 85
+- `Hacker News` [GTA VI Now Playable at 30 FPS on Linux](https://portwatch-vi.xyz/)
+> Article URL: https://portwatch-vi.xyz/
+Comments URL: https://news.ycombinator.com/item?id=50957790
+Points: 290
+# Comments: 267
+- `Hacker News` [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)
+> https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B
+
+Comments URL: https://news.ycombinator.com/item?id=50957517
+Points: 398
+# Comments: 121
+- `Hacker News` [Redis confirms GitHub breach: Hijacked accounts hit signing key](https://knoxcall.com/blog/article/redis-github-breach-package-signing-key)
+> Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key
+Comments URL: https://news.ycombinator.com/item?id=50957204
+Points: 214
+# Comments: 82
+- `TechCrunch` [Cybersecurity leaders are not alright](https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/)
+> A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet ...
+- `TechCrunch` [What Colossal didn’t say about its dire wolves](https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/)
+> The dire wolf story is coming apart.
+- `TechCrunch` [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/)
+> Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.
+- `TechCrunch` [Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates](https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/)
+> In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.
+- `TechCrunch` [EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/)
+> The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.
+- `TechCrunch` [Anthropic wants to pace AI development. Wall Street is betting on acceleration.](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/)
+> Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI m...
+- `TechCrunch` [TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt](https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/)
+> In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.
+- `TechCrunch` [AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’](https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/)
+> The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.
 - `TechCrunch` [OpenAI adds live video chat to ChatGPT](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/)
-> The feature is powered by a new model called GPT-Live-1.2
+> This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.
 - `TechCrunch` [Thinking Machines launches its real-time AI model in limited preview](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/)
-> After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.
-- `TechCrunch` [India’s deep tech ambitions collide with its VCs’ risk appetite](https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/)
-> Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.
-- `TechCrunch` [Tesla Cybercab crash in Texas comes amid robotaxi expansion](https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/)
-> The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.
-- `TechCrunch` [Grok offered suicide advice to a man who gambled away his savings, lawsuit says](https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/)
-> The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.
-- `TechCrunch` [VW spinoff Scout Motors will build an off-road Audi for the US market](https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/)
-> The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.
-- `TechCrunch` [Mercor acknowledges customers paused projects after security incident](https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/)
-> The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.
-- `TechCrunch` [Lutnick stands by embattled Nvidia CEO Jensen Huang](https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/)
-> "You realize how crazy this is," one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.
-- `TechCrunch` [Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China](https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/)
-> Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.
-- `TechCrunch` [Small pipes could be a big business—if Autofac can automate it](https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/)
-> Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneur...
+> After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.
+- `The Verge` [Linux app support fixes one of the Googlebooks’ biggest problems](https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab)
+> Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile b...
+- `The Verge` [ChatGPT’s Skydive voice control is now on Windows](https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control)
+> OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is a...
+- `The Verge` [FTC and DOJ say that reverse acquihires need to go through antitrust review](https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust)
+> Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (...
+- `The Verge` [Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday](https://www.theverge.com/games/1059335/vampire-survivors-party-poncle)
+> Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until D...
 - `The Verge` [Amazon’s latest streaming sticks are over 50 percent off right now](https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale)
 > If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the late...
 - `The Verge` [007 First Light is getting a sequel](https://www.theverge.com/entertainment/1059072/007-first-light-sequel)
@@ -112,14 +125,6 @@ Points: 52
 > An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements co...
 - `The Verge` [Silksong’s first expansion feels like a grand pirate adventure](https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review)
 > Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry constructed an intricately crafted world us...
-- `The Verge` [Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’](https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses)
-> Anthropic says its Claude AI agents have generated "tens of thousands" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's "conjectures" out in the re...
-- `The Verge` [In 2026, we asked what TVs were really doing with our data](https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying)
-> The past few months have seen the biggest conversation around TV privacy in a decade - at least since Vizio settled claims it was spying on TV viewing in 2017. That settlement was a warning to the ...
-- `The Verge` [Rivian thinks it can shrink Tesla’s self-driving lead — here’s how](https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day)
-> Can Rivian catch up to Tesla? It's a question I pondered during Rivian's AI and Autonomy event last week in Palo Alto, California, at which the automaker made a series of bold predictions about its...
-- `The Verge` [TP-Link changed its name to Arqorem in the US](https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban)
-> TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers. The company says its name change reflects its...
 
 ---
 *🤖 由 Daily Tech News Collector 自动生成*
