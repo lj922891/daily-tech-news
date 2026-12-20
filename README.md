@@ -6,7 +6,7 @@
 
 # 📰 每日科技日报 — 2026-12-20
 
-> 自动收集于 2026-12-20 04:29 | 共 40 条
+> 自动收集于 2026-12-20 16:24 | 共 40 条
 
 ## 🇨🇳 中文科技
 
@@ -33,55 +33,55 @@
 
 ## 🌍 国际科技
 
+- `Hacker News` [Show HN: Open list of 51 direct cancellation links and refund dispute scripts](https://github.com/hitxueliang/cancel-without-pain)
+> Article URL: https://github.com/hitxueliang/cancel-without-pain
+Comments URL: https://news.ycombinator.com/item?id=50977377
+Points: 30
+# Comments: 2
+- `Hacker News` [What RLHF and human in the loop mean](https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean)
+> Article URL: https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean
+Comments URL: https://news.ycombinator.com/item?id=50976694
+Points: 16
+# Comments: 2
+- `Hacker News` [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic)
+> Article URL: https://github.com/LEXUGE/robotic
+Comments URL: https://news.ycombinator.com/item?id=50976255
+Points: 748
+# Comments: 342
+- `Hacker News` [Cloudflare blocks users who try to avoid being fingerprinted](https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg)
+> Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg
+Comments URL: https://news.ycombinator.com/item?id=50975635
+Points: 341
+# Comments: 192
+- `Hacker News` [US found forever chemicals, sewage sludge in milk, beef; downplayed risk](https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388)
+> Article URL: https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388
+Comments URL: https://news.ycombinator.com/item?id=50975457
+Points: 209
+# Comments: 113
+- `Hacker News` [40C3 – Schedule Calendar](https://fahrplan.events.ccc.de/congress/2026/fahrplan/)
+> Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/
+Comments URL: https://news.ycombinator.com/item?id=50975293
+Points: 107
+# Comments: 7
+- `Hacker News` [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131)
+> Hey HN! I'm John, the solo dev behind Canvas Browser.I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet?After a few months of ...
+- `Hacker News` [Can Archives Remain Open in the Age of AI?](https://publicseminar.org/2026/12/archives-in-the-age-of-ai/)
+> Article URL: https://publicseminar.org/2026/12/archives-in-the-age-of-ai/
+Comments URL: https://news.ycombinator.com/item?id=50974465
+Points: 40
+# Comments: 12
+- `Hacker News` [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers)
+> Article URL: https://colinhacks.com/essays/typescript-content-mappers
+Comments URL: https://news.ycombinator.com/item?id=50974454
+Points: 364
+# Comments: 96
 - `Hacker News` [AMD's Venice SoC: Navigating the Data Canals](https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data)
 > Article URL: https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data
 Comments URL: https://news.ycombinator.com/item?id=50973175
-Points: 5
-# Comments: 0
-- `Hacker News` [Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash)
-> Article URL: https://compute.cheap/models/deepseek-v4-1-flash
-Comments URL: https://news.ycombinator.com/item?id=50972876
-Points: 52
-# Comments: 18
-- `Hacker News` [Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip](https://github.com/gianklug/esp-dect)
-> Article URL: https://github.com/gianklug/esp-dect
-Comments URL: https://news.ycombinator.com/item?id=50972864
-Points: 13
-# Comments: 0
-- `Hacker News` [Claudnt: A chatbot that refuses every request](https://www.daniellitt.com/research-preview/)
-> Article URL: https://www.daniellitt.com/research-preview/
-Comments URL: https://news.ycombinator.com/item?id=50972693
-Points: 165
-# Comments: 30
-- `Hacker News` [The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture)
-> https://github.com/openai/math/tree/82134501e62799757b9ca899...
-
-Comments URL: https://news.ycombinator.com/item?id=50972208
-Points: 122
-# Comments: 99
-- `Hacker News` [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/#exploitation)
-> Article URL: https://mrbruh.com/zoom/#exploitation
-Comments URL: https://news.ycombinator.com/item?id=50971585
-Points: 25
-# Comments: 3
-- `Hacker News` [Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)
-> Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html
-Comments URL: https://news.ycombinator.com/item?id=50971112
-Points: 558
-# Comments: 260
-- `Hacker News` [SSHush – a policy-aware SSH agent](https://sshu.sh/)
-> Article URL: https://sshu.sh/
-Comments URL: https://news.ycombinator.com/item?id=50970919
-Points: 43
-# Comments: 12
-- `Hacker News` [Signal Desktop Retains Contact Info After You Delete a Chat](https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/)
-> Article URL: https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/
-Comments URL: https://news.ycombinator.com/item?id=50969998
-Points: 57
-# Comment...
-- `Hacker News` [Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel](https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html)
-> Article URL: https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html
-Comments URL: https://news.ycombinator.com/item?id=509...
+Points: 87
+# Comments: 25
+- `TechCrunch` [a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld](https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/)
+> Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a "Weird Science" home.
 - `TechCrunch` [Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban](https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/)
 > NYC passed a separate ban on December 12.
 - `TechCrunch` [FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/)
@@ -100,8 +100,12 @@ Comments URL: https://news.ycombinator.com/item?id=509...
 > Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.
 - `TechCrunch` [Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates](https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/)
 > In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.
-- `TechCrunch` [EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/)
-> The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.
+- `The Verge` [Sonos’ original Ace headphones are a great buy at $120 off](https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale)
+> The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull ...
+- `The Verge` [The US is supercharging car dependency](https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit)
+> This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscr...
+- `The Verge` [OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics](https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem)
+> OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a...
 - `The Verge` [These are our favorite on-sale gifts you can still grab ahead of Christmas](https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026)
 > With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favor...
 - `The Verge` [The Verge’s 2026 holiday gift guide for kids](https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026)
@@ -116,12 +120,6 @@ Comments URL: https://news.ycombinator.com/item?id=509...
 > Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Insta...
 - `The Verge` [Linux app support fixes one of the Googlebooks’ biggest problems](https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab)
 > Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile b...
-- `The Verge` [ChatGPT’s Skydive voice control is now on Windows](https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control)
-> OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is a...
-- `The Verge` [FTC and DOJ say that reverse acquihires need to go through antitrust review](https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust)
-> Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (...
-- `The Verge` [Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday](https://www.theverge.com/games/1059335/vampire-survivors-party-poncle)
-> Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until D...
 
 ---
 *🤖 由 Daily Tech News Collector 自动生成*
