@@ -4,9 +4,9 @@
 
 <!-- NEWS_START -->
 
-# 📰 每日科技日报 — 2026-12-19
+# 📰 每日科技日报 — 2026-12-20
 
-> 自动收集于 2026-12-19 16:07 | 共 40 条
+> 自动收集于 2026-12-20 04:29 | 共 40 条
 
 ## 🇨🇳 中文科技
 
@@ -33,54 +33,65 @@
 
 ## 🌍 国际科技
 
-- `Hacker News` [1Password to Ditch Corporate Linux Devices After Fake Job Led to Breach](https://m.slashdot.org/story/459730)
-> Article URL: https://m.slashdot.org/story/459730
-Comments URL: https://news.ycombinator.com/item?id=50965782
-Points: 11
-# Comments: 3
-- `Hacker News` [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497)
-> Article URL: https://twitter.com/mark_k/status/2134189805395120497
-Comments URL: https://news.ycombinator.com/item?id=50965083
-Points: 253
-# Comments: 72
-- `Hacker News` [Former employees say OpenAI and Anthropic prioritized winning over safety](https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety)
-> Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety
-Comments URL: https://news.ycombinator.com/item?id=50964854
-Points: 93
-# Comments: 76
-- `Hacker News` [The Wastefulness of Tech](https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/)
-> Article URL: https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/
-Comments URL: https://news.ycombinator.com/item?id=50964784
-Points: 211
-# Comments: 120
-- `Hacker News` [Wix refunded my com domain transfer, locked my account, and now claims ownership](https://news.ycombinator.com/item?id=50962809)
-> I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - do...
-- `Hacker News` [Gitlab.com now supports post-quantum SSH keys](https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/)
-> Article URL: https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/
-Comments URL: https://news.ycombinator.com/item?id=50961089
-Points: 210
-# Comments: 35
-- `Hacker News` [Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937)
-> in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?
+- `Hacker News` [AMD's Venice SoC: Navigating the Data Canals](https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data)
+> Article URL: https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data
+Comments URL: https://news.ycombinator.com/item?id=50973175
+Points: 5
+# Comments: 0
+- `Hacker News` [Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash)
+> Article URL: https://compute.cheap/models/deepseek-v4-1-flash
+Comments URL: https://news.ycombinator.com/item?id=50972876
+Points: 52
+# Comments: 18
+- `Hacker News` [Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip](https://github.com/gianklug/esp-dect)
+> Article URL: https://github.com/gianklug/esp-dect
+Comments URL: https://news.ycombinator.com/item?id=50972864
+Points: 13
+# Comments: 0
+- `Hacker News` [Claudnt: A chatbot that refuses every request](https://www.daniellitt.com/research-preview/)
+> Article URL: https://www.daniellitt.com/research-preview/
+Comments URL: https://news.ycombinator.com/item?id=50972693
+Points: 165
+# Comments: 30
+- `Hacker News` [The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture)
+> https://github.com/openai/math/tree/82134501e62799757b9ca899...
 
-Comments URL: https://news.ycombinator.com/item?id=50960937
-Points: 345
-# Comme...
-- `Hacker News` [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research)
-> Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research
-Comments URL: https://news.ycombinator.com/item?id=50960304
-Points: 625
-# Comments: 660
-- `Hacker News` [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html)
-> Article URL: https://weirdware.io/aurora/cyberpunk-performance.html
-Comments URL: https://news.ycombinator.com/item?id=50960211
-Points: 347
-# Comments: 214
-- `Hacker News` [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
-> Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/
-Comments URL: https://news.ycombinator.com/item?id=50958822
-Points: 527
-# Comments: 137
+Comments URL: https://news.ycombinator.com/item?id=50972208
+Points: 122
+# Comments: 99
+- `Hacker News` [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/#exploitation)
+> Article URL: https://mrbruh.com/zoom/#exploitation
+Comments URL: https://news.ycombinator.com/item?id=50971585
+Points: 25
+# Comments: 3
+- `Hacker News` [Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)
+> Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html
+Comments URL: https://news.ycombinator.com/item?id=50971112
+Points: 558
+# Comments: 260
+- `Hacker News` [SSHush – a policy-aware SSH agent](https://sshu.sh/)
+> Article URL: https://sshu.sh/
+Comments URL: https://news.ycombinator.com/item?id=50970919
+Points: 43
+# Comments: 12
+- `Hacker News` [Signal Desktop Retains Contact Info After You Delete a Chat](https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/)
+> Article URL: https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/
+Comments URL: https://news.ycombinator.com/item?id=50969998
+Points: 57
+# Comment...
+- `Hacker News` [Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel](https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html)
+> Article URL: https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html
+Comments URL: https://news.ycombinator.com/item?id=509...
+- `TechCrunch` [Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban](https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/)
+> NYC passed a separate ban on December 12.
+- `TechCrunch` [FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/)
+> An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”
+- `TechCrunch` [Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/)
+> Anthropic said, "We expect this approach to be unpopular."
+- `TechCrunch` [The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free](https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/)
+> For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.
+- `TechCrunch` [The best gadgets to make traveling easier this holiday season](https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/)
+> Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.
 - `TechCrunch` [Cybersecurity leaders are not alright](https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/)
 > A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet ...
 - `TechCrunch` [What Colossal didn’t say about its dire wolves](https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/)
@@ -91,16 +102,8 @@ Points: 527
 > In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.
 - `TechCrunch` [EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/)
 > The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.
-- `TechCrunch` [Anthropic wants to pace AI development. Wall Street is betting on acceleration.](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/)
-> Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI m...
-- `TechCrunch` [TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt](https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/)
-> In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.
-- `TechCrunch` [AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’](https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/)
-> The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.
-- `TechCrunch` [OpenAI adds live video chat to ChatGPT](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/)
-> This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.
-- `TechCrunch` [Thinking Machines launches its real-time AI model in limited preview](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/)
-> After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.
+- `The Verge` [These are our favorite on-sale gifts you can still grab ahead of Christmas](https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026)
+> With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favor...
 - `The Verge` [The Verge’s 2026 holiday gift guide for kids](https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026)
 > Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding ...
 - `The Verge` [The year AI got better, and the backlash got worse](https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review)
@@ -119,8 +122,6 @@ Points: 527
 > Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (...
 - `The Verge` [Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday](https://www.theverge.com/games/1059335/vampire-survivors-party-poncle)
 > Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until D...
-- `The Verge` [Amazon’s latest streaming sticks are over 50 percent off right now](https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale)
-> If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the late...
 
 ---
 *🤖 由 Daily Tech News Collector 自动生成*
