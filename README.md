@@ -4,12 +4,16 @@
 
 <!-- NEWS_START -->
 
-# 📰 每日科技日报 — 2026-12-20
+# 📰 每日科技日报 — 2026-12-21
 
-> 自动收集于 2026-12-20 16:24 | 共 40 条
+> 自动收集于 2026-12-21 04:56 | 共 40 条
 
 ## 🇨🇳 中文科技
 
+- `少数派` [一起盘算盘算，2026 到底哪家盘划算？](https://sspai.com/post/121117)
+> 今天花出去的 1 块钱，在谁家买更实在、谁家又能玩出不同的花样？查看全文
+- `少数派` [派早报：Anthropic 宣布扩大 Claude 安全限制](https://sspai.com/post/121121)
+> Anthropic 宣布扩大 Claude 安全限制尊界制动踏板支架断裂事件通报调查结果，厂商启动召回OpenAI 融资受阻谷歌限制未登录用户查看前三页搜索结果1Password 被假面试者植入恶意代码导致数据泄漏苹果对中国大陆账号换区施加频率限制看看就行的简讯少数派的近期动态你可能错过的好文章查看全文
 - `少数派` [从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点](https://sspai.com/post/121048)
 > 过去几年，围绕鸿蒙生态的讨论，大多集中在两个问题上——有多少人在使用鸿蒙，又有多少应用完成了鸿蒙适配。放在鸿蒙独立发展之初，这两个问题几乎决定了一个新兴操作系统能否站稳脚跟。用户在意的是换一部手机之后 ...查看全文
 - `少数派` [装了啥：少数派编辑部的年度应用](https://sspai.com/prime/story/zhuanglesha-261219)
@@ -26,60 +30,65 @@
 > 编者注：2026年我们将重启少数派音乐推荐栏目FM3.14，特邀资深音乐从业者及爱好者为大家推荐优质的华语独立、流行音乐，今年我们也很荣幸邀请到老朋友飞傲，为本栏目冠名。飞傲目前拥有品牌以音乐发烧友为 ...查看全文
 - `少数派` [派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等](https://sspai.com/post/120954)
 > Anthropic 与 Arm 合作推进 MHS 标准、一加发布 Turbo 7 系列等。查看全文
-- `少数派` [你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧](https://sspai.com/post/99910)
-> 这篇文章整理了一些能够让你更好地保护 iPhone 数据和隐私安全的技巧，希望能对你有所帮助。查看全文
-- `少数派` [淘宝开店两年多，我开始用 AI 打理自己的生意](https://sspai.com/post/120090)
-> 夫妻兼职开店的第三年，我们不仅对经营有了更成熟的理解，也开始借助 AI 更从容地应对各种困难。查看全文
 
 ## 🌍 国际科技
 
-- `Hacker News` [Show HN: Open list of 51 direct cancellation links and refund dispute scripts](https://github.com/hitxueliang/cancel-without-pain)
-> Article URL: https://github.com/hitxueliang/cancel-without-pain
-Comments URL: https://news.ycombinator.com/item?id=50977377
-Points: 30
-# Comments: 2
-- `Hacker News` [What RLHF and human in the loop mean](https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean)
-> Article URL: https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean
-Comments URL: https://news.ycombinator.com/item?id=50976694
-Points: 16
-# Comments: 2
-- `Hacker News` [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic)
-> Article URL: https://github.com/LEXUGE/robotic
-Comments URL: https://news.ycombinator.com/item?id=50976255
-Points: 748
-# Comments: 342
-- `Hacker News` [Cloudflare blocks users who try to avoid being fingerprinted](https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg)
-> Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg
-Comments URL: https://news.ycombinator.com/item?id=50975635
-Points: 341
-# Comments: 192
-- `Hacker News` [US found forever chemicals, sewage sludge in milk, beef; downplayed risk](https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388)
-> Article URL: https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388
-Comments URL: https://news.ycombinator.com/item?id=50975457
-Points: 209
-# Comments: 113
-- `Hacker News` [40C3 – Schedule Calendar](https://fahrplan.events.ccc.de/congress/2026/fahrplan/)
-> Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/
-Comments URL: https://news.ycombinator.com/item?id=50975293
-Points: 107
-# Comments: 7
-- `Hacker News` [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131)
-> Hey HN! I'm John, the solo dev behind Canvas Browser.I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet?After a few months of ...
-- `Hacker News` [Can Archives Remain Open in the Age of AI?](https://publicseminar.org/2026/12/archives-in-the-age-of-ai/)
-> Article URL: https://publicseminar.org/2026/12/archives-in-the-age-of-ai/
-Comments URL: https://news.ycombinator.com/item?id=50974465
-Points: 40
-# Comments: 12
-- `Hacker News` [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers)
-> Article URL: https://colinhacks.com/essays/typescript-content-mappers
-Comments URL: https://news.ycombinator.com/item?id=50974454
-Points: 364
-# Comments: 96
-- `Hacker News` [AMD's Venice SoC: Navigating the Data Canals](https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data)
-> Article URL: https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data
-Comments URL: https://news.ycombinator.com/item?id=50973175
-Points: 87
-# Comments: 25
+- `Hacker News` [Multiple Bangladeshi banks suspend digital services to address cyberattack risks](https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661)
+> Article URL: https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661
+Comments URL: https://news.ycombinator.com/item?id=50984976
+Points: 40...
+- `Hacker News` [Anthropic designed Rattle to prevent ML research](https://twitter.com/macintogdev/status/2134722652149358923)
+> Article URL: https://twitter.com/macintogdev/status/2134722652149358923
+Comments URL: https://news.ycombinator.com/item?id=50984921
+Points: 100
+# Comments: 32
+- `Hacker News` [MIT IAP 2027](https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/)
+> Article URL: https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/
+Comments URL: https://news.ycombinator.com/item?id=50984568
+Points: 14
+# Comments: 0
+- `Hacker News` [EY study: 58% employees say checking the output of AI agents takes more effort](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned)
+> Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned
+Comments URL: https://news.ycombinator.com/item?id=50984235...
+- `Hacker News` [OpenAI halts AI experiment after agents begin pursuing own goals](https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/)
+> Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/
+Comments URL: https://news.ycombinator.com/item?id=50984133
+Points: 110
+# ...
+- `Hacker News` [Anthropic to block Claude from being used to pretrain new AI models](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html)
+> Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html
+Comments URL: https://news.ycombinator.com/item?id=50984048
+Points: 240
+# Comments: 47
+- `Hacker News` [Anthropic's developer backlash has officially broken a GitHub record](https://twitter.com/hanoverr56/status/2134663585133412667)
+> Article URL: https://twitter.com/hanoverr56/status/2134663585133412667
+Comments URL: https://news.ycombinator.com/item?id=50983734
+Points: 326
+# Comments: 164
+- `Hacker News` [Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography](https://danclark.org/blog/anthropic-verified-ai-guardrails)
+> Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails
+Comments URL: https://news.ycombinator.com/item?id=50983657
+Points: 347
+# Comments: 100
+- `Hacker News` [Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)](https://news.ycombinator.com/item?id=50983558)
+> Windows NT 4.0's AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I ...
+- `Hacker News` [Japan's smartphone act at one year: app fees fall, 4% switched browser or search](https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens)
+> Article URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens
+Comments URL: https://news.ycombinator.com/item?id=50983461
+Points: 104
+# Comments: 38
+- `TechCrunch` [In India, astrology apps have overtaken dating apps, with a boost from AI](https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/)
+> Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.
+- `TechCrunch` [‘Dune’ director says ‘there’s no AI in the film’](https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/)
+> "If it replaces human creativity, then there's a problem."
+- `TechCrunch` [US Senate passes new chip export controls](https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/)
+> The House could take up the bill on Monday.
+- `TechCrunch` [The underrated pleasures of an internet radio](https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/)
+> For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide
+- `TechCrunch` [Timothée Chalamet closes SNL with a plea for AI guardrails](https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/)
+> Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.
+- `TechCrunch` [TechCrunch Mobility: From a beer run to a driverless truck business](https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/)
+> Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.
 - `TechCrunch` [a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld](https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/)
 > Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a "Weird Science" home.
 - `TechCrunch` [Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban](https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/)
@@ -88,18 +97,10 @@ Points: 87
 > An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”
 - `TechCrunch` [Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/)
 > Anthropic said, "We expect this approach to be unpopular."
-- `TechCrunch` [The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free](https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/)
-> For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.
-- `TechCrunch` [The best gadgets to make traveling easier this holiday season](https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/)
-> Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.
-- `TechCrunch` [Cybersecurity leaders are not alright](https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/)
-> A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet ...
-- `TechCrunch` [What Colossal didn’t say about its dire wolves](https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/)
-> The dire wolf story is coming apart.
-- `TechCrunch` [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/)
-> Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.
-- `TechCrunch` [Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates](https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/)
-> In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.
+- `The Verge` [OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry](https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift)
+> Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal m...
+- `The Verge` [The Verge’s 2026 holiday gift guide](https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026)
+> Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have ...
 - `The Verge` [Sonos’ original Ace headphones are a great buy at $120 off](https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale)
 > The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull ...
 - `The Verge` [The US is supercharging car dependency](https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit)
@@ -116,10 +117,6 @@ Points: 87
 > The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in ...
 - `The Verge` [It sure looks like LG tried to cheat on TV benchmarks earlier this year](https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware)
 > A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtin...
-- `The Verge` [Our favorite Installer things of 2026](https://www.theverge.com/tech/1059462/best-things-installer-2026)
-> Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Insta...
-- `The Verge` [Linux app support fixes one of the Googlebooks’ biggest problems](https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab)
-> Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile b...
 
 ---
 *🤖 由 Daily Tech News Collector 自动生成*
