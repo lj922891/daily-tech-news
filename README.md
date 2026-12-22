@@ -4,12 +4,16 @@
 
 <!-- NEWS_START -->
 
-# 📰 每日科技日报 — 2026-12-21
+# 📰 每日科技日报 — 2026-12-22
 
-> 自动收集于 2026-12-21 20:29 | 共 40 条
+> 自动收集于 2026-12-22 06:14 | 共 40 条
 
 ## 🇨🇳 中文科技
 
+- `少数派` [回顾 2026 这一年，我的远程工作、开源与商业化](https://sspai.com/post/121051)
+> 我时常在想，AI 时代，到底是人决定了上限，还是 AI 决定了上限？查看全文
+- `少数派` [派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等](https://sspai.com/post/121210)
+> 少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一起盘算盘算，2026到底哪家盘划算？ ...查看全文
 - `少数派` [派评 | 近期值得关注的 App](https://sspai.com/post/121178)
 > >下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀查看全文
 - `少数派` [尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家](https://sspai.com/post/120733)
@@ -26,58 +30,68 @@
 > 说明：本文以中国古代雕塑、艺术史与历史文化为主要讨论对象，旨在介绍佛教造像的时代背景、艺术风格及图像辨识方法。文中涉及的佛教经典、人物与宗教观念，均作为理解古代艺术作品的历史材料加以引用，不代表对相关 ...查看全文
 - `少数派` [本周看什么 | 最近值得一看的 9 部作品](https://sspai.com/post/120995)
 > ☕️TL;DR近期佳作推荐：[韩剧]梦响年代、[电影]沧海琴声、[电影]戴高乐之战：淬炼时代、[韩剧]好搭档2、[美剧]好女儿、[台剧]我们的蓝调时光、[英剧]我是海伦、[真人秀]钢铁女人团3、[综艺 ...查看全文
-- `少数派` [具透 Plus：近期你可能感兴趣的小众硬件和外设](https://sspai.com/prime/story/inside-release-notes-261218)
-> iPhone13mini，现（拟）以Android提供考验小屏手机党诚意的时刻（又）到了。2022年，因为找不到合适的屏幕供应商，Pebble创始人EricMigicovsky提出的SmallAndr ...查看全文本文为会员文章，出自《单篇文章》，订阅后可阅读全文。
-- `少数派` [受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey](https://sspai.com/post/119798)
-> Lokey 是一款主打离线输入的 iOS 中文输入法，在尽可能还原原生键盘手感的同时，支持自定义词库、本地纠错和多种拼音输入方案。查看全文
 
 ## 🌍 国际科技
 
-- `Hacker News` [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
-> Article URL: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
-Comments URL: https://news.ycombinator.com/item?id=50995718
-Points: 346
-# Comments: 304
-- `Hacker News` [Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf)
-> Article URL: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf
-Comments URL: https://news.ycombinator.com/item?id=50995436
-Points: 131
-# Comments: 69
-- `Hacker News` [Nvidia and SpaceXSI Join the Frontier Model Forum – Frontier Model Forum](https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/)
-> Article URL: https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/
-Comments URL: https://news.ycombinator.com/item?id=50995231
-Points: 34
-# Comm...
-- `Hacker News` [Claude sabotaged latest Strata 0.2.35 release](https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235)
-> Article URL: https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235
-Comments URL: https://news.ycombinator.com/item?id=50994725
-Points: 298
-# Comments: 43
-- `Hacker News` [Lost John le Carré novella featuring George Smiley discovered in Oxford](https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford)
-> Article URL: https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford
-Comments URL: https://news.ycombinator.com/item...
-- `Hacker News` [There's currently no reason to use Fable 5.2 or Opus 5.5](https://micjm.com/blog/fable-5-2-and-opus-5-5/)
-> Article URL: https://micjm.com/blog/fable-5-2-and-opus-5-5/
-Comments URL: https://news.ycombinator.com/item?id=50994244
-Points: 431
-# Comments: 242
-- `Hacker News` [Google Antigravity on Android and iOS](https://antigravity.google/blog/antigravity-mobile/)
-> Article URL: https://antigravity.google/blog/antigravity-mobile/
-Comments URL: https://news.ycombinator.com/item?id=50994007
-Points: 162
-# Comments: 68
-- `Hacker News` [Ask HN: So, where is all the improvement?](https://news.ycombinator.com/item?id=50993690)
-> Good coding AI has been around for a little more than a year. In my company, we've been using it day in day out since Claude code came out. We fixed a lot of bugs, refactored many processes, create...
-- `Hacker News` [Pi Roam](https://pi.dev/roam)
-> Article URL: https://pi.dev/roam
-Comments URL: https://news.ycombinator.com/item?id=50993391
-Points: 455
-# Comments: 132
-- `Hacker News` [4k malicious agent skills on skills.sh deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)
-> Article URL: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/
-Comments URL: https://news.ycombinator.com/item?id=50992330
-Points: 196
-# Comments: 67
+- `Hacker News` [Radiance Sweeping – Building Real-Time Global Illumination](https://jason.today/radiance-sweeping-post)
+> Article URL: https://jason.today/radiance-sweeping-post
+Comments URL: https://news.ycombinator.com/item?id=51001954
+Points: 7
+# Comments: 0
+- `Hacker News` [Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals](https://github.com/day50-dev/unrefuse)
+> Article URL: https://github.com/day50-dev/unrefuse
+Comments URL: https://news.ycombinator.com/item?id=51001491
+Points: 24
+# Comments: 0
+- `Hacker News` [Sitting Congress members have ties to Anthropic](https://kevinnbass.github.io/anthropic-network-money-congress/)
+> Article URL: https://kevinnbass.github.io/anthropic-network-money-congress/
+Comments URL: https://news.ycombinator.com/item?id=51001448
+Points: 217
+# Comments: 55
+- `Hacker News` [Anthropic and Opus 5.6 safeguards block researching your own family tree](https://news.ycombinator.com/item?id=51000903)
+> Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914"Opus 5.6's safeguards stopped the response above"
+
+Comments URL: https://news.ycombin...
+- `Hacker News` [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/)
+> Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/
+Comments URL: https://news.ycombinator.com/item?id=51000839
+Points: 331
+# Comments: 137
+- `Hacker News` [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash)
+> Article URL: https://www.kimi.ai/blog/kimi-k3-2-flash
+Comments URL: https://news.ycombinator.com/item?id=51000756
+Points: 364
+# Comments: 86
+- `Hacker News` [Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS](https://mesmer.tools/free-tools/tts-generator)
+> Article URL: https://mesmer.tools/free-tools/tts-generator
+Comments URL: https://news.ycombinator.com/item?id=51000025
+Points: 99
+# Comments: 21
+- `Hacker News` [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/)
+> Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/
+Comments URL: https://news.ycombinator.com/item?id=50999634
+Points: 264
+# Comments: 48
+- `Hacker News` [Opus 5.6 blocks any research in number theory and algebraic geometry](https://twitter.com/littmath/status/2135122318204526837)
+> Article URL: https://twitter.com/littmath/status/2135122318204526837
+Comments URL: https://news.ycombinator.com/item?id=50999499
+Points: 340
+# Comments: 73
+- `Hacker News` [Apple Container (2025)](https://github.com/apple/container)
+> Article URL: https://github.com/apple/container
+Comments URL: https://news.ycombinator.com/item?id=50999318
+Points: 176
+# Comments: 32
+- `TechCrunch` [Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it](https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/)
+> In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.
+- `TechCrunch` [This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory](https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/)
+> Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.
+- `TechCrunch` [Less diligence, smaller stakes — how VC has changed in the last decade](https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/)
+> VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.
+- `TechCrunch` [OpenAI is loosening restrictions on its models for cybersecurity pros](https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/)
+> Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.
+- `TechCrunch` [Slate Auto starts production of its low-cost analog EV pickup truck](https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/)
+> Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.
 - `TechCrunch` [Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines](https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/)
 > The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.
 - `TechCrunch` [Anthropic releases new Sonnet and Opus models with enhanced 3D skills](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/)
@@ -88,16 +102,14 @@ Points: 196
 > OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.
 - `TechCrunch` [Proton takes on Google Translate with a privacy-focused translation service](https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/)
 > The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.
-- `TechCrunch` [Earendil releases Pi Roam, an open source agentic operating system](https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/)
-> Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.
-- `TechCrunch` [OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence](https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/)
-> OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems beco...
-- `TechCrunch` [US states secure $59M from AT&T after dual breaches exposed millions of customers’ data](https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/)
-> Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024.
-- `TechCrunch` [AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out](https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/)
-> Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.
-- `TechCrunch` [OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots](https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/)
-> Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.
+- `The Verge` [Nvidia scandal propels Congress to crack down on chip exports](https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia)
+> Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The Hous...
+- `The Verge` [Congress approves warrantless surveillance — but swears change is coming](https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed)
+> After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that let...
+- `The Verge` [Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards](https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1)
+> With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver ha...
+- `The Verge` [The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored](https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended)
+> After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its...
 - `The Verge` [Anthropic debuts new models with controversial restrictions on AI research](https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions)
 > On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as "smarter models for everyday coding and professional work." But the biggest news about...
 - `The Verge` [The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas](https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale)
@@ -110,14 +122,6 @@ Points: 196
 > It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who ...
 - `The Verge` [Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI](https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic)
 > This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising p...
-- `The Verge` [Instinct is the first AI agent given access to Amazon listings](https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration)
-> Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offe...
-- `The Verge` [When we look at AI all we see is ourselves](https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know)
-> Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagi...
-- `The Verge` [We’re getting a Halo movie and Warcraft TV series](https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series)
-> Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership between Microsoft's Xbox division and Skydance. Not muc...
-- `The Verge` [OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry](https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift)
-> Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal m...
 
 ---
 *🤖 由 Daily Tech News Collector 自动生成*
