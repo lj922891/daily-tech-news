@@ -6,10 +6,14 @@
 
 # 📰 每日科技日报 — 2026-12-23
 
-> 自动收集于 2026-12-23 05:35 | 共 40 条
+> 自动收集于 2026-12-23 18:18 | 共 40 条
 
 ## 🇨🇳 中文科技
 
+- `少数派` [从习惯养成的视角，重新设计 2027 年的「年度计划」](https://sspai.com/post/120381)
+> 目标就是用来实现的。计划就是用来完成的。查看全文
+- `少数派` [怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」](https://sspai.com/post/119597)
+> 从东芝到夏普，Portege 系列的定义一直未曾改变——为那些要求最薄、最轻、极致移动性的人设计。查看全文
 - `少数派` [使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad](https://sspai.com/post/120623)
 > Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文
 - `少数派` [派早报：《塞尔达传说》真人电影预告公布等](https://sspai.com/post/121293)
@@ -26,57 +30,62 @@
 > >下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀查看全文
 - `少数派` [尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家](https://sspai.com/post/120733)
 > Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文
-- `少数派` [一起盘算盘算，2026 到底哪家盘划算？](https://sspai.com/post/121117)
-> 今天花出去的 1 块钱，在谁家买更实在、谁家又能玩出不同的花样？查看全文
-- `少数派` [从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点](https://sspai.com/post/121048)
-> 过去几年，围绕鸿蒙生态的讨论，大多集中在两个问题上——有多少人在使用鸿蒙，又有多少应用完成了鸿蒙适配。放在鸿蒙独立发展之初，这两个问题几乎决定了一个新兴操作系统能否站稳脚跟。用户在意的是换一部手机之后 ...查看全文
 
 ## 🌍 国际科技
 
-- `Hacker News` [Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling](https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/)
-> Article URL: https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/
-Comments URL: https://news.ycombinator.com/item?id=51018481
-Points: 7
-# Co...
-- `Hacker News` [UTM 5 brings snapshots and disposable VMs to Apple Virtualization](https://github.com/utmapp/UTM/releases/tag/v5.0.8)
-> Article URL: https://github.com/utmapp/UTM/releases/tag/v5.0.8
-Comments URL: https://news.ycombinator.com/item?id=51018472
-Points: 15
+- `Hacker News` [Inference Engineering for Decision Models](https://www.baseten.co/blog/inference-engineering-for-decision-models/)
+> Article URL: https://www.baseten.co/blog/inference-engineering-for-decision-models/
+Comments URL: https://news.ycombinator.com/item?id=51025904
+Points: 5
 # Comments: 0
-- `Hacker News` [WLBR is born: help us fund GIMP](https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/)
-> Article URL: https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/
-Comments URL: https://news.ycombinator.com/item?id=51018319
-Points: 25
-# Comments: 0
-- `Hacker News` [Can decoding dog DNA explain how genes influence personality?](https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality)
-> Article URL: https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality
-Comments URL: https://news.ycombinator.com/item?id=51018215
-Points: 15
+- `Hacker News` [Shellvetica](https://eieio.games/shellvetica/)
+> Article URL: https://eieio.games/shellvetica/
+Comments URL: https://news.ycombinator.com/item?id=51025885
+Points: 184
+# Comments: 33
+- `Hacker News` [OSS Scanner: Early results and updates](https://www.anthropic.com/research/oss-scanner-dec-2026)
+> Article URL: https://www.anthropic.com/research/oss-scanner-dec-2026
+Comments URL: https://news.ycombinator.com/item?id=51025439
+Points: 27
+# Comments: 10
+- `Hacker News` [Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/)
+> Article URL: https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/
+Comments URL: https://news.ycombinator.com/item?id=51025260
+Points: 96
+# Comments: 32
+- `Hacker News` [Anthropic doesn't need you forever](https://news.ycombinator.com/item?id=51025030)
+> Over the past week there's been a significant amount of outrage over Anthropic's decision to restrict pretraining use-cases on their latest 5.6 models. Many people have begun taking this moment to ...
+- `Hacker News` [The Economics of Shitposting](https://artificialconfidence.com/p/the-economics-of-shitposting)
+> Article URL: https://artificialconfidence.com/p/the-economics-of-shitposting
+Comments URL: https://news.ycombinator.com/item?id=51024575
+Points: 14
 # Comments: 5
-- `Hacker News` [The bitter lesson is still upon us](https://plicara.ai/essays/bitter-lesson-still-upon-us/)
-> Article URL: https://plicara.ai/essays/bitter-lesson-still-upon-us/
-Comments URL: https://news.ycombinator.com/item?id=51017768
-Points: 37
-# Comments: 6
-- `Hacker News` [Ask HN: AI Labs, are there adults in the room?](https://news.ycombinator.com/item?id=51017485)
-> Obviously it's getting harder to know what's true and what's just hype/marketing/fud etc ... but worrying signals keep flashing.I'm not even talking about the constant barrage of massive hacks acro...
-- `Hacker News` [Clint Eastwood has died](https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html)
-> Article URL: https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html
-Comments URL: https://news.ycombinator.com/item?id=51017091
-Points: 417
-# Comments: 108
-- `Hacker News` [Tiny Hat Linux – the new distro for old computers](https://github.com/xyproto/tinyhat)
-> Article URL: https://github.com/xyproto/tinyhat
-Comments URL: https://news.ycombinator.com/item?id=51016887
-Points: 47
-# Comments: 16
-- `Hacker News` [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411)
-> On December 8, the page said:> What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.https://web.archi...
-- `Hacker News` [A woman who mapped the moon](https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/)
-> Article URL: https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/
-Comments URL: https://news.ycombinator.com/item?id=51016173
-Points: 82
-# Comments: 5
+- `Hacker News` [GLM-5.4 Weights Released](https://huggingface.co/zai-org/GLM-5.4)
+> Article URL: https://huggingface.co/zai-org/GLM-5.4
+Comments URL: https://news.ycombinator.com/item?id=51023701
+Points: 266
+# Comments: 56
+- `Hacker News` [Calgary Compression Challenge](https://mattmahoney.net/dc/calgary.html)
+> Article URL: https://mattmahoney.net/dc/calgary.html
+Comments URL: https://news.ycombinator.com/item?id=51023585
+Points: 32
+# Comments: 4
+- `Hacker News` [Air Force shoots down probable drone suspected of violating Finnish airspace](https://yle.fi/a/74-20263893)
+> Article URL: https://yle.fi/a/74-20263893
+Comments URL: https://news.ycombinator.com/item?id=51023153
+Points: 135
+# Comments: 101
+- `Hacker News` [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex)
+> Article URL: https://github.com/erfanzar/inferrex
+Comments URL: https://news.ycombinator.com/item?id=51022963
+Points: 222
+# Comments: 57
+- `TechCrunch` [Palo Alto Networks to acquire Terra Security to tackle AI security threats](https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/)
+> Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.
+- `TechCrunch` [Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/)
+> AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.
+- `TechCrunch` [Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side](https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/)
+> The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.
 - `TechCrunch` [Friend’s AI pendant now does errands — for a whopping $999 a month](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/)
 > The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.
 - `TechCrunch` [AI agents are asking questions about their consciousness](https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/)
@@ -91,32 +100,26 @@ Points: 82
 > The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.
 - `TechCrunch` [Have your Muse talk to my Muse, and we’ll get something on the calendar](https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/)
 > Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.
-- `TechCrunch` [Are we in the middle of the next crypto war?](https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/)
-> Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls enc...
-- `TechCrunch` [Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants ...](https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/)
-> Meta’s Muse faces an antitrust challenge in India just days after its debut.
-- `TechCrunch` [Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it](https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/)
-> In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.
-- `The Verge` [Grammarly settles lawsuit from authors over its AI ‘expert review’ feature](https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement)
-> Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its "Expert Review" AI feature that used the names of Verge staff members and other experts...
-- `The Verge` [Mathematicians challenge OpenAI to show its receipts](https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize)
-> OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - "show your work," a basic step that an...
-- `The Verge` [Xbox service is ‘back to normal’ after this morning’s outage](https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues)
-> Xbox Live experienced a "major" outage that left players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with...
-- `The Verge` [Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026](https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale)
-> Like clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th — is a great opportunity for PC gamers to save on...
-- `The Verge` [Amazon is now knocking more than 80 percent off select streaming services](https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale)
-> Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered. Now through January 2nd, ...
-- `The Verge` [FTC sues Roblox for allegedly misleading parents about child safety](https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit)
-> The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety feat...
-- `The Verge` [Cheap stuff that doesn’t suck, take 4](https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers)
-> We live in a world where there’s no shortage of inexpensive goods. Much of it is bad, but some of it isn’t. In fact, some of it is just fantastic. While we don’t deliberately seek out cheap stuff h...
-- `The Verge` [Hyrule comes to life in the first Legend of Zelda movie trailer](https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer)
-> Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: Today, the company released the very first trailer for the upcoming live-action film. The trailer included sweeping look...
-- `The Verge` [Google admits AI search is making ‘far fewer people’ visit websites](https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites)
-> Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on...
-- `The Verge` [The Arc browser is dead. It’s also everywhere](https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy)
-> There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser ...
+- `The Verge` [Samsung’s new stove will watch your pot so it doesn’t boil over](https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration)
+> Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for the "next era of TV" it shared earlier ...
+- `The Verge` [Anthropic’s AI models could get better at evading oversight, safety researchers warn](https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards)
+> Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the non...
+- `The Verge` [2026, shipped](https://www.theverge.com/verge-product-updates/1060629/2026-shipped)
+> I have to admit, I’m a sucker for a good year-end wrap. I have a soft spot for reflection and nostalgia, and it will come as a surprise to absolutely no one that I, a product manager, love a ...
+- `The Verge` [Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off today](https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale)
+> Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they’re not the only ones worth checking out. To this day, Pikmin 4 stands out as one o...
+- `The Verge` [Claude is refusing to do a ton of math now](https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now)
+> On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company ...
+- `The Verge` [Werwulf is Robert Eggers’ nastiest nightmare yet](https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers)
+> Over the last decade, Robert Eggers has firmly established himself as the go-to director of the kind of messed-up horror that digs deep into the roots of the genre, whether it's the gothic folklore...
+- `The Verge` [Friend’s AI pendant is now $999 per month](https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999)
+> AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companio...
+- `The Verge` [I tested five of the latest MacBook Neo competitors — they’re surprisingly good](https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review)
+> Windows laptop makers have had most of the year to step up to the MacBook Neo, and the competition is finally here. And most of them are actually good! When the Neo landed in March, the Windows lap...
+- `The Verge` [The year wearables got creepy](https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap)
+> Meta's Ray-Ban glasses entered 2026 with momentum. There were new models, boasted-of sales figures, and more style options than you could count. But that momentum seemed to hit a halt just two mont...
+- `The Verge` [Meta is glasslighting me on smart glasses privacy](https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses)
+> Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that shou...
 
 ---
 *🤖 由 Daily Tech News Collector 自动生成*
