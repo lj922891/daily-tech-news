@@ -6,10 +6,14 @@
 
 # 📰 每日科技日报 — 2026-12-25
 
-> 自动收集于 2026-12-25 05:28 | 共 40 条
+> 自动收集于 2026-12-25 17:59 | 共 40 条
 
 ## 🇨🇳 中文科技
 
+- `少数派` [本周看什么 | 最近值得一看的 10 部作品](https://sspai.com/post/121577)
+> ☕️TL;DR近期佳作推荐：[电影]以他人之名、[电影]克里夫·布斯的惊险再冒险、[电影]古宅老友记：巴顿庄园鬼上身、[电影]雷·古恩：黑暗星城、[美剧]哈利·波特与魔法石、[澳大利亚]哈米什谜案、[ ...查看全文
+- `少数派` [城市漫步指南：如果在神户悠闲地「生活」一天](https://sspai.com/post/121353)
+> 2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份 ...查看全文
 - `少数派` [怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm](https://sspai.com/post/119962)
 > 这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。查看全文
 - `少数派` [派早报：腾讯混元发布 Hy4.1 flash 模型等](https://sspai.com/post/121513)
@@ -26,63 +30,49 @@
 > 目标就是用来实现的。计划就是用来完成的。查看全文
 - `少数派` [怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」](https://sspai.com/post/119597)
 > 从东芝到夏普，Portege 系列的定义一直未曾改变——为那些要求最薄、最轻、极致移动性的人设计。查看全文
-- `少数派` [使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad](https://sspai.com/post/120623)
-> Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文
-- `少数派` [社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据](https://sspai.com/post/121233)
-> 除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文
 
 ## 🌍 国际科技
 
-- `Hacker News` [Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)](https://github.com/Ionavel/WPSplinter-askey)
-> Article URL: https://github.com/Ionavel/WPSplinter-askey
-Comments URL: https://news.ycombinator.com/item?id=51045685
-Points: 6
+- `Hacker News` [Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview](https://github.com/ErikHellman/kiri/)
+> I wanted a text editor that was lightweight and could support my need for doing small edits in all my various projects. This is not a replacement for an IDE, but an editor that lets me read all sor...
+- `Hacker News` [Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP](https://microsprite.com/)
+> Article URL: https://microsprite.com/
+Comments URL: https://news.ycombinator.com/item?id=51051388
+Points: 7
 # Comments: 0
-- `Hacker News` [What's New in Ruby 4.1](https://nithinbekal.com/posts/ruby-4-1/)
-> Article URL: https://nithinbekal.com/posts/ruby-4-1/
-Comments URL: https://news.ycombinator.com/item?id=51045612
-Points: 68
-# Comments: 9
-- `Hacker News` [Zerotier Data Security Incident](https://status.zerotier.com/posts/details/PEAUZTB)
-> Article URL: https://status.zerotier.com/posts/details/PEAUZTB
-Comments URL: https://news.ycombinator.com/item?id=51045551
-Points: 47
-# Comments: 25
-- `Hacker News` [Meta's legal exposure for spammy ads isn't going away quickly](https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm)
-> Article URL: https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm
-Comments URL: https://news.ycombinator.com/item?id=51044928
-Points: 41
-# C...
-- `Hacker News` [Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation](https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/)
-> Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/
-Comments URL: https://news.ycombinator.com/item?id=51043296
-Points: 245
-# Comments: 70
-- `Hacker News` [A full 0-click AirDrop chain from a TLS bug](https://calif.io/research/airdrop)
-> Article URL: https://calif.io/research/airdrop
-Comments URL: https://news.ycombinator.com/item?id=51043148
-Points: 221
-# Comments: 69
-- `Hacker News` [Roc is sans-io](https://arjunbajaj.com/roc-is-sans-io/)
-> Article URL: https://arjunbajaj.com/roc-is-sans-io/
-Comments URL: https://news.ycombinator.com/item?id=51042528
-Points: 115
-# Comments: 16
-- `Hacker News` [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12)
-> Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12
-Comments URL: https://news.ycombinator.com/item?id=51041924
-Points: 425
-# Comments: 113
-- `Hacker News` [An Ode to Header Files (2025)](https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html)
-> Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html
-Comments URL: https://news.ycombinator.com/item?id=51041097
-Points: 117
-# Comments: 89
-- `Hacker News` [The App Store and the end of software scarcity](https://www.manton.org/2026/12/24/the-app-store-and-the.html)
-> Article URL: https://www.manton.org/2026/12/24/the-app-store-and-the.html
-Comments URL: https://news.ycombinator.com/item?id=51040683
-Points: 104
-# Comments: 96
+- `Hacker News` [Show HN: Rejigged - New Designs from Technic sets you already own](https://rejigged.app/)
+> I'm a software engineer and (naturally) a huge LEGO fan. I've 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it's a perfect challenge to get ...
+- `Hacker News` [I think I suffer from what I'd call AGI nihilism](https://twitter.com/nicbstme/status/2135928039590805633)
+> Article URL: https://twitter.com/nicbstme/status/2135928039590805633
+Comments URL: https://news.ycombinator.com/item?id=51051239
+Points: 35
+# Comments: 30
+- `Hacker News` [Christmas HN Edition?](https://news.ycombinator.com/item?id=51050983)
+> I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things.
+
+Comments ...
+- `Hacker News` [$200 Snapdragon C (ARM) Laptop 4GB/128GB](https://www.walmart.com/ip/OmniBook-3-16-4-128-QC/20663463409)
+> Article URL: https://www.walmart.com/ip/OmniBook-3-16-4-128-QC/20663463409
+Comments URL: https://news.ycombinator.com/item?id=51050732
+Points: 6
+# Comments: 1
+- `Hacker News` [Inference Cooperative is AI under users' control](https://docs.inference.coop/)
+> Article URL: https://docs.inference.coop/
+Comments URL: https://news.ycombinator.com/item?id=51050669
+Points: 73
+# Comments: 15
+- `Hacker News` [Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?](https://news.ycombinator.com/item?id=51050528)
+> Just read through Anthropic’s privacy policyhttps://www.anthropic.com/legal/privacySection 10 says about my inputs and outputs:
+To improve the Services and conduct research (excluding model trainin...
+- `Hacker News` [Ask HN: Cyberattacks and data breaches – what do you do?](https://news.ycombinator.com/item?id=51050386)
+> H2 2026 has been crazy in terms of cyberattacks and data breaches. 2027 will be most likely even worse. Have you changed anything in your online activity? Have you removed unused accounts/apps?
+
+Co...
+- `Hacker News` [The Grug Brained AI-Developer: An LLM Appendix (2025)](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a)
+> Article URL: https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a
+Comments URL: https://news.ycombinator.com/item?id=51050198
+Points: 54
+# Comments: 10
 - `TechCrunch` [In defense of OpenAI’s anti-capitalist poet AI agents](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/)
 > These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.
 - `TechCrunch` [Maven Pet tracks your dog’s vitals so you can chew them over with AI](https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/)
@@ -103,6 +93,12 @@ Points: 104
 > Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researcher...
 - `TechCrunch` [Palo Alto Networks to acquire Terra Security to tackle AI security threats](https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/)
 > Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.
+- `The Verge` [I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good](https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni)
+> I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends,...
+- `The Verge` [Jensen Huang and the dark side of the founder myth](https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth)
+> It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wan...
+- `The Verge` [Volkswagen is the canary in China’s automotive coal mine](https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning)
+> Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned...
 - `The Verge` [Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul](https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update)
 > Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a "rebirth" for the poorly received hardware. OS3 - which it calls an "agentic op...
 - `The Verge` [Aqara’s feature-rich smart thermostat is 25 percent off for today only](https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale)
@@ -117,12 +113,6 @@ Points: 104
 > Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data ce...
 - `The Verge` [The FCC is retroactively banning ‘DJI white-label’ products](https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban)
 > The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls "DJI white-label entities," including Xtra cameras and...
-- `The Verge` [OpenAI resumes testing model that wrote poetry and held a wedding](https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident)
-> OpenAI says it is once again testing its experimental EIM-1 model "under more restrictive conditions." The model was previously paused after OpenAI discovered that agents had internet access they w...
-- `The Verge` [SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’](https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown)
-> Without providing answers about whether it was Elon Musk, who tweeted that "Truth is the first casualty in war," or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX h...
-- `The Verge` [Tesla delivers first steering-wheel-less Cybercab to private buyer](https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet)
-> A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By dr...
 
 ---
 *🤖 由 Daily Tech News Collector 自动生成*
