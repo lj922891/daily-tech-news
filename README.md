@@ -4,12 +4,14 @@
 
 <!-- NEWS_START -->
 
-# 📰 每日科技日报 — 2026-12-25
+# 📰 每日科技日报 — 2026-12-26
 
-> 自动收集于 2026-12-25 17:59 | 共 40 条
+> 自动收集于 2026-12-26 05:24 | 共 40 条
 
 ## 🇨🇳 中文科技
 
+- `少数派` [99 元，给新的一年留一点惊喜](https://sspai.com/post/121563)
+> 我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。查看全文
 - `少数派` [本周看什么 | 最近值得一看的 10 部作品](https://sspai.com/post/121577)
 > ☕️TL;DR近期佳作推荐：[电影]以他人之名、[电影]克里夫·布斯的惊险再冒险、[电影]古宅老友记：巴顿庄园鬼上身、[电影]雷·古恩：黑暗星城、[美剧]哈利·波特与魔法石、[澳大利亚]哈米什谜案、[ ...查看全文
 - `少数派` [城市漫步指南：如果在神户悠闲地「生活」一天](https://sspai.com/post/121353)
@@ -28,51 +30,63 @@
 > AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。查看全文
 - `少数派` [从习惯养成的视角，重新设计 2027 年的「年度计划」](https://sspai.com/post/120381)
 > 目标就是用来实现的。计划就是用来完成的。查看全文
-- `少数派` [怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」](https://sspai.com/post/119597)
-> 从东芝到夏普，Portege 系列的定义一直未曾改变——为那些要求最薄、最轻、极致移动性的人设计。查看全文
 
 ## 🌍 国际科技
 
-- `Hacker News` [Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview](https://github.com/ErikHellman/kiri/)
-> I wanted a text editor that was lightweight and could support my need for doing small edits in all my various projects. This is not a replacement for an IDE, but an editor that lets me read all sor...
-- `Hacker News` [Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP](https://microsprite.com/)
-> Article URL: https://microsprite.com/
-Comments URL: https://news.ycombinator.com/item?id=51051388
-Points: 7
-# Comments: 0
-- `Hacker News` [Show HN: Rejigged - New Designs from Technic sets you already own](https://rejigged.app/)
-> I'm a software engineer and (naturally) a huge LEGO fan. I've 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it's a perfect challenge to get ...
-- `Hacker News` [I think I suffer from what I'd call AGI nihilism](https://twitter.com/nicbstme/status/2135928039590805633)
-> Article URL: https://twitter.com/nicbstme/status/2135928039590805633
-Comments URL: https://news.ycombinator.com/item?id=51051239
-Points: 35
-# Comments: 30
-- `Hacker News` [Christmas HN Edition?](https://news.ycombinator.com/item?id=51050983)
-> I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things.
-
-Comments ...
-- `Hacker News` [$200 Snapdragon C (ARM) Laptop 4GB/128GB](https://www.walmart.com/ip/OmniBook-3-16-4-128-QC/20663463409)
-> Article URL: https://www.walmart.com/ip/OmniBook-3-16-4-128-QC/20663463409
-Comments URL: https://news.ycombinator.com/item?id=51050732
-Points: 6
+- `Hacker News` [Goodbye, Indie Hacking](https://www.coryzue.com/writing/the-end-of-an-era/)
+> Article URL: https://www.coryzue.com/writing/the-end-of-an-era/
+Comments URL: https://news.ycombinator.com/item?id=51057482
+Points: 18
+# Comments: 2
+- `Hacker News` [The Coming Technological Singularity, Vernor Vinge (1993)](https://mindstalk.net/vinge/vinge-sing.html)
+> Article URL: https://mindstalk.net/vinge/vinge-sing.html
+Comments URL: https://news.ycombinator.com/item?id=51056536
+Points: 16
+# Comments: 2
+- `Hacker News` [In-browser STM32 bare metal Arduino-like IDE](https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/)
+> Article URL: https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/
+Comments URL: https://news.ycombinator.com/item?id=51056331
+Points: 21
 # Comments: 1
-- `Hacker News` [Inference Cooperative is AI under users' control](https://docs.inference.coop/)
-> Article URL: https://docs.inference.coop/
-Comments URL: https://news.ycombinator.com/item?id=51050669
-Points: 73
-# Comments: 15
-- `Hacker News` [Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?](https://news.ycombinator.com/item?id=51050528)
-> Just read through Anthropic’s privacy policyhttps://www.anthropic.com/legal/privacySection 10 says about my inputs and outputs:
-To improve the Services and conduct research (excluding model trainin...
-- `Hacker News` [Ask HN: Cyberattacks and data breaches – what do you do?](https://news.ycombinator.com/item?id=51050386)
-> H2 2026 has been crazy in terms of cyberattacks and data breaches. 2027 will be most likely even worse. Have you changed anything in your online activity? Have you removed unused accounts/apps?
-
-Co...
-- `Hacker News` [The Grug Brained AI-Developer: An LLM Appendix (2025)](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a)
-> Article URL: https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a
-Comments URL: https://news.ycombinator.com/item?id=51050198
-Points: 54
-# Comments: 10
+- `Hacker News` [Thin NbP wires outperform copper in computer chips](https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/)
+> Article URL: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/
+Comments URL: https://news.ycombinator.com/item?id=51055742
+Points: 34
+# Comments: 26
+- `Hacker News` [Dolphin Progress Release 2612](https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/)
+> Article URL: https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/
+Comments URL: https://news.ycombinator.com/item?id=51055724
+Points: 86
+# Comments: 18
+- `Hacker News` [Hardening Neural Networks for Space](https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/)
+> Article URL: https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/
+Comments URL: https://news.ycombinator.com/item?id=51055548
+Points: 27
+# Comments: 2
+- `Hacker News` [Evil Attractor States in LLMs](https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms)
+> Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms
+Comments URL: https://news.ycombinator.com/item?id=51054983
+Points: 147
+# Comments: 97
+- `Hacker News` [150 Years of the Telephone](https://spectrum.ieee.org/ieee-150-years-telephone)
+> Article URL: https://spectrum.ieee.org/ieee-150-years-telephone
+Comments URL: https://news.ycombinator.com/item?id=51054657
+Points: 76
+# Comments: 23
+- `Hacker News` [End of an Era](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era)
+> Article URL: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era
+Comments URL: https://news.ycombinator.com/item?id=51054158
+Points: 162
+# Comments: 171
+- `Hacker News` [Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows](https://github.com/daedlock/hyperbox)
+> Article URL: https://github.com/daedlock/hyperbox
+Comments URL: https://news.ycombinator.com/item?id=51053511
+Points: 148
+# Comments: 78
+- `TechCrunch` [A look back at the European unicorns of 2026](https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/)
+> 57 new unicorns were born out of Europe in 2026 — more than one a week.
+- `TechCrunch` [2026 was the year AI pace-quitting became a thing](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/)
+> Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligenc...
 - `TechCrunch` [In defense of OpenAI’s anti-capitalist poet AI agents](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/)
 > These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.
 - `TechCrunch` [Maven Pet tracks your dog’s vitals so you can chew them over with AI](https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/)
@@ -89,10 +103,6 @@ Points: 54
 > "Models are now smarter than people in some important ways," Altman wrote in a post on X.
 - `TechCrunch` [Tesla delivers its first Cybercab to a private customer](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/)
 > The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel and pedals to a private customer, despite an ongoing federal investigation into whether the vehicl...
-- `TechCrunch` [Inside Anthropic, AI agents run the show and humans try to catch up](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)
-> Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researcher...
-- `TechCrunch` [Palo Alto Networks to acquire Terra Security to tackle AI security threats](https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/)
-> Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.
 - `The Verge` [I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good](https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni)
 > I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends,...
 - `The Verge` [Jensen Huang and the dark side of the founder myth](https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth)
