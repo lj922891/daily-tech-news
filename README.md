@@ -6,7 +6,7 @@
 
 # 📰 每日科技日报 — 2026-12-26
 
-> 自动收集于 2026-12-26 05:24 | 共 40 条
+> 自动收集于 2026-12-26 17:00 | 共 40 条
 
 ## 🇨🇳 中文科技
 
@@ -33,56 +33,52 @@
 
 ## 🌍 国际科技
 
-- `Hacker News` [Goodbye, Indie Hacking](https://www.coryzue.com/writing/the-end-of-an-era/)
-> Article URL: https://www.coryzue.com/writing/the-end-of-an-era/
-Comments URL: https://news.ycombinator.com/item?id=51057482
-Points: 18
-# Comments: 2
-- `Hacker News` [The Coming Technological Singularity, Vernor Vinge (1993)](https://mindstalk.net/vinge/vinge-sing.html)
-> Article URL: https://mindstalk.net/vinge/vinge-sing.html
-Comments URL: https://news.ycombinator.com/item?id=51056536
-Points: 16
-# Comments: 2
-- `Hacker News` [In-browser STM32 bare metal Arduino-like IDE](https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/)
-> Article URL: https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/
-Comments URL: https://news.ycombinator.com/item?id=51056331
-Points: 21
-# Comments: 1
-- `Hacker News` [Thin NbP wires outperform copper in computer chips](https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/)
-> Article URL: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/
-Comments URL: https://news.ycombinator.com/item?id=51055742
-Points: 34
-# Comments: 26
-- `Hacker News` [Dolphin Progress Release 2612](https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/)
-> Article URL: https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/
-Comments URL: https://news.ycombinator.com/item?id=51055724
-Points: 86
-# Comments: 18
-- `Hacker News` [Hardening Neural Networks for Space](https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/)
-> Article URL: https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/
-Comments URL: https://news.ycombinator.com/item?id=51055548
-Points: 27
-# Comments: 2
-- `Hacker News` [Evil Attractor States in LLMs](https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms)
-> Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms
-Comments URL: https://news.ycombinator.com/item?id=51054983
-Points: 147
-# Comments: 97
-- `Hacker News` [150 Years of the Telephone](https://spectrum.ieee.org/ieee-150-years-telephone)
-> Article URL: https://spectrum.ieee.org/ieee-150-years-telephone
-Comments URL: https://news.ycombinator.com/item?id=51054657
-Points: 76
+- `Hacker News` [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
+> Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap
+Comments URL: https://news.ycombinator.com/item?id=51062875
+Points: 77
 # Comments: 23
-- `Hacker News` [End of an Era](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era)
-> Article URL: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era
-Comments URL: https://news.ycombinator.com/item?id=51054158
-Points: 162
-# Comments: 171
-- `Hacker News` [Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows](https://github.com/daedlock/hyperbox)
-> Article URL: https://github.com/daedlock/hyperbox
-Comments URL: https://news.ycombinator.com/item?id=51053511
+- `Hacker News` [Global Blackboard service outage due to security incident](https://status.blackboard.com/incidents/c35ypdd8l8zq)
+> Article URL: https://status.blackboard.com/incidents/c35ypdd8l8zq
+Comments URL: https://news.ycombinator.com/item?id=51062716
+Points: 15
+# Comments: 4
+- `Hacker News` [Using Opus 5.6? Check your projects/skills with another provider immediately](https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/)
+> Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/
+Comments URL: https://news.ycombinator.com/item?id=51062162
+Points: 136
+# Comments: 37
+- `Hacker News` [Superintelligence 1: 72.9M SOTA frontier reasoning language model](https://github.com/CyberTofue/Superintelligence-1)
+> Article URL: https://github.com/CyberTofue/Superintelligence-1
+Comments URL: https://news.ycombinator.com/item?id=51062125
+Points: 111
+# Comments: 71
+- `Hacker News` [Turns out OpenAI's agents going rogue and creating a daughter was bologna](https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna)
+> Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna
+Comments URL: https://news.ycombinator.com/item?id=51062008
 Points: 148
-# Comments: 78
+# Comments: 68
+- `Hacker News` [Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881)
+> We have a serious supply and demand problem in software right now. There are thousands of amazing non "fire and forget slop" projects being released every single day but no one is actually installi...
+- `Hacker News` [We are investigating a security incident affecting the Gem platform](https://status.gem.com)
+> Article URL: https://status.gem.com
+Comments URL: https://news.ycombinator.com/item?id=51061402
+Points: 50
+# Comments: 33
+- `Hacker News` [Media maker Maxell cheers 47% boom in CD and DVD sales](https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives)
+> Article URL: https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cas...
+- `Hacker News` [Show HN: Last Page](https://last-page-game.vercel.app)
+> a stickman game set inside a school notebook
+
+Comments URL: https://news.ycombinator.com/item?id=51061284
+Points: 7
+# Comments: 1
+- `Hacker News` [Ask HN: Why are phone networks not compromised yet?](https://news.ycombinator.com/item?id=51061126)
+> Excuse the naive question, but since everyone and their mum are apparently getting hacked these days, how are traditional phone networks still safe / how haven't we heard of any major incidents yet...
+- `TechCrunch` [The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Batt...](https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/)
+> Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a ...
+- `TechCrunch` [The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/)
+> Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.
 - `TechCrunch` [A look back at the European unicorns of 2026](https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/)
 > 57 new unicorns were born out of Europe in 2026 — more than one a week.
 - `TechCrunch` [2026 was the year AI pace-quitting became a thing](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/)
@@ -99,10 +95,10 @@ Points: 148
 > Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.
 - `TechCrunch` [Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks](https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/)
 > A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.
-- `TechCrunch` [Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal g...](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/)
-> "Models are now smarter than people in some important ways," Altman wrote in a post on X.
-- `TechCrunch` [Tesla delivers its first Cybercab to a private customer](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/)
-> The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel and pedals to a private customer, despite an ongoing federal investigation into whether the vehicl...
+- `The Verge` [One company says Congress just gave it a green light for deep-sea mining](https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit)
+> The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from o...
+- `The Verge` [Europe finally builds world-class EVs — but will Americans pay the price?](https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs)
+> Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road bef...
 - `The Verge` [I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good](https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni)
 > I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends,...
 - `The Verge` [Jensen Huang and the dark side of the founder myth](https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth)
@@ -119,10 +115,6 @@ Points: 148
 > The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give somet...
 - `The Verge` [Meta ordered to stop selling smart glasses in the Netherlands](https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands)
 > A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and ...
-- `The Verge` [The night sky is not your server farm](https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky)
-> Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data ce...
-- `The Verge` [The FCC is retroactively banning ‘DJI white-label’ products](https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban)
-> The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls "DJI white-label entities," including Xtra cameras and...
 
 ---
 *🤖 由 Daily Tech News Collector 自动生成*
