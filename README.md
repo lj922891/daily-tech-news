@@ -6,10 +6,12 @@
 
 # 📰 每日科技日报 — 2026-12-27
 
-> 自动收集于 2026-12-27 05:11 | 共 40 条
+> 自动收集于 2026-12-27 17:33 | 共 40 条
 
 ## 🇨🇳 中文科技
 
+- `少数派` [都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？](https://sspai.com/post/121442)
+> AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己查看全文
 - `少数派` [99 元，给新的一年留一点惊喜](https://sspai.com/post/121563)
 > 我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。查看全文
 - `少数派` [本周看什么 | 最近值得一看的 10 部作品](https://sspai.com/post/121577)
@@ -28,58 +30,62 @@
 > 祝你能找到内心当中的平和与安宁。查看全文
 - `少数派` [派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等](https://sspai.com/post/121384)
 > AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。查看全文
-- `少数派` [从习惯养成的视角，重新设计 2027 年的「年度计划」](https://sspai.com/post/120381)
-> 目标就是用来实现的。计划就是用来完成的。查看全文
 
 ## 🌍 国际科技
 
-- `Hacker News` [WorldFlow – Large-scale Text-to-Video Generation in Representation Space](https://tianxingwu.github.io/pages/WorldFlow/)
-> Article URL: https://tianxingwu.github.io/pages/WorldFlow/
-Comments URL: https://news.ycombinator.com/item?id=51070392
-Points: 3
-# Comments: 0
-- `Hacker News` [New Model Decay](https://jeremycai.com/writing/new-model-decay)
-> Article URL: https://jeremycai.com/writing/new-model-decay
-Comments URL: https://news.ycombinator.com/item?id=51070318
-Points: 7
-# Comments: 2
-- `Hacker News` [OSAI Defense: AI You Control, Not AI That Controls You](https://osaidefense.org/)
-> Article URL: https://osaidefense.org/
-Comments URL: https://news.ycombinator.com/item?id=51070257
-Points: 6
-# Comments: 0
-- `Hacker News` [Parrot – Find tests that pass without testing anything](https://github.com/ghassan-gaidi/parrot)
-> Article URL: https://github.com/ghassan-gaidi/parrot
-Comments URL: https://news.ycombinator.com/item?id=51070233
-Points: 6
-# Comments: 0
-- `Hacker News` [Dither is a programming language for creative coding](https://dither-lang.netlify.app/)
-> Article URL: https://dither-lang.netlify.app/
-Comments URL: https://news.ycombinator.com/item?id=51070142
-Points: 13
-# Comments: 2
-- `Hacker News` [Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence](https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and)
-> Article URL: https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and
-Comments URL: https://news.ycombinator.com/item?id=51070087
-Points...
-- `Hacker News` [Ask HN: How Would AI Smell?](https://news.ycombinator.com/item?id=51069669)
-> If we're trying to achieve omnimodal ASI, how would it know what smells are in a room?Would a future model have an "e-nose" device? Are there any people who are working on this type of technology?
-...
-- `Hacker News` [Show HN: An ESP32 Car Gauge](https://github.com/zhengnanli/round-gauge)
-> Article URL: https://github.com/zhengnanli/round-gauge
-Comments URL: https://news.ycombinator.com/item?id=51069573
-Points: 33
-# Comments: 8
-- `Hacker News` [Offline 2026 IRS Schedule C bank CSV categorizer](https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer)
-> Article URL: https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer
-Comments URL: https://news.ycombinator.com/item?id=51069516
-Points: 34
-# Comments: 8
-- `Hacker News` [The Art of the Holzhausen](https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html)
-> Article URL: https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html
-Comments URL: https://news.ycombinator.com/item?id=51068052
-Points: 47
-# Comments: 10
+- `Hacker News` [Model_Citizens: 40th Chaos Communication Congress](https://events.ccc.de/congress/2026/infos/startpage.html)
+> Article URL: https://events.ccc.de/congress/2026/infos/startpage.html
+Comments URL: https://news.ycombinator.com/item?id=51074580
+Points: 64
+# Comments: 14
+- `Hacker News` [Pulling Up the Ladder, Locking Down the Future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)
+> Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/
+Comments URL: https://news.ycombinator.com/item?id=51074546
+Points: 48
+# Comments: 18
+- `Hacker News` [Dedicated Cryptanalysis Safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)
+> Article URL: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
+Comments URL: https://news.ycombinator.com/item?id=51074534
+Points: 101
+# Comments: 120
+- `Hacker News` [Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org/)
+> Article URL: https://tinyapps.org/
+Comments URL: https://news.ycombinator.com/item?id=51073734
+Points: 142
+# Comments: 17
+- `Hacker News` [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share)
+> Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share
+Comments URL: https://news.ycombinator.com/item?id=51073598
+Points: 147
+# Comments: 83
+- `Hacker News` [Ask HN: What is your favorite deep, elegant, or beautiful explanation?](https://news.ycombinator.com/item?id=51073273)
+> Intro:Every once in a while, you encounter an explanation that fundamentally changes how you see something. A seemingly complicated phenomenon suddenly makes sense, several unrelated observations f...
+- `Hacker News` [New Collision Attacks on SHA-512 (37- and 38-step practical collisions)](https://eprint.iacr.org/2026/3595)
+> Article URL: https://eprint.iacr.org/2026/3595
+Comments URL: https://news.ycombinator.com/item?id=51072633
+Points: 368
+# Comments: 119
+- `Hacker News` [He was one of the World's most wanted men. So he bought a west African country](https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country)
+> Article URL: https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country
+Comments URL: https://news.ycombinator.com/item?id=51072509
+Points: 165
+# Comment...
+- `Hacker News` [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/)
+> Article URL: https://asahilinux.org/2026/12/progress-report-7-4/
+Comments URL: https://news.ycombinator.com/item?id=51072336
+Points: 292
+# Comments: 127
+- `Hacker News` [Full Birch and Swinnerton-Dyer Conjecture](https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026)
+> Article URL: https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026
+Comments URL: https://news.ycombinator.co...
+- `TechCrunch` [Vodafone says cyberattack affected ‘limited information about some customers’](https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/)
+> Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers."
+- `TechCrunch` [Asia-Pacific ends 2026 on high cyber alert](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/)
+> Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.
+- `TechCrunch` [The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/)
+> Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along w...
+- `TechCrunch` [The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/)
+> Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on w...
 - `TechCrunch` [North Korean crypto hacks are reportedly powered by AI and social engineering](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/)
 > vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypt...
 - `TechCrunch` [It’s a tough time for influencers](https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/)
@@ -92,14 +98,10 @@ Points: 47
 > Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.
 - `TechCrunch` [A look back at the European unicorns of 2026](https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/)
 > 57 new unicorns were born out of Europe in 2026 — more than one a week.
-- `TechCrunch` [2026 was the year AI pace-quitting became a thing](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/)
-> Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligenc...
-- `TechCrunch` [In defense of OpenAI’s anti-capitalist poet AI agents](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/)
-> These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.
-- `TechCrunch` [Maven Pet tracks your dog’s vitals so you can chew them over with AI](https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/)
-> Maven Pet turns your pet's collar into a Fitbit with a chatbot.
-- `TechCrunch` [Why tech made us feel insane this year](https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/)
-> The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.
+- `The Verge` [The latest Yoto Mini is my kid’s favorite (and only) gadget](https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on)
+> The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spend...
+- `The Verge` [How China’s EVs became an existential threat to the US](https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit)
+> Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his fat...
 - `The Verge` [One company says Congress just gave it a green light for deep-sea mining](https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit)
 > The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from o...
 - `The Verge` [Europe finally builds world-class EVs — but will Americans pay the price?](https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs)
@@ -116,10 +118,6 @@ Points: 47
 > If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particu...
 - `The Verge` [Meta employees knew AI answers might ‘drive traffic away from publishers’](https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes)
 > An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained...
-- `The Verge` [Here are 25 thoughtful digital gifts you can still pick up before Christmas](https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026)
-> The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give somet...
-- `The Verge` [Meta ordered to stop selling smart glasses in the Netherlands](https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands)
-> A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and ...
 
 ---
 *🤖 由 Daily Tech News Collector 自动生成*
