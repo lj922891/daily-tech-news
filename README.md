@@ -4,9 +4,9 @@
 
 <!-- NEWS_START -->
 
-# 📰 每日科技日报 — 2026-12-26
+# 📰 每日科技日报 — 2026-12-27
 
-> 自动收集于 2026-12-26 17:00 | 共 40 条
+> 自动收集于 2026-12-27 05:11 | 共 40 条
 
 ## 🇨🇳 中文科技
 
@@ -33,48 +33,59 @@
 
 ## 🌍 国际科技
 
-- `Hacker News` [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap)
-> Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap
-Comments URL: https://news.ycombinator.com/item?id=51062875
-Points: 77
-# Comments: 23
-- `Hacker News` [Global Blackboard service outage due to security incident](https://status.blackboard.com/incidents/c35ypdd8l8zq)
-> Article URL: https://status.blackboard.com/incidents/c35ypdd8l8zq
-Comments URL: https://news.ycombinator.com/item?id=51062716
-Points: 15
-# Comments: 4
-- `Hacker News` [Using Opus 5.6? Check your projects/skills with another provider immediately](https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/)
-> Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/
-Comments URL: https://news.ycombinator.com/item?id=51062162
-Points: 136
-# Comments: 37
-- `Hacker News` [Superintelligence 1: 72.9M SOTA frontier reasoning language model](https://github.com/CyberTofue/Superintelligence-1)
-> Article URL: https://github.com/CyberTofue/Superintelligence-1
-Comments URL: https://news.ycombinator.com/item?id=51062125
-Points: 111
-# Comments: 71
-- `Hacker News` [Turns out OpenAI's agents going rogue and creating a daughter was bologna](https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna)
-> Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna
-Comments URL: https://news.ycombinator.com/item?id=51062008
-Points: 148
-# Comments: 68
-- `Hacker News` [Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881)
-> We have a serious supply and demand problem in software right now. There are thousands of amazing non "fire and forget slop" projects being released every single day but no one is actually installi...
-- `Hacker News` [We are investigating a security incident affecting the Gem platform](https://status.gem.com)
-> Article URL: https://status.gem.com
-Comments URL: https://news.ycombinator.com/item?id=51061402
-Points: 50
-# Comments: 33
-- `Hacker News` [Media maker Maxell cheers 47% boom in CD and DVD sales](https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives)
-> Article URL: https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cas...
-- `Hacker News` [Show HN: Last Page](https://last-page-game.vercel.app)
-> a stickman game set inside a school notebook
-
-Comments URL: https://news.ycombinator.com/item?id=51061284
+- `Hacker News` [WorldFlow – Large-scale Text-to-Video Generation in Representation Space](https://tianxingwu.github.io/pages/WorldFlow/)
+> Article URL: https://tianxingwu.github.io/pages/WorldFlow/
+Comments URL: https://news.ycombinator.com/item?id=51070392
+Points: 3
+# Comments: 0
+- `Hacker News` [New Model Decay](https://jeremycai.com/writing/new-model-decay)
+> Article URL: https://jeremycai.com/writing/new-model-decay
+Comments URL: https://news.ycombinator.com/item?id=51070318
 Points: 7
-# Comments: 1
-- `Hacker News` [Ask HN: Why are phone networks not compromised yet?](https://news.ycombinator.com/item?id=51061126)
-> Excuse the naive question, but since everyone and their mum are apparently getting hacked these days, how are traditional phone networks still safe / how haven't we heard of any major incidents yet...
+# Comments: 2
+- `Hacker News` [OSAI Defense: AI You Control, Not AI That Controls You](https://osaidefense.org/)
+> Article URL: https://osaidefense.org/
+Comments URL: https://news.ycombinator.com/item?id=51070257
+Points: 6
+# Comments: 0
+- `Hacker News` [Parrot – Find tests that pass without testing anything](https://github.com/ghassan-gaidi/parrot)
+> Article URL: https://github.com/ghassan-gaidi/parrot
+Comments URL: https://news.ycombinator.com/item?id=51070233
+Points: 6
+# Comments: 0
+- `Hacker News` [Dither is a programming language for creative coding](https://dither-lang.netlify.app/)
+> Article URL: https://dither-lang.netlify.app/
+Comments URL: https://news.ycombinator.com/item?id=51070142
+Points: 13
+# Comments: 2
+- `Hacker News` [Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence](https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and)
+> Article URL: https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and
+Comments URL: https://news.ycombinator.com/item?id=51070087
+Points...
+- `Hacker News` [Ask HN: How Would AI Smell?](https://news.ycombinator.com/item?id=51069669)
+> If we're trying to achieve omnimodal ASI, how would it know what smells are in a room?Would a future model have an "e-nose" device? Are there any people who are working on this type of technology?
+...
+- `Hacker News` [Show HN: An ESP32 Car Gauge](https://github.com/zhengnanli/round-gauge)
+> Article URL: https://github.com/zhengnanli/round-gauge
+Comments URL: https://news.ycombinator.com/item?id=51069573
+Points: 33
+# Comments: 8
+- `Hacker News` [Offline 2026 IRS Schedule C bank CSV categorizer](https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer)
+> Article URL: https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer
+Comments URL: https://news.ycombinator.com/item?id=51069516
+Points: 34
+# Comments: 8
+- `Hacker News` [The Art of the Holzhausen](https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html)
+> Article URL: https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html
+Comments URL: https://news.ycombinator.com/item?id=51068052
+Points: 47
+# Comments: 10
+- `TechCrunch` [North Korean crypto hacks are reportedly powered by AI and social engineering](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/)
+> vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypt...
+- `TechCrunch` [It’s a tough time for influencers](https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/)
+> There’s been a sharp downturn in the financial prospects for most influencers.
+- `TechCrunch` [Study finds AI chatbots abandon safe medical advice when users push back](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/)
+> While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.
 - `TechCrunch` [The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Batt...](https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/)
 > Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a ...
 - `TechCrunch` [The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/)
@@ -89,12 +100,6 @@ Points: 7
 > Maven Pet turns your pet's collar into a Fitbit with a chatbot.
 - `TechCrunch` [Why tech made us feel insane this year](https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/)
 > The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.
-- `TechCrunch` [Roblox to pay $75M to settle Texas child safety lawsuit](https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/)
-> Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.
-- `TechCrunch` [Popular to-do app Things now works with ChatGPT and Claude](https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/)
-> Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.
-- `TechCrunch` [Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks](https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/)
-> A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.
 - `The Verge` [One company says Congress just gave it a green light for deep-sea mining](https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit)
 > The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from o...
 - `The Verge` [Europe finally builds world-class EVs — but will Americans pay the price?](https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs)
