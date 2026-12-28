@@ -6,10 +6,14 @@
 
 # 📰 每日科技日报 — 2026-12-28
 
-> 自动收集于 2026-12-28 05:42 | 共 40 条
+> 自动收集于 2026-12-28 21:44 | 共 40 条
 
 ## 🇨🇳 中文科技
 
+- `少数派` [派评 | 近期值得关注的 App](https://sspai.com/post/121804)
+> >下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀查看全文
+- `少数派` [教育的新目标，绝不是换套题来做](https://sspai.com/post/121710)
+> 去感受另一种教育，去成就另一种人。查看全文
 - `少数派` [一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势](https://sspai.com/post/121230)
 > 突破通用控制限制，让三指手势也能传递。查看全文
 - `少数派` [派早报：国补带动销售超 2.4 万亿，将优化实施机制](https://sspai.com/post/121734)
@@ -26,97 +30,96 @@
 > 这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。查看全文
 - `少数派` [派早报：腾讯混元发布 Hy4.1 flash 模型等](https://sspai.com/post/121513)
 > 智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等查看全文
-- `少数派` [30 岁开始的养老计划，为了 80 岁还能独立拉屎](https://sspai.com/post/121231)
-> 我想了半天，觉得无论如何，得能自己上厕所。查看全文
-- `少数派` [给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？](https://sspai.com/post/121329)
-> 如果你想收藏一部电影的蓝光碟，却纠结于买哪一个版本，这篇文章将带你了解不同厂牌的蓝光碟。查看全文
 
 ## 🌍 国际科技
 
-- `Hacker News` [University of Arizona Systems Down After Cybersecurity Incident](https://it.arizona.edu/incident)
-> Article URL: https://it.arizona.edu/incident
-Comments URL: https://news.ycombinator.com/item?id=51081476
-Points: 18
-# Comments: 1
-- `Hacker News` [Show HN: Multiplayer ADE for Teams Alignment](https://chord.xerus.ai)
-> I recently built Chord [https://chord.xerus.ai/], its a multiplayer ADE for teams to get first aligned before agent builds. I built this as a hobby project to help my team collaborate in agent sess...
-- `Hacker News` [Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/)
-> Article URL: https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/
-Comments URL: https://news.ycombinator.com/item?id=51081074
-Points: 96
-# Comments: 16
-- `Hacker News` [My Little Software Factory](https://obryant.dev/p/little-software-factory/)
-> Article URL: https://obryant.dev/p/little-software-factory/
-Comments URL: https://news.ycombinator.com/item?id=51080911
-Points: 28
-# Comments: 10
-- `Hacker News` [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657)
-> Article URL: https://twitter.com/addyosmani/status/2137276318526148657
-Comments URL: https://news.ycombinator.com/item?id=51080837
-Points: 633
-# Comments: 171
-- `Hacker News` [How to make atomically precise materials](https://playground.thrice.me/mbe/)
-> Article URL: https://playground.thrice.me/mbe/
-Comments URL: https://news.ycombinator.com/item?id=51080516
-Points: 9
-# Comments: 1
-- `Hacker News` [Researchers use RH lean formalization to leap frog Qwens's math abilities](https://arxiv.org/abs/2612.32252)
-> Article URL: https://arxiv.org/abs/2612.32252
-Comments URL: https://news.ycombinator.com/item?id=51080492
-Points: 59
-# Comments: 27
-- `Hacker News` [Ask HN: What are you building in your Christmas holidays?](https://news.ycombinator.com/item?id=51080177)
-> I've started working on my Commander Keen FPS puzzle quake like platformer remake, and it's tons of fun to work on!Still early stage, lots of bugs included, but that's what we're building things li...
-- `Hacker News` [Why people don't use RSS readers](https://dynomight.net/feed-readers/)
-> Article URL: https://dynomight.net/feed-readers/
-Comments URL: https://news.ycombinator.com/item?id=51080118
-Points: 74
-# Comments: 35
-- `Hacker News` [M4 Max on Linux: up to 2.8× the battery life](https://axxzywastaken.github.io/aurora-feed/)
-> Article URL: https://axxzywastaken.github.io/aurora-feed/
-Comments URL: https://news.ycombinator.com/item?id=51080048
-Points: 305
-# Comments: 159
+- `Hacker News` [Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders](https://lamaterial.com/p/x2-six-flags-investigation)
+> Article URL: https://lamaterial.com/p/x2-six-flags-investigation
+Comments URL: https://news.ycombinator.com/item?id=51093891
+Points: 34
+# Comments: 3
+- `Hacker News` [Check if Claude's trojan ran on your device](https://github.com/LayoutXML/Umber-Finch-check)
+> Article URL: https://github.com/LayoutXML/Umber-Finch-check
+Comments URL: https://news.ycombinator.com/item?id=51093851
+Points: 172
+# Comments: 40
+- `Hacker News` [Beyond the Git bottleneck: scaling Git on any server](https://www.source.dev/journal/beyond-the-git-bottleneck)
+> Article URL: https://www.source.dev/journal/beyond-the-git-bottleneck
+Comments URL: https://news.ycombinator.com/item?id=51093845
+Points: 17
+# Comments: 4
+- `Hacker News` [Time to DeClaude](https://de-claude.net/)
+> Article URL: https://de-claude.net/
+Comments URL: https://news.ycombinator.com/item?id=51093837
+Points: 254
+# Comments: 41
+- `Hacker News` [Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises](https://yacht-simulator.up.railway.app)
+> Article URL: https://yacht-simulator.up.railway.app
+Comments URL: https://news.ycombinator.com/item?id=51093827
+Points: 14
+# Comments: 4
+- `Hacker News` [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/)
+> Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/
+Comments URL: https://news.ycombinator.com/item?id=51093501
+Points: 259
+# Comments: 116
+- `Hacker News` [Tell HN: Read more "noob" stories and comments](https://news.ycombinator.com/item?id=51093184)
+> Sometimes submissions from new accounts are more interesting than from old accounts. There's a trick to view them.Stories from new accounts ("noobs"):https://news.ycombinator.com/noobstoriesComment...
+- `Hacker News` [The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer)
+> Article URL: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer
+Comments URL: https://news.ycombinator.com/item?id=51093131
+Points: 60
+# Comments: 17
+- `Hacker News` [Old cRPGs on a Cheap Plastic Handheld](https://max.engineer/miyoo-flip-crpgs)
+> Article URL: https://max.engineer/miyoo-flip-crpgs
+Comments URL: https://news.ycombinator.com/item?id=51093092
+Points: 34
+# Comments: 15
+- `Hacker News` [What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/)
+> Article URL: https://publicdomainreview.org/features/entering-the-public-domain/2027/
+Comments URL: https://news.ycombinator.com/item?id=51092981
+Points: 142
+# Comments: 32
+- `TechCrunch` [Can a word-guessing game keep AI under control?](https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/)
+> Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.
+- `TechCrunch` [Megaspeed now faces criminal charges in Singapore](https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/)
+> Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U....
+- `TechCrunch` [When OpenAI ships your roadmap: 5 lessons for AI founders in 2027](https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/)
+> As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.
+- `TechCrunch` [Talk softly and carry a smart ring? Six dictation gadgets for the new year](https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/)
+> Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.
+- `TechCrunch` [How Hinge is courting an AI-wary Gen Z](https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/)
+> Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up ...
+- `TechCrunch` [The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Dis...](https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/)
+> Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, a...
+- `TechCrunch` [The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlef...](https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/)
+> Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along ...
+- `TechCrunch` [Energy storage had a big 2026. Its future looks even brighter.](https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/)
+> Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy-storage technologies could take the changes even further.
 - `TechCrunch` [Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/)
 > A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III."
 - `TechCrunch` [Tired of doomscrolling? Try these apps instead](https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/)
 > It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.
-- `TechCrunch` [Elizabeth Holmes has a new legal team](https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/)
-> Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.
-- `TechCrunch` [Google says it’s adding guardrails to prevent Gemini from weakening cryptography](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/)
-> It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.
-- `TechCrunch` [Vodafone says cyberattack affected ‘limited information about some customers’](https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/)
-> Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers."
-- `TechCrunch` [Asia-Pacific ends 2026 on high cyber alert](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/)
-> Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.
-- `TechCrunch` [The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/)
-> Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along w...
-- `TechCrunch` [The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/)
-> Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on w...
-- `TechCrunch` [North Korean crypto hacks are reportedly powered by AI and social engineering](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/)
-> vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypt...
-- `TechCrunch` [It’s a tough time for influencers](https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/)
-> There’s been a sharp downturn in the financial prospects for most influencers.
+- `The Verge` [The Apple Watch Series 12 is back to its best price ahead of the new year](https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale)
+> If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are on...
+- `The Verge` [Springer Nature’s websites have been offline for days after a cyberattack](https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack)
+> Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer...
+- `The Verge` [Trump refuses to sign tougher AI export control bill — but will let it become law](https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act)
+> President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post o...
+- `The Verge` [With the Echo Show 16, Amazon finally put a computer in my kitchen](https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display)
+> Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control ...
+- `The Verge` [I’m ready to hand my inbox over to AI](https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents)
+> I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Mana...
+- `The Verge` [The year AI broke our faith in the written world](https://www.theverge.com/tech/1062023/pangram-ai-writing-2026)
+> AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books wh...
+- `The Verge` [The Pixel Tag is almost the best Android tracker around](https://www.theverge.com/tech/1059189/google-pixel-tag-review)
+> Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after th...
+- `The Verge` [The AI race to where?](https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win)
+> Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending...
 - `The Verge` [The latest Yoto Mini is my kid’s favorite (and only) gadget](https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on)
 > The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spend...
 - `The Verge` [How China’s EVs became an existential threat to the US](https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit)
 > Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his fat...
-- `The Verge` [One company says Congress just gave it a green light for deep-sea mining](https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit)
-> The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from o...
-- `The Verge` [Europe finally builds world-class EVs — but will Americans pay the price?](https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs)
-> Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road bef...
-- `The Verge` [I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good](https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni)
-> I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends,...
-- `The Verge` [Jensen Huang and the dark side of the founder myth](https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth)
-> It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wan...
-- `The Verge` [Volkswagen is the canary in China’s automotive coal mine](https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning)
-> Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned...
-- `The Verge` [Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul](https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update)
-> Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a "rebirth" for the poorly received hardware. OS3 - which it calls an "agentic op...
-- `The Verge` [Aqara’s feature-rich smart thermostat is 25 percent off for today only](https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale)
-> If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particu...
-- `The Verge` [Meta employees knew AI answers might ‘drive traffic away from publishers’](https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes)
-> An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained...
 
 ---
 *🤖 由 Daily Tech News Collector 自动生成*
