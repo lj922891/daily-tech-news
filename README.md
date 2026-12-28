@@ -4,12 +4,16 @@
 
 <!-- NEWS_START -->
 
-# 📰 每日科技日报 — 2026-12-27
+# 📰 每日科技日报 — 2026-12-28
 
-> 自动收集于 2026-12-27 17:33 | 共 40 条
+> 自动收集于 2026-12-28 05:42 | 共 40 条
 
 ## 🇨🇳 中文科技
 
+- `少数派` [一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势](https://sspai.com/post/121230)
+> 突破通用控制限制，让三指手势也能传递。查看全文
+- `少数派` [派早报：国补带动销售超 2.4 万亿，将优化实施机制](https://sspai.com/post/121734)
+> 国补带动销售超 2.4 万亿，将优化实施机制黄仁勋称英伟达将成为前沿模型公司北京移动默认关闭境外来电与短信接收功能黑客借 AI 攻击银企直联账户，有企业被盗数百万元央行发布多用途预付卡新规，首次将虚拟卡纳入监管亚马逊因顾虑合作关系放弃刻画 Sam Altman 电影看看就行的简讯少数派的近期动态你可能错过的好文章查看全文
 - `少数派` [都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？](https://sspai.com/post/121442)
 > AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己查看全文
 - `少数派` [99 元，给新的一年留一点惊喜](https://sspai.com/post/121563)
@@ -26,58 +30,61 @@
 > 我想了半天，觉得无论如何，得能自己上厕所。查看全文
 - `少数派` [给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？](https://sspai.com/post/121329)
 > 如果你想收藏一部电影的蓝光碟，却纠结于买哪一个版本，这篇文章将带你了解不同厂牌的蓝光碟。查看全文
-- `少数派` [震惊瘫坐之余，我们如何思考 AI「神迹」](https://sspai.com/post/121024)
-> 祝你能找到内心当中的平和与安宁。查看全文
-- `少数派` [派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等](https://sspai.com/post/121384)
-> AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。查看全文
 
 ## 🌍 国际科技
 
-- `Hacker News` [Model_Citizens: 40th Chaos Communication Congress](https://events.ccc.de/congress/2026/infos/startpage.html)
-> Article URL: https://events.ccc.de/congress/2026/infos/startpage.html
-Comments URL: https://news.ycombinator.com/item?id=51074580
-Points: 64
-# Comments: 14
-- `Hacker News` [Pulling Up the Ladder, Locking Down the Future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)
-> Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/
-Comments URL: https://news.ycombinator.com/item?id=51074546
-Points: 48
-# Comments: 18
-- `Hacker News` [Dedicated Cryptanalysis Safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)
-> Article URL: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
-Comments URL: https://news.ycombinator.com/item?id=51074534
-Points: 101
-# Comments: 120
-- `Hacker News` [Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org/)
-> Article URL: https://tinyapps.org/
-Comments URL: https://news.ycombinator.com/item?id=51073734
-Points: 142
-# Comments: 17
-- `Hacker News` [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share)
-> Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share
-Comments URL: https://news.ycombinator.com/item?id=51073598
-Points: 147
-# Comments: 83
-- `Hacker News` [Ask HN: What is your favorite deep, elegant, or beautiful explanation?](https://news.ycombinator.com/item?id=51073273)
-> Intro:Every once in a while, you encounter an explanation that fundamentally changes how you see something. A seemingly complicated phenomenon suddenly makes sense, several unrelated observations f...
-- `Hacker News` [New Collision Attacks on SHA-512 (37- and 38-step practical collisions)](https://eprint.iacr.org/2026/3595)
-> Article URL: https://eprint.iacr.org/2026/3595
-Comments URL: https://news.ycombinator.com/item?id=51072633
-Points: 368
-# Comments: 119
-- `Hacker News` [He was one of the World's most wanted men. So he bought a west African country](https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country)
-> Article URL: https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country
-Comments URL: https://news.ycombinator.com/item?id=51072509
-Points: 165
-# Comment...
-- `Hacker News` [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/)
-> Article URL: https://asahilinux.org/2026/12/progress-report-7-4/
-Comments URL: https://news.ycombinator.com/item?id=51072336
-Points: 292
-# Comments: 127
-- `Hacker News` [Full Birch and Swinnerton-Dyer Conjecture](https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026)
-> Article URL: https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026
-Comments URL: https://news.ycombinator.co...
+- `Hacker News` [University of Arizona Systems Down After Cybersecurity Incident](https://it.arizona.edu/incident)
+> Article URL: https://it.arizona.edu/incident
+Comments URL: https://news.ycombinator.com/item?id=51081476
+Points: 18
+# Comments: 1
+- `Hacker News` [Show HN: Multiplayer ADE for Teams Alignment](https://chord.xerus.ai)
+> I recently built Chord [https://chord.xerus.ai/], its a multiplayer ADE for teams to get first aligned before agent builds. I built this as a hobby project to help my team collaborate in agent sess...
+- `Hacker News` [Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/)
+> Article URL: https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/
+Comments URL: https://news.ycombinator.com/item?id=51081074
+Points: 96
+# Comments: 16
+- `Hacker News` [My Little Software Factory](https://obryant.dev/p/little-software-factory/)
+> Article URL: https://obryant.dev/p/little-software-factory/
+Comments URL: https://news.ycombinator.com/item?id=51080911
+Points: 28
+# Comments: 10
+- `Hacker News` [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657)
+> Article URL: https://twitter.com/addyosmani/status/2137276318526148657
+Comments URL: https://news.ycombinator.com/item?id=51080837
+Points: 633
+# Comments: 171
+- `Hacker News` [How to make atomically precise materials](https://playground.thrice.me/mbe/)
+> Article URL: https://playground.thrice.me/mbe/
+Comments URL: https://news.ycombinator.com/item?id=51080516
+Points: 9
+# Comments: 1
+- `Hacker News` [Researchers use RH lean formalization to leap frog Qwens's math abilities](https://arxiv.org/abs/2612.32252)
+> Article URL: https://arxiv.org/abs/2612.32252
+Comments URL: https://news.ycombinator.com/item?id=51080492
+Points: 59
+# Comments: 27
+- `Hacker News` [Ask HN: What are you building in your Christmas holidays?](https://news.ycombinator.com/item?id=51080177)
+> I've started working on my Commander Keen FPS puzzle quake like platformer remake, and it's tons of fun to work on!Still early stage, lots of bugs included, but that's what we're building things li...
+- `Hacker News` [Why people don't use RSS readers](https://dynomight.net/feed-readers/)
+> Article URL: https://dynomight.net/feed-readers/
+Comments URL: https://news.ycombinator.com/item?id=51080118
+Points: 74
+# Comments: 35
+- `Hacker News` [M4 Max on Linux: up to 2.8× the battery life](https://axxzywastaken.github.io/aurora-feed/)
+> Article URL: https://axxzywastaken.github.io/aurora-feed/
+Comments URL: https://news.ycombinator.com/item?id=51080048
+Points: 305
+# Comments: 159
+- `TechCrunch` [Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/)
+> A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III."
+- `TechCrunch` [Tired of doomscrolling? Try these apps instead](https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/)
+> It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.
+- `TechCrunch` [Elizabeth Holmes has a new legal team](https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/)
+> Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.
+- `TechCrunch` [Google says it’s adding guardrails to prevent Gemini from weakening cryptography](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/)
+> It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.
 - `TechCrunch` [Vodafone says cyberattack affected ‘limited information about some customers’](https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/)
 > Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers."
 - `TechCrunch` [Asia-Pacific ends 2026 on high cyber alert](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/)
@@ -90,14 +97,6 @@ Comments URL: https://news.ycombinator.co...
 > vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypt...
 - `TechCrunch` [It’s a tough time for influencers](https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/)
 > There’s been a sharp downturn in the financial prospects for most influencers.
-- `TechCrunch` [Study finds AI chatbots abandon safe medical advice when users push back](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/)
-> While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.
-- `TechCrunch` [The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Batt...](https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/)
-> Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a ...
-- `TechCrunch` [The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/)
-> Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.
-- `TechCrunch` [A look back at the European unicorns of 2026](https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/)
-> 57 new unicorns were born out of Europe in 2026 — more than one a week.
 - `The Verge` [The latest Yoto Mini is my kid’s favorite (and only) gadget](https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on)
 > The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spend...
 - `The Verge` [How China’s EVs became an existential threat to the US](https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit)
