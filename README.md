@@ -4,12 +4,16 @@
 
 <!-- NEWS_START -->
 
-# 📰 每日科技日报 — 2026-12-28
+# 📰 每日科技日报 — 2026-12-29
 
-> 自动收集于 2026-12-28 21:44 | 共 40 条
+> 自动收集于 2026-12-29 06:42 | 共 40 条
 
 ## 🇨🇳 中文科技
 
+- `少数派` [App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你](https://sspai.com/post/120982)
+> 我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。查看全文
+- `少数派` [派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等](https://sspai.com/post/121835)
+> 少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ...查看全文
 - `少数派` [派评 | 近期值得关注的 App](https://sspai.com/post/121804)
 > >下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀查看全文
 - `少数派` [教育的新目标，绝不是换套题来做](https://sspai.com/post/121710)
@@ -26,60 +30,61 @@
 > ☕️TL;DR近期佳作推荐：[电影]以他人之名、[电影]克里夫·布斯的惊险再冒险、[电影]古宅老友记：巴顿庄园鬼上身、[电影]雷·古恩：黑暗星城、[美剧]哈利·波特与魔法石、[澳大利亚]哈米什谜案、[ ...查看全文
 - `少数派` [城市漫步指南：如果在神户悠闲地「生活」一天](https://sspai.com/post/121353)
 > 2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份 ...查看全文
-- `少数派` [怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm](https://sspai.com/post/119962)
-> 这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。查看全文
-- `少数派` [派早报：腾讯混元发布 Hy4.1 flash 模型等](https://sspai.com/post/121513)
-> 智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等查看全文
 
 ## 🌍 国际科技
 
-- `Hacker News` [Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders](https://lamaterial.com/p/x2-six-flags-investigation)
-> Article URL: https://lamaterial.com/p/x2-six-flags-investigation
-Comments URL: https://news.ycombinator.com/item?id=51093891
-Points: 34
-# Comments: 3
-- `Hacker News` [Check if Claude's trojan ran on your device](https://github.com/LayoutXML/Umber-Finch-check)
-> Article URL: https://github.com/LayoutXML/Umber-Finch-check
-Comments URL: https://news.ycombinator.com/item?id=51093851
-Points: 172
-# Comments: 40
-- `Hacker News` [Beyond the Git bottleneck: scaling Git on any server](https://www.source.dev/journal/beyond-the-git-bottleneck)
-> Article URL: https://www.source.dev/journal/beyond-the-git-bottleneck
-Comments URL: https://news.ycombinator.com/item?id=51093845
-Points: 17
+- `Hacker News` [AI Is Making Everything Sound the Same](https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/)
+> Article URL: https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/
+Comments URL: https://news.ycombinator.com/item?id=51099528
+Points: 4
+# Comments: 0
+- `Hacker News` [rm -rf /usr (2011)](https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123)
+> Article URL: https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123
+Comments URL: https://news.ycombinator.com/item?id=51099356
+Points: 33
+# Comments: 5
+- `Hacker News` [Every "rogue AI" incident was prompted to go rogue](https://emeraldbook.org/news/dec-2526-2/)
+> Article URL: https://emeraldbook.org/news/dec-2526-2/
+Comments URL: https://news.ycombinator.com/item?id=51098769
+Points: 210
+# Comments: 114
+- `Hacker News` [Gratitude in the Time of Private Equity](https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/)
+> Article URL: https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/
+Comments URL: https://news.ycombinator.com/item?id=51098599
+Points: 29
 # Comments: 4
-- `Hacker News` [Time to DeClaude](https://de-claude.net/)
-> Article URL: https://de-claude.net/
-Comments URL: https://news.ycombinator.com/item?id=51093837
-Points: 254
-# Comments: 41
-- `Hacker News` [Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises](https://yacht-simulator.up.railway.app)
-> Article URL: https://yacht-simulator.up.railway.app
-Comments URL: https://news.ycombinator.com/item?id=51093827
-Points: 14
+- `Hacker News` [DeFormer: Latent-Based Music Source Separation Beyond Four Stems](https://facebookresearch.github.io/DeFormer/)
+> Article URL: https://facebookresearch.github.io/DeFormer/
+Comments URL: https://news.ycombinator.com/item?id=51098063
+Points: 24
 # Comments: 4
-- `Hacker News` [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/)
-> Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/
-Comments URL: https://news.ycombinator.com/item?id=51093501
-Points: 259
-# Comments: 116
-- `Hacker News` [Tell HN: Read more "noob" stories and comments](https://news.ycombinator.com/item?id=51093184)
-> Sometimes submissions from new accounts are more interesting than from old accounts. There's a trick to view them.Stories from new accounts ("noobs"):https://news.ycombinator.com/noobstoriesComment...
-- `Hacker News` [The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer)
-> Article URL: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer
-Comments URL: https://news.ycombinator.com/item?id=51093131
-Points: 60
-# Comments: 17
-- `Hacker News` [Old cRPGs on a Cheap Plastic Handheld](https://max.engineer/miyoo-flip-crpgs)
-> Article URL: https://max.engineer/miyoo-flip-crpgs
-Comments URL: https://news.ycombinator.com/item?id=51093092
-Points: 34
-# Comments: 15
-- `Hacker News` [What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/)
-> Article URL: https://publicdomainreview.org/features/entering-the-public-domain/2027/
-Comments URL: https://news.ycombinator.com/item?id=51092981
+- `Hacker News` [OpenRouter for Uncensored Models](https://openuncensored.com)
+> Article URL: https://openuncensored.com
+Comments URL: https://news.ycombinator.com/item?id=51097527
+Points: 104
+# Comments: 57
+- `Hacker News` [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)
+> Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+Comments URL: https://news.ycombinator.com/item?id=51097445
+Points: 335
+# Comments: 231
+- `Hacker News` [Humane](https://www.yanirnulman.com/humane)
+> Article URL: https://www.yanirnulman.com/humane
+Comments URL: https://news.ycombinator.com/item?id=51097400
 Points: 142
-# Comments: 32
+# Comments: 62
+- `Hacker News` [Springer Nature websites offline for days after cyberattack](https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack)
+> Article URL: https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack
+Comments URL: https://news.ycombinator.com/item?id=51097345
+Points: 74
+# Comments: 41
+- `Hacker News` [Inference Cooperative](https://inference.coop/)
+> Article URL: https://inference.coop/
+Comments URL: https://news.ycombinator.com/item?id=51096845
+Points: 64
+# Comments: 9
+- `TechCrunch` [AI’s gift to workers in 2027 could be more security holes to patch](https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/)
+> AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.
 - `TechCrunch` [Can a word-guessing game keep AI under control?](https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/)
 > Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.
 - `TechCrunch` [Megaspeed now faces criminal charges in Singapore](https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/)
@@ -98,8 +103,6 @@ Points: 142
 > Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy-storage technologies could take the changes even further.
 - `TechCrunch` [Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/)
 > A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III."
-- `TechCrunch` [Tired of doomscrolling? Try these apps instead](https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/)
-> It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.
 - `The Verge` [The Apple Watch Series 12 is back to its best price ahead of the new year](https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale)
 > If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are on...
 - `The Verge` [Springer Nature’s websites have been offline for days after a cyberattack](https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack)
