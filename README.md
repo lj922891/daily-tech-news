@@ -6,10 +6,14 @@
 
 # 📰 每日科技日报 — 2026-12-29
 
-> 自动收集于 2026-12-29 06:42 | 共 40 条
+> 自动收集于 2026-12-29 19:17 | 共 40 条
 
 ## 🇨🇳 中文科技
 
+- `少数派` [社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单](https://sspai.com/post/121846)
+> 除了首页时间流和侧栏的精选展位，少数派 Matrix 社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启 Matrix 周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。 上周社区速递：社区速递 171｜iPhon查看全文
+- `少数派` [对话 INFTYLAB：一个「设计师团队」的产品哲学](https://sspai.com/post/121807)
+> 和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。查看全文
 - `少数派` [App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你](https://sspai.com/post/120982)
 > 我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。查看全文
 - `少数派` [派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等](https://sspai.com/post/121835)
@@ -26,63 +30,68 @@
 > AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己查看全文
 - `少数派` [99 元，给新的一年留一点惊喜](https://sspai.com/post/121563)
 > 我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。查看全文
-- `少数派` [本周看什么 | 最近值得一看的 10 部作品](https://sspai.com/post/121577)
-> ☕️TL;DR近期佳作推荐：[电影]以他人之名、[电影]克里夫·布斯的惊险再冒险、[电影]古宅老友记：巴顿庄园鬼上身、[电影]雷·古恩：黑暗星城、[美剧]哈利·波特与魔法石、[澳大利亚]哈米什谜案、[ ...查看全文
-- `少数派` [城市漫步指南：如果在神户悠闲地「生活」一天](https://sspai.com/post/121353)
-> 2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份 ...查看全文
 
 ## 🌍 国际科技
 
-- `Hacker News` [AI Is Making Everything Sound the Same](https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/)
-> Article URL: https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/
-Comments URL: https://news.ycombinator.com/item?id=51099528
-Points: 4
-# Comments: 0
-- `Hacker News` [rm -rf /usr (2011)](https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123)
-> Article URL: https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123
-Comments URL: https://news.ycombinator.com/item?id=51099356
-Points: 33
-# Comments: 5
-- `Hacker News` [Every "rogue AI" incident was prompted to go rogue](https://emeraldbook.org/news/dec-2526-2/)
-> Article URL: https://emeraldbook.org/news/dec-2526-2/
-Comments URL: https://news.ycombinator.com/item?id=51098769
-Points: 210
-# Comments: 114
-- `Hacker News` [Gratitude in the Time of Private Equity](https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/)
-> Article URL: https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/
-Comments URL: https://news.ycombinator.com/item?id=51098599
-Points: 29
-# Comments: 4
-- `Hacker News` [DeFormer: Latent-Based Music Source Separation Beyond Four Stems](https://facebookresearch.github.io/DeFormer/)
-> Article URL: https://facebookresearch.github.io/DeFormer/
-Comments URL: https://news.ycombinator.com/item?id=51098063
-Points: 24
-# Comments: 4
-- `Hacker News` [OpenRouter for Uncensored Models](https://openuncensored.com)
-> Article URL: https://openuncensored.com
-Comments URL: https://news.ycombinator.com/item?id=51097527
-Points: 104
-# Comments: 57
-- `Hacker News` [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)
-> Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
-Comments URL: https://news.ycombinator.com/item?id=51097445
-Points: 335
-# Comments: 231
-- `Hacker News` [Humane](https://www.yanirnulman.com/humane)
-> Article URL: https://www.yanirnulman.com/humane
-Comments URL: https://news.ycombinator.com/item?id=51097400
-Points: 142
-# Comments: 62
-- `Hacker News` [Springer Nature websites offline for days after cyberattack](https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack)
-> Article URL: https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack
-Comments URL: https://news.ycombinator.com/item?id=51097345
-Points: 74
-# Comments: 41
-- `Hacker News` [Inference Cooperative](https://inference.coop/)
-> Article URL: https://inference.coop/
-Comments URL: https://news.ycombinator.com/item?id=51096845
-Points: 64
+- `Hacker News` [Anthropic: The Terrible, Horrible, No Good, Bad Company](https://osano.ai/words/anthropic-is-evil)
+> Article URL: https://osano.ai/words/anthropic-is-evil
+Comments URL: https://news.ycombinator.com/item?id=51107845
+Points: 50
+# Comments: 18
+- `Hacker News` [The First Collisions for MD5 + SHA-1 and MD5 + SHA-0](https://github.com/kpdyer/dualcoll)
+> Article URL: https://github.com/kpdyer/dualcoll
+Comments URL: https://news.ycombinator.com/item?id=51107070
+Points: 39
 # Comments: 9
+- `Hacker News` [Europe's Electricity, Live](https://380kv.eu/)
+> Article URL: https://380kv.eu/
+Comments URL: https://news.ycombinator.com/item?id=51106419
+Points: 216
+# Comments: 60
+- `Hacker News` [TSMC is looking to raise prices by 5% to 10% next year](https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/)
+> Article URL: https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/
+Comments URL: https://news.ycombinator.com/item?id=51106320
+Points: 49
+# Comments: 4
+- `Hacker News` [Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong](https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/)
+> Article URL: https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/
+Comments URL: https://news.ycombinator.com/item?id=51106096
+Points: 16
+# ...
+- `Hacker News` [Building language models from scratch [video]](https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch)
+> Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch
+Comments URL: https://news.ycombinator.com/item?id=51106023
+Points: 116
+# Comments: 13
+- `Hacker News` [F/OSS Comics #18: The Birth of 386BSD](https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/)
+> Article URL: https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/
+Comments URL: https://news.ycombinator.com/item?id=51105800
+Points: 41
+# Comments: 2
+- `Hacker News` [Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin)
+> Article URL: https://github.com/simeronAI/marlin
+Comments URL: https://news.ycombinator.com/item?id=51105330
+Points: 263
+# Comments: 69
+- `Hacker News` [Be careful, you cannot trust vibe coded projects even if they are open source](https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html)
+> Article URL: https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html
+Comments URL: https://news.ycombinator.com/item?id=51104927
+Points: 18...
+- `Hacker News` [What is "Glistening Summit"? Evidence of more fingerprinting inside Claude](https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/)
+> Article URL: https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/
+Comments URL: https://news.ycombinator.com/item?id=51104907
+Points: 131
+# Comments: 20
+- `TechCrunch` [Why nuclear startups are supersizing their small modular reactors](https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/)
+> Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power p...
+- `TechCrunch` [Nvidia’s biggest startup bets since 2023, from AI labs to robots](https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/)
+> Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.
+- `TechCrunch` [The 18 top logistics and industrial startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/)
+> Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a no...
+- `TechCrunch` [AI will get cheaper to use, and pricier to build, in 2027](https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/)
+> AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors pl...
+- `TechCrunch` [The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/)
+> While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectee...
 - `TechCrunch` [AI’s gift to workers in 2027 could be more security holes to patch](https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/)
 > AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.
 - `TechCrunch` [Can a word-guessing game keep AI under control?](https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/)
@@ -93,36 +102,26 @@ Points: 64
 > As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.
 - `TechCrunch` [Talk softly and carry a smart ring? Six dictation gadgets for the new year](https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/)
 > Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.
-- `TechCrunch` [How Hinge is courting an AI-wary Gen Z](https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/)
-> Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up ...
-- `TechCrunch` [The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Dis...](https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/)
-> Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, a...
-- `TechCrunch` [The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlef...](https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/)
-> Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along ...
-- `TechCrunch` [Energy storage had a big 2026. Its future looks even brighter.](https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/)
-> Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy-storage technologies could take the changes even further.
-- `TechCrunch` [Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/)
-> A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III."
+- `The Verge` [The Beats Powerbeats Pro 2 are $80 off, marking a new low price](https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale)
+> If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you...
+- `The Verge` [Wooting’s 100HE is its next full-size keyboard, coming in 2027](https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard)
+> Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announ...
+- `The Verge` [The Aeon Pro is an elite controller for the gamer who has everything else](https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review)
+> SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the fundamentals, tho...
+- `The Verge` [A new app tries to redefine your relationship with phone calls](https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks)
+> Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the cofounders of Clicks, and ...
+- `The Verge` [PlayStation has been training AI on your personal data for months](https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training)
+> Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. Acco...
+- `The Verge` [Claude’s office suite is a logical step toward workplace slopification](https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop)
+> Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alo...
+- `The Verge` [A guide to Congress’ big plans for Big Tech](https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers)
+> Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by mess...
+- `The Verge` [The movies we couldn’t stop talking about in 2026](https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important)
+> 2026 really brought new meaning to "let's all go to the movies." Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to achiev...
+- `The Verge` [Anthropic removes Claude feature that silently scanned your devices](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner)
+> Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection featur...
 - `The Verge` [The Apple Watch Series 12 is back to its best price ahead of the new year](https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale)
 > If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are on...
-- `The Verge` [Springer Nature’s websites have been offline for days after a cyberattack](https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack)
-> Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer...
-- `The Verge` [Trump refuses to sign tougher AI export control bill — but will let it become law](https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act)
-> President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post o...
-- `The Verge` [With the Echo Show 16, Amazon finally put a computer in my kitchen](https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display)
-> Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control ...
-- `The Verge` [I’m ready to hand my inbox over to AI](https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents)
-> I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Mana...
-- `The Verge` [The year AI broke our faith in the written world](https://www.theverge.com/tech/1062023/pangram-ai-writing-2026)
-> AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books wh...
-- `The Verge` [The Pixel Tag is almost the best Android tracker around](https://www.theverge.com/tech/1059189/google-pixel-tag-review)
-> Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after th...
-- `The Verge` [The AI race to where?](https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win)
-> Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending...
-- `The Verge` [The latest Yoto Mini is my kid’s favorite (and only) gadget](https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on)
-> The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spend...
-- `The Verge` [How China’s EVs became an existential threat to the US](https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit)
-> Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his fat...
 
 ---
 *🤖 由 Daily Tech News Collector 自动生成*
