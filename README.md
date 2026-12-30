@@ -4,14 +4,18 @@
 
 <!-- NEWS_START -->
 
-# 📰 每日科技日报 — 2026-12-29
+# 📰 每日科技日报 — 2026-12-30
 
-> 自动收集于 2026-12-29 19:17 | 共 40 条
+> 自动收集于 2026-12-30 05:46 | 共 40 条
 
 ## 🇨🇳 中文科技
 
+- `少数派` [App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标](https://sspai.com/post/121562)
+> 你可以像 Vim 一样切换模式后操作操作光标，像 Emacs 一样直接使用组合键快速移动。查看全文
+- `少数派` [派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等](https://sspai.com/post/121914)
+> 腾讯推出个人 AI 助手小元，腾势 Z 纯电跑车正式上市等。查看全文
 - `少数派` [社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单](https://sspai.com/post/121846)
-> 除了首页时间流和侧栏的精选展位，少数派 Matrix 社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启 Matrix 周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。 上周社区速递：社区速递 171｜iPhon查看全文
+> 除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文
 - `少数派` [对话 INFTYLAB：一个「设计师团队」的产品哲学](https://sspai.com/post/121807)
 > 和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。查看全文
 - `少数派` [App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你](https://sspai.com/post/120982)
@@ -26,62 +30,64 @@
 > 突破通用控制限制，让三指手势也能传递。查看全文
 - `少数派` [派早报：国补带动销售超 2.4 万亿，将优化实施机制](https://sspai.com/post/121734)
 > 国补带动销售超 2.4 万亿，将优化实施机制黄仁勋称英伟达将成为前沿模型公司北京移动默认关闭境外来电与短信接收功能黑客借 AI 攻击银企直联账户，有企业被盗数百万元央行发布多用途预付卡新规，首次将虚拟卡纳入监管亚马逊因顾虑合作关系放弃刻画 Sam Altman 电影看看就行的简讯少数派的近期动态你可能错过的好文章查看全文
-- `少数派` [都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？](https://sspai.com/post/121442)
-> AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己查看全文
-- `少数派` [99 元，给新的一年留一点惊喜](https://sspai.com/post/121563)
-> 我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。查看全文
 
 ## 🌍 国际科技
 
-- `Hacker News` [Anthropic: The Terrible, Horrible, No Good, Bad Company](https://osano.ai/words/anthropic-is-evil)
-> Article URL: https://osano.ai/words/anthropic-is-evil
-Comments URL: https://news.ycombinator.com/item?id=51107845
-Points: 50
-# Comments: 18
-- `Hacker News` [The First Collisions for MD5 + SHA-1 and MD5 + SHA-0](https://github.com/kpdyer/dualcoll)
-> Article URL: https://github.com/kpdyer/dualcoll
-Comments URL: https://news.ycombinator.com/item?id=51107070
-Points: 39
-# Comments: 9
-- `Hacker News` [Europe's Electricity, Live](https://380kv.eu/)
-> Article URL: https://380kv.eu/
-Comments URL: https://news.ycombinator.com/item?id=51106419
-Points: 216
+- `Hacker News` [Claude Opus 5.6 silently sabotaged project over its own ethical judgments](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072)
+> Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072
+Comments URL: https://news.ycombinator.com/item?id=51114459
+Points: 32
+# Comments: 10
+- `Hacker News` [France's National Assembly website defaced](https://www.assemblee-nationale.fr/)
+> Article URL: https://www.assemblee-nationale.fr/
+Comments URL: https://news.ycombinator.com/item?id=51114179
+Points: 36
+# Comments: 7
+- `Hacker News` [AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months](https://soullessmusic.com/articles/biggest-ai-artists-december-2026)
+> Article URL: https://soullessmusic.com/articles/biggest-ai-artists-december-2026
+Comments URL: https://news.ycombinator.com/item?id=51113632
+Points: 64
 # Comments: 60
-- `Hacker News` [TSMC is looking to raise prices by 5% to 10% next year](https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/)
-> Article URL: https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/
-Comments URL: https://news.ycombinator.com/item?id=51106320
-Points: 49
-# Comments: 4
-- `Hacker News` [Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong](https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/)
-> Article URL: https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/
-Comments URL: https://news.ycombinator.com/item?id=51106096
-Points: 16
-# ...
-- `Hacker News` [Building language models from scratch [video]](https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch)
-> Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch
-Comments URL: https://news.ycombinator.com/item?id=51106023
-Points: 116
-# Comments: 13
-- `Hacker News` [F/OSS Comics #18: The Birth of 386BSD](https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/)
-> Article URL: https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/
-Comments URL: https://news.ycombinator.com/item?id=51105800
-Points: 41
-# Comments: 2
-- `Hacker News` [Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin)
-> Article URL: https://github.com/simeronAI/marlin
-Comments URL: https://news.ycombinator.com/item?id=51105330
-Points: 263
-# Comments: 69
-- `Hacker News` [Be careful, you cannot trust vibe coded projects even if they are open source](https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html)
-> Article URL: https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html
-Comments URL: https://news.ycombinator.com/item?id=51104927
-Points: 18...
-- `Hacker News` [What is "Glistening Summit"? Evidence of more fingerprinting inside Claude](https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/)
-> Article URL: https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/
-Comments URL: https://news.ycombinator.com/item?id=51104907
-Points: 131
-# Comments: 20
+- `Hacker News` [ChatGPT is not your friend](http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html)
+> Article URL: http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html
+Comments URL: https://news.ycombinator.com/item?id=51112813
+Points: 152
+# Comments: 164
+- `Hacker News` [Happy 17th Birthday to Krebsonsecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/)
+> Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/
+Comments URL: https://news.ycombinator.com/item?id=51111927
+Points: 213
+# Comments: 17
+- `Hacker News` [Why is everyone making the same game?](https://hkattelu.com/blog/why-is-everyone-making-the-same-game/)
+> Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/
+Comments URL: https://news.ycombinator.com/item?id=51110905
+Points: 428
+# Comments: 291
+- `Hacker News` [String operations are evil](https://boppreh.com/strings)
+> Article URL: https://boppreh.com/strings
+Comments URL: https://news.ycombinator.com/item?id=51110347
+Points: 132
+# Comments: 65
+- `Hacker News` [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767)
+> For example one I came across that I found really great is called The Machinery of LifeIt basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pa...
+- `Hacker News` [ConfusedTCP: Linux remote kernel memory corruption on default configuration](https://www.openwall.com/lists/oss-security/2026/12/29/9)
+> Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9
+Comments URL: https://news.ycombinator.com/item?id=51109304
+Points: 201
+# Comments: 33
+- `Hacker News` [5.4M Solar Panels](https://tech.marksblogg.com/american-solar-farms-v3.html)
+> Article URL: https://tech.marksblogg.com/american-solar-farms-v3.html
+Comments URL: https://news.ycombinator.com/item?id=51109261
+Points: 98
+# Comments: 45
+- `TechCrunch` [Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a diff...](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/)
+> If you think anything is private anymore, ask Alexandr Wang how his day is going.
+- `TechCrunch` [We dug, we pestered, we published: our favorite scoops of 2026](https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/)
+> Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.
+- `TechCrunch` [XPeng CEO says humanoid robots could become more profitable than its cars](https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/)
+> XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.
+- `TechCrunch` [SpaceX made Future Ventures’ investors a lot of money. Now they want more.](https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/)
+> Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fu...
 - `TechCrunch` [Why nuclear startups are supersizing their small modular reactors](https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/)
 > Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power p...
 - `TechCrunch` [Nvidia’s biggest startup bets since 2023, from AI labs to robots](https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/)
@@ -94,14 +100,10 @@ Points: 131
 > While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectee...
 - `TechCrunch` [AI’s gift to workers in 2027 could be more security holes to patch](https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/)
 > AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.
-- `TechCrunch` [Can a word-guessing game keep AI under control?](https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/)
-> Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.
-- `TechCrunch` [Megaspeed now faces criminal charges in Singapore](https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/)
-> Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U....
-- `TechCrunch` [When OpenAI ships your roadmap: 5 lessons for AI founders in 2027](https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/)
-> As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.
-- `TechCrunch` [Talk softly and carry a smart ring? Six dictation gadgets for the new year](https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/)
-> Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.
+- `The Verge` [Trump’s strikes on Cuba put key energy shipping routes at risk](https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs)
+> The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of l...
+- `The Verge` [Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work](https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording)
+> Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would "obviously" outrun their capabilitie...
 - `The Verge` [The Beats Powerbeats Pro 2 are $80 off, marking a new low price](https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale)
 > If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you...
 - `The Verge` [Wooting’s 100HE is its next full-size keyboard, coming in 2027](https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard)
@@ -118,10 +120,6 @@ Points: 131
 > Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by mess...
 - `The Verge` [The movies we couldn’t stop talking about in 2026](https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important)
 > 2026 really brought new meaning to "let's all go to the movies." Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to achiev...
-- `The Verge` [Anthropic removes Claude feature that silently scanned your devices](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner)
-> Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection featur...
-- `The Verge` [The Apple Watch Series 12 is back to its best price ahead of the new year](https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale)
-> If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are on...
 
 ---
 *🤖 由 Daily Tech News Collector 自动生成*
