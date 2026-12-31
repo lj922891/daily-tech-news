@@ -4,12 +4,16 @@
 
 <!-- NEWS_START -->
 
-# 📰 每日科技日报 — 2026-12-30
+# 📰 每日科技日报 — 2026-12-31
 
-> 自动收集于 2026-12-30 23:13 | 共 40 条
+> 自动收集于 2026-12-31 05:48 | 共 30 条
 
 ## 🇨🇳 中文科技
 
+- `少数派` [城市漫游指南：在神户、在山与海之间散步](https://sspai.com/post/121822)
+> 从大阪到神户离开海游馆，我们折回大阪市区。原本的打算很简单，先把路上缺的东西买齐，再动身去神户。大阪站和梅田连成一片，地上地下层层相接，像一副咬合得很好的齿轮，置办些日用品并不费什么力气。东西拎在手里 ...查看全文
+- `少数派` [派早报：阿里巴巴推出 Qwen 系列新款模型等](https://sspai.com/post/121983)
+> deepin 27 正式版发布、Pixel 系列将移除 AI 拍摄指导功能等。查看全文
 - `少数派` [抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道](https://sspai.com/post/121517)
 > Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文
 - `少数派` [看什么·特别篇 | 为你的 2026 年度最佳颁个奖](https://sspai.com/post/121770)
@@ -26,61 +30,9 @@
 > 和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。查看全文
 - `少数派` [App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你](https://sspai.com/post/120982)
 > 我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。查看全文
-- `少数派` [派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等](https://sspai.com/post/121835)
-> 少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ...查看全文
-- `少数派` [派评 | 近期值得关注的 App](https://sspai.com/post/121804)
-> >下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀查看全文
 
 ## 🌍 国际科技
 
-- `Hacker News` [How to Install Anubis on SteamOS](https://xeiaso.net/blog/2026/anubis-steam-deck/)
-> Article URL: https://xeiaso.net/blog/2026/anubis-steam-deck/
-Comments URL: https://news.ycombinator.com/item?id=51125868
-Points: 5
-# Comments: 0
-- `Hacker News` [NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
-> Article URL: https://csrc.nist.gov/projects/crypto-transitions
-Comments URL: https://news.ycombinator.com/item?id=51125724
-Points: 52
-# Comments: 2
-- `Hacker News` [Running Windows NT on a PlayStation 2](https://rgsilva.com/blog/ps2-nt/)
-> Article URL: https://rgsilva.com/blog/ps2-nt/
-Comments URL: https://news.ycombinator.com/item?id=51125610
-Points: 5
-# Comments: 0
-- `Hacker News` [SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%](https://arxiv.org/abs/2612.40127)
-> Article URL: https://arxiv.org/abs/2612.40127
-Comments URL: https://news.ycombinator.com/item?id=51125566
-Points: 10
-# Comments: 1
-- `Hacker News` [USG Follow-Up Joint Statement on Post Quantum Cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/)
-> Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/
-Comments URL: https://news.ycomb...
-- `Hacker News` [BBB(3, 3) > 10 ↑↑↑ 3](https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html)
-> Article URL: https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html
-Comments URL: https://news.ycombinator.com/item?id=51125212
-Points: 33
-# Comments: 6
-- `Hacker News` [Cryptography's Main-Character-Syndrome Problem](https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html)
-> Article URL: https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html
-Comments URL: https://news.ycombinator.com/item?id=51125003
-Points: 73
-# Comments: 9
-- `Hacker News` [RSS is the best social media network/platform/protocol, here's why](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
-> Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html
-Comments URL: https://news.ycombinator.com/item?id=51123718
-Points: 247
-# Comments: 85
-- `Hacker News` [Terminal Graphics Kit](https://www.tgk.dev/)
-> Article URL: https://www.tgk.dev/
-Comments URL: https://news.ycombinator.com/item?id=51123381
-Points: 63
-# Comments: 33
-- `Hacker News` [Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean](https://massr.net/maths/two-synthetic-rh/)
-> Article URL: https://massr.net/maths/two-synthetic-rh/
-Comments URL: https://news.ycombinator.com/item?id=51123175
-Points: 71
-# Comments: 49
 - `TechCrunch` [Is Kalshi stacked against the little guy?](https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/)
 > Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.
 - `TechCrunch` [The worst hacks, breaches, and cyberattacks of 2026](https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/)
