@@ -4,9 +4,9 @@
 
 <!-- NEWS_START -->
 
-# 📰 每日科技日报 — 2026-12-31
+# 📰 每日科技日报 — 2027-01-01
 
-> 自动收集于 2026-12-31 19:08 | 共 40 条
+> 自动收集于 2027-01-01 06:10 | 共 40 条
 
 ## 🇨🇳 中文科技
 
@@ -33,54 +33,58 @@
 
 ## 🌍 国际科技
 
-- `Hacker News` [Packages.ubuntu.com certificate expired on 12/30/2026](https://packages.ubuntu.com/)
-> Article URL: https://packages.ubuntu.com/
-Comments URL: https://news.ycombinator.com/item?id=51136376
-Points: 49
-# Comments: 15
-- `Hacker News` [Most frontier labs are tracking you, and you cannot stop them](https://awfulaitools.com/blog)
-> Article URL: https://awfulaitools.com/blog
-Comments URL: https://news.ycombinator.com/item?id=51135759
-Points: 284
-# Comments: 122
-- `Hacker News` [Nimony 6.0.0 – The final evolution of Nim](https://nimony.org/version_6_0_0.html)
-> Article URL: https://nimony.org/version_6_0_0.html
-Comments URL: https://news.ycombinator.com/item?id=51135159
+- `Hacker News` [The Joy of Kintsugi](https://www.autodidacts.io/the-joy-of-kintsugi/)
+> Article URL: https://www.autodidacts.io/the-joy-of-kintsugi/
+Comments URL: https://news.ycombinator.com/item?id=51142878
+Points: 26
+# Comments: 3
+- `Hacker News` [The Rest Is Noise](https://blog.coredump.cx/p/the-rest-is-noise)
+> Article URL: https://blog.coredump.cx/p/the-rest-is-noise
+Comments URL: https://news.ycombinator.com/item?id=51141353
+Points: 18
+# Comments: 2
+- `Hacker News` [Keeping SSH keys off my laptop](https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/)
+> Article URL: https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/
+Comments URL: https://news.ycombinator.com/item?id=51141224
+Points: 55
+# Comments: 13
+- `Hacker News` [The $25B Eigenvector (2006) [pdf]](https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf)
+> Article URL: https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf
+Comments URL: https://news.ycombinator.com/item?id=51140829
 Points: 81
-# Comments: 17
-- `Hacker News` [Claude sent plaintext chat titles to third-party tracker via cloaked subdomain](https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers)
-> Article URL: https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-...
-- `Hacker News` [OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History](https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/)
-> Article URL: https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/
-Comments URL: https://news.ycomb...
-- `Hacker News` [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
-> Article URL: https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass
-Comments URL: https://news.ycombinator.com/item?id=51133672
-Points: 959
-# Comments: 354
-- `Hacker News` [Niri 26.12 Released](https://lwn.net/Articles/1117144/)
-> Article URL: https://lwn.net/Articles/1117144/
-Comments URL: https://news.ycombinator.com/item?id=51133629
-Points: 121
-# Comments: 63
-- `Hacker News` [Home Assistant, beyond the light switch](https://dr-knz.net/ha/)
-> Article URL: https://dr-knz.net/ha/
-Comments URL: https://news.ycombinator.com/item?id=51133521
-Points: 96
-# Comments: 51
-- `Hacker News` [US enacts first law banning prediction market contracts tied to war, terrorism](https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html)
-> Article URL: https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html
-Comments URL: https://news.ycombi...
-- `Hacker News` ["Good Enough" Local Inference on Mac](https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/)
-> Article URL: https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/
-Comments URL: https://news.ycombinator.com/item?id=51132881
-Points: 169
-# Comments: 103
+# Comments: 31
+- `Hacker News` [Tell HN: Opus 5.5 is aggressively checking licenses](https://news.ycombinator.com/item?id=51139671)
+> Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.I removed any...
+- `Hacker News` [Open Problems in History](https://historyproblems.com/about)
+> The list is at https://historyproblems.com/
+
+Comments URL: https://news.ycombinator.com/item?id=51139625
+Points: 134
+# Comments: 41
+- `Hacker News` [Honest errors or fraud? AI audits of scientific papers raise host of questions](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions)
+> Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions
+Comments URL: https://news.ycombinator.com/item?id=51139415
+Points: 167
+...
+- `Hacker News` [Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]](https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf)
+> Article URL: https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf
+Comments URL: https://news.ycombinator.com/item?id=51139...
+- `Hacker News` [Ask HN: Good alternatives to Claude?](https://news.ycombinator.com/item?id=51139409)
+> OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird...
+- `Hacker News` [Fil-C Forks](https://fil-c.org/forks)
+> Article URL: https://fil-c.org/forks
+Comments URL: https://news.ycombinator.com/item?id=51139180
+Points: 119
+# Comments: 4
+- `TechCrunch` [The government squeezes in one more startup stake before 2027](https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/)
+> The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.
+- `TechCrunch` [AI is coming up with math that even experts find strange](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/)
+> AI may be coming up with ideas of its own now, including a strange new kind of math.
 - `TechCrunch` [The AI graveyard: a running list of projects and startups that didn’t make it](https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/)
 > From Apple's repeatedly delayed Siri AI to OpenAI's messy "super app" launch, here's a look at the AI projects that shut down or missed expectations.
 - `TechCrunch` [Elizabeth Holmes heads into 2027 still fighting her conviction](https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/)
 > Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.
-- `TechCrunch` [The next wave of fusion power startups promise to do it cheaper and faster](https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/)
+- `TechCrunch` [The next wave of fusion power startups promises to do it cheaper and faster](https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/)
 > AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.
 - `TechCrunch` [Nearly 190 new unicorns were minted in 2026 — here they are](https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/)
 > In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.
@@ -92,10 +96,8 @@ Points: 169
 > Geothermal power made big strides in the past year, setting it up for a big 2027.
 - `TechCrunch` [Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare](https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/)
 > While both have plenty to offer, there are differences that could make one a better fit than the other for you.
-- `TechCrunch` [How to get the AI pop-ups in your Google Docs to go away](https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/)
-> Here's what you need to do to get those pesky "write with Gemini" pop-ups to go away.
-- `TechCrunch` [The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/)
-> Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along wi...
+- `The Verge` [What made California storms bad enough to postpone the Rose Parade](https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year)
+> California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting "extreme rainfall amounts potenti...
 - `The Verge` [2026: a year in art on The Verge](https://www.theverge.com/tech/1063368/art-2026-best)
 > 2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated acros...
 - `The Verge` [2026’s biggest power play](https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids)
@@ -114,8 +116,6 @@ Points: 169
 > Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with S...
 - `The Verge` [Nvidia funded an explosion of AI companies — now it might leave them hanging](https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing)
 > Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of supp...
-- `The Verge` [The year AI hacked it all](https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic)
-> 2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to...
 
 ---
 *🤖 由 Daily Tech News Collector 自动生成*
