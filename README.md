@@ -6,10 +6,12 @@
 
 # 📰 每日科技日报 — 2027-01-01
 
-> 自动收集于 2027-01-01 06:10 | 共 40 条
+> 自动收集于 2027-01-01 19:09 | 共 40 条
 
 ## 🇨🇳 中文科技
 
+- `少数派` [本周看什么 | 最近值得一看的 9 部作品](https://sspai.com/post/122079)
+> ☕️TL;DR近期佳作推荐：[电影]罗摩衍那：传奇崛起、[电影]戴高乐之战：我写下你的名字、[电影]沙丘3、[英剧]少年阿莫的秘密日记、[英剧]万物生灵2026圣诞特别集、[动画]魂环、[纪录片]守护 ...查看全文
 - `少数派` [新玩意 258｜少数派的编辑们最近买了啥？](https://sspai.com/post/122084)
 > 编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ...查看全文
 - `少数派` [告别 2026，用这些数据回顾这一年](https://sspai.com/post/121840)
@@ -28,54 +30,57 @@
 > 你可以像 Vim 一样切换模式后操作操作光标，像 Emacs 一样直接使用组合键快速移动。查看全文
 - `少数派` [派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等](https://sspai.com/post/121914)
 > 腾讯推出个人 AI 助手小元，腾势 Z 纯电跑车正式上市等。查看全文
-- `少数派` [社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单](https://sspai.com/post/121846)
-> 除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文
 
 ## 🌍 国际科技
 
-- `Hacker News` [The Joy of Kintsugi](https://www.autodidacts.io/the-joy-of-kintsugi/)
-> Article URL: https://www.autodidacts.io/the-joy-of-kintsugi/
-Comments URL: https://news.ycombinator.com/item?id=51142878
-Points: 26
-# Comments: 3
-- `Hacker News` [The Rest Is Noise](https://blog.coredump.cx/p/the-rest-is-noise)
-> Article URL: https://blog.coredump.cx/p/the-rest-is-noise
-Comments URL: https://news.ycombinator.com/item?id=51141353
-Points: 18
+- `Hacker News` [Travis CI shutting down by July 2027](https://news.ycombinator.com/item?id=51150413)
+> I've been using Travis CI for a while now. Yesterday I got this notification:Dear Customer,First, thank you for your continued support over the years. The Travis CI team has cherished the opportuni...
+- `Hacker News` [Oopsie: A new project from Matt Godbolt](https://ooopsie.dev/#program=sum-array)
+> Article URL: https://ooopsie.dev/#program=sum-array
+Comments URL: https://news.ycombinator.com/item?id=51150192
+Points: 33
 # Comments: 2
-- `Hacker News` [Keeping SSH keys off my laptop](https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/)
-> Article URL: https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/
-Comments URL: https://news.ycombinator.com/item?id=51141224
-Points: 55
-# Comments: 13
-- `Hacker News` [The $25B Eigenvector (2006) [pdf]](https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf)
-> Article URL: https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf
-Comments URL: https://news.ycombinator.com/item?id=51140829
-Points: 81
-# Comments: 31
-- `Hacker News` [Tell HN: Opus 5.5 is aggressively checking licenses](https://news.ycombinator.com/item?id=51139671)
-> Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.I removed any...
-- `Hacker News` [Open Problems in History](https://historyproblems.com/about)
-> The list is at https://historyproblems.com/
-
-Comments URL: https://news.ycombinator.com/item?id=51139625
-Points: 134
-# Comments: 41
-- `Hacker News` [Honest errors or fraud? AI audits of scientific papers raise host of questions](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions)
-> Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions
-Comments URL: https://news.ycombinator.com/item?id=51139415
-Points: 167
-...
-- `Hacker News` [Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]](https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf)
-> Article URL: https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf
-Comments URL: https://news.ycombinator.com/item?id=51139...
-- `Hacker News` [Ask HN: Good alternatives to Claude?](https://news.ycombinator.com/item?id=51139409)
-> OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird...
-- `Hacker News` [Fil-C Forks](https://fil-c.org/forks)
-> Article URL: https://fil-c.org/forks
-Comments URL: https://news.ycombinator.com/item?id=51139180
-Points: 119
-# Comments: 4
+- `Hacker News` [Ask HN: Print Magazines Worth Supporting?](https://news.ycombinator.com/item?id=51149801)
+> In an effort to reduce screen time, I’d like to subscribe to some print magazines. It seems print magazines these days are mostly advertising. Would love any recommendations for monthly or quarterl...
+- `Hacker News` [SpaceX takes ownership of all inputs to Grok](https://twitter.com/Senerman/status/2138786177440219534)
+> Article URL: https://twitter.com/Senerman/status/2138786177440219534
+Comments URL: https://news.ycombinator.com/item?id=51149357
+Points: 37
+# Comments: 8
+- `Hacker News` [TRELLIS.3](https://microsoft.github.io/TRELLIS.3/)
+> Article URL: https://microsoft.github.io/TRELLIS.3/
+Comments URL: https://news.ycombinator.com/item?id=51148915
+Points: 220
+# Comments: 80
+- `Hacker News` [A list of disposable email domains](https://github.com/disposable-email-domains/disposable-email-domains)
+> Article URL: https://github.com/disposable-email-domains/disposable-email-domains
+Comments URL: https://news.ycombinator.com/item?id=51148908
+Points: 30
+# Comments: 20
+- `Hacker News` [Statular (YC S23) Is Hiring a Founding Legal Engineer](https://www.workatastartup.com/jobs/130666)
+> Article URL: https://www.workatastartup.com/jobs/130666
+Comments URL: https://news.ycombinator.com/item?id=51148842
+Points: 0
+# Comments: 0
+- `Hacker News` [Newer Claude seems more willing to implement user tracking](https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking)
+> Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking
+Comments URL: https://news.ycombinator.com/item?id=51148557
+Points: 103
+# C...
+- `Hacker News` [Chongqing on Cyberpunk 35mm](https://shellzine.net/chongqing-on-cyberpunk-35mm/)
+> Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/
+Comments URL: https://news.ycombinator.com/item?id=51148479
+Points: 103
+# Comments: 19
+- `Hacker News` [Functor, Applicative, Monad](https://vitez.me/functor-applicative-monad)
+> Article URL: https://vitez.me/functor-applicative-monad
+Comments URL: https://news.ycombinator.com/item?id=51148099
+Points: 65
+# Comments: 32
+- `TechCrunch` [How to regain control of your feed if you’re sticking with social media](https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/)
+> Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for ...
+- `TechCrunch` [SPACs are back, and robot makers are lining up to use them](https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/)
+> Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.
 - `TechCrunch` [The government squeezes in one more startup stake before 2027](https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/)
 > The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.
 - `TechCrunch` [AI is coming up with math that even experts find strange](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/)
@@ -92,10 +97,16 @@ Points: 119
 > Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.
 - `TechCrunch` [The worst hacks, breaches, and cyberattacks of 2026](https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/)
 > From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.
-- `TechCrunch` [Geothermal promises to start reshaping the grid in 2027](https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/)
-> Geothermal power made big strides in the past year, setting it up for a big 2027.
-- `TechCrunch` [Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare](https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/)
-> While both have plenty to offer, there are differences that could make one a better fit than the other for you.
+- `The Verge` [Google raises Pixel 11 prices by up to $350](https://www.theverge.com/tech/1063999/google-pixel-11-price-hike)
+> Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro ...
+- `The Verge` [Anthropic says it ‘unintentionally’ sent chat and location data to a third party](https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift)
+> Anthropic said it "unintentionally" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote th...
+- `The Verge` [Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain](https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein)
+> The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks fr...
+- `The Verge` [Meet the new tech laws of 2027](https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027)
+> As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws inclu...
+- `The Verge` [What to expect at CES 2027](https://www.theverge.com/tech/1063871/ces-2027-what-to-expect)
+> The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and ...
 - `The Verge` [What made California storms bad enough to postpone the Rose Parade](https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year)
 > California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting "extreme rainfall amounts potenti...
 - `The Verge` [2026: a year in art on The Verge](https://www.theverge.com/tech/1063368/art-2026-best)
@@ -106,16 +117,6 @@ Points: 119
 > At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-...
 - `The Verge` [The EPA won’t pull the plug on its online archive just yet](https://www.theverge.com/policy/1063798/epa-web-archive-delay)
 > After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of...
-- `The Verge` [Trump signs ban on prediction market gambling involving war and death](https://www.theverge.com/news/1063637/death-bets-prediction-market-law)
-> On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction marke...
-- `The Verge` [Snapchat will add a 90-minute time limit for teens as part of child safety settlement](https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement)
-> Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with st...
-- `The Verge` [Google’s Gemini AI code breach is being investigated by the FBI](https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi)
-> The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing "a person familiar with the matter," the Fi...
-- `The Verge` [SwitchBot’s new AI Art Frame made me rethink color E Ink](https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on)
-> Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with S...
-- `The Verge` [Nvidia funded an explosion of AI companies — now it might leave them hanging](https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing)
-> Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of supp...
 
 ---
 *🤖 由 Daily Tech News Collector 自动生成*
