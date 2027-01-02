@@ -4,12 +4,14 @@
 
 <!-- NEWS_START -->
 
-# 📰 每日科技日报 — 2027-01-01
+# 📰 每日科技日报 — 2027-01-02
 
-> 自动收集于 2027-01-01 19:09 | 共 40 条
+> 自动收集于 2027-01-02 05:38 | 共 40 条
 
 ## 🇨🇳 中文科技
 
+- `少数派` [App+1 | 光韵：让 Mac 的多屏亮度更好调节](https://sspai.com/post/121503)
+> 怎么让两块不同的屏幕在日常调节时，观感始终同步？查看全文
 - `少数派` [本周看什么 | 最近值得一看的 9 部作品](https://sspai.com/post/122079)
 > ☕️TL;DR近期佳作推荐：[电影]罗摩衍那：传奇崛起、[电影]戴高乐之战：我写下你的名字、[电影]沙丘3、[英剧]少年阿莫的秘密日记、[英剧]万物生灵2026圣诞特别集、[动画]魂环、[纪录片]守护 ...查看全文
 - `少数派` [新玩意 258｜少数派的编辑们最近买了啥？](https://sspai.com/post/122084)
@@ -28,55 +30,60 @@
 > 少数派《明日公园》播客特辑目前已经在各主流平台上线，在播客平台搜索「明日公园」即可订阅收听。查看全文
 - `少数派` [App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标](https://sspai.com/post/121562)
 > 你可以像 Vim 一样切换模式后操作操作光标，像 Emacs 一样直接使用组合键快速移动。查看全文
-- `少数派` [派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等](https://sspai.com/post/121914)
-> 腾讯推出个人 AI 助手小元，腾势 Z 纯电跑车正式上市等。查看全文
 
 ## 🌍 国际科技
 
-- `Hacker News` [Travis CI shutting down by July 2027](https://news.ycombinator.com/item?id=51150413)
-> I've been using Travis CI for a while now. Yesterday I got this notification:Dear Customer,First, thank you for your continued support over the years. The Travis CI team has cherished the opportuni...
-- `Hacker News` [Oopsie: A new project from Matt Godbolt](https://ooopsie.dev/#program=sum-array)
-> Article URL: https://ooopsie.dev/#program=sum-array
-Comments URL: https://news.ycombinator.com/item?id=51150192
-Points: 33
-# Comments: 2
-- `Hacker News` [Ask HN: Print Magazines Worth Supporting?](https://news.ycombinator.com/item?id=51149801)
-> In an effort to reduce screen time, I’d like to subscribe to some print magazines. It seems print magazines these days are mostly advertising. Would love any recommendations for monthly or quarterl...
-- `Hacker News` [SpaceX takes ownership of all inputs to Grok](https://twitter.com/Senerman/status/2138786177440219534)
-> Article URL: https://twitter.com/Senerman/status/2138786177440219534
-Comments URL: https://news.ycombinator.com/item?id=51149357
-Points: 37
-# Comments: 8
-- `Hacker News` [TRELLIS.3](https://microsoft.github.io/TRELLIS.3/)
-> Article URL: https://microsoft.github.io/TRELLIS.3/
-Comments URL: https://news.ycombinator.com/item?id=51148915
-Points: 220
-# Comments: 80
-- `Hacker News` [A list of disposable email domains](https://github.com/disposable-email-domains/disposable-email-domains)
-> Article URL: https://github.com/disposable-email-domains/disposable-email-domains
-Comments URL: https://news.ycombinator.com/item?id=51148908
-Points: 30
-# Comments: 20
-- `Hacker News` [Statular (YC S23) Is Hiring a Founding Legal Engineer](https://www.workatastartup.com/jobs/130666)
-> Article URL: https://www.workatastartup.com/jobs/130666
-Comments URL: https://news.ycombinator.com/item?id=51148842
-Points: 0
+- `Hacker News` [Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]](https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf)
+> Article URL: https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf
+Comments URL: https://news.ycombinator.com/item?id=51156396
+Points: 7
 # Comments: 0
-- `Hacker News` [Newer Claude seems more willing to implement user tracking](https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking)
-> Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking
-Comments URL: https://news.ycombinator.com/item?id=51148557
-Points: 103
-# C...
-- `Hacker News` [Chongqing on Cyberpunk 35mm](https://shellzine.net/chongqing-on-cyberpunk-35mm/)
-> Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/
-Comments URL: https://news.ycombinator.com/item?id=51148479
-Points: 103
-# Comments: 19
-- `Hacker News` [Functor, Applicative, Monad](https://vitez.me/functor-applicative-monad)
-> Article URL: https://vitez.me/functor-applicative-monad
-Comments URL: https://news.ycombinator.com/item?id=51148099
-Points: 65
-# Comments: 32
+- `Hacker News` [How Many Units Should Be in the Metric System? Even NIST Experts Disagree](https://www.nist.gov/blogs/taking-measure/how-many-units-should-be-metric-system-even-nist-experts-disagree)
+> Article URL: https://www.nist.gov/blogs/taking-measure/how-many-units-should-be-metric-system-even-nist-experts-disagree
+Comments URL: https://news.ycombinator.com/item?id=51156393
+Points: 3
+# Comm...
+- `Hacker News` [StarCraft Ghost Full Game Restored (Mostly)](https://ghost.hack.build)
+> Article URL: https://ghost.hack.build
+Comments URL: https://news.ycombinator.com/item?id=51156201
+Points: 33
+# Comments: 4
+- `Hacker News` [Stewart Brand has died](https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html)
+> https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-bra..., https://archive.ph/U14RQ
+
+Comments URL: https://news.ycombinator.com/item?id=51155532
+Points: 251
+# Comments: 40
+- `Hacker News` [174 new Polymarket accounts bet 18.6x normal before the Iran strike](https://www.petervijeh.com/projects/iran-strike)
+> Article URL: https://www.petervijeh.com/projects/iran-strike
+Comments URL: https://news.ycombinator.com/item?id=51155182
+Points: 193
+# Comments: 104
+- `Hacker News` [2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms/)
+> Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/
+Comments URL: https://news.ycombinator.com/item?id=51154827
+Points: 134
+# Comments: 59
+- `Hacker News` [OpenAudible has been discontinued](https://openaudible.org/)
+> Article URL: https://openaudible.org/
+Comments URL: https://news.ycombinator.com/item?id=51154626
+Points: 60
+# Comments: 29
+- `Hacker News` [Outperforming Rust's HashMap with 300 Lines of C](https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/)
+> Article URL: https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/
+Comments URL: https://news.ycombinator.com/item?id=51153896
+Points: 52
+# Comments: 26
+- `Hacker News` [Is there anything left in the dream of cold fusion?](https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/)
+> Article URL: https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/
+Comments URL: https://news.ycombinator.com/item?id=51153027
+Points: 81
+# Comments: 130
+- `Hacker News` [Weirdstuff Warehouse Reopens](https://weirdstuff.com/)
+> Article URL: https://weirdstuff.com/
+Comments URL: https://news.ycombinator.com/item?id=51152947
+Points: 67
+# Comments: 22
 - `TechCrunch` [How to regain control of your feed if you’re sticking with social media](https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/)
 > Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for ...
 - `TechCrunch` [SPACs are back, and robot makers are lining up to use them](https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/)
@@ -97,6 +104,8 @@ Points: 65
 > Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.
 - `TechCrunch` [The worst hacks, breaches, and cyberattacks of 2026](https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/)
 > From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.
+- `The Verge` [Plaud says a hacker may have accessed your private recordings and conversations](https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder)
+> Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a...
 - `The Verge` [Google raises Pixel 11 prices by up to $350](https://www.theverge.com/tech/1063999/google-pixel-11-price-hike)
 > Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro ...
 - `The Verge` [Anthropic says it ‘unintentionally’ sent chat and location data to a third party](https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift)
@@ -115,8 +124,6 @@ Points: 65
 > At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy int...
 - `The Verge` [Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas](https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas)
 > At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-...
-- `The Verge` [The EPA won’t pull the plug on its online archive just yet](https://www.theverge.com/policy/1063798/epa-web-archive-delay)
-> After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of...
 
 ---
 *🤖 由 Daily Tech News Collector 自动生成*
